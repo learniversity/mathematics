@@ -3,19 +3,20 @@
   "title": "Numbers 0–10",
   "level": "preschool",
   "category": "Arithmetic",
-  "introduction": "Explore numbers 0 to 10. Look at the numeral, say its name and count the dots on each card.",
+  "introduction": "Explore numbers 0 to 10. Look at the numeral, say its name and count the objects on each card.",
   "definition": "A number tells us how many objects there are. Zero means none. The ten digits 0 to 9 are used to write all numbers.",
   "visuals": [
     {
       "label": "0",
       "description": "zero",
-      "alt": "0 dots: zero",
-      "elements": []
+      "alt": "Zero objects",
+      "elements": [],
+      "emoji": ""
     },
     {
       "label": "1",
       "description": "one",
-      "alt": "1 dot: one",
+      "alt": "1 apple",
       "elements": [
         {
           "tag": "circle",
@@ -26,12 +27,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍎"
     },
     {
       "label": "2",
       "description": "two",
-      "alt": "2 dots: two",
+      "alt": "2 bananas",
       "elements": [
         {
           "tag": "circle",
@@ -51,12 +53,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍌"
     },
     {
       "label": "3",
       "description": "three",
-      "alt": "3 dots: three",
+      "alt": "3 strawberries",
       "elements": [
         {
           "tag": "circle",
@@ -85,12 +88,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍓"
     },
     {
       "label": "4",
       "description": "four",
-      "alt": "4 dots: four",
+      "alt": "4 fish",
       "elements": [
         {
           "tag": "circle",
@@ -128,12 +132,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🐟"
     },
     {
       "label": "5",
       "description": "five",
-      "alt": "5 dots: five",
+      "alt": "5 stars",
       "elements": [
         {
           "tag": "circle",
@@ -180,12 +185,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "⭐"
     },
     {
       "label": "6",
       "description": "six",
-      "alt": "6 dots: six",
+      "alt": "6 flowers",
       "elements": [
         {
           "tag": "circle",
@@ -241,12 +247,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🌸"
     },
     {
       "label": "7",
       "description": "seven",
-      "alt": "7 dots: seven",
+      "alt": "7 oranges",
       "elements": [
         {
           "tag": "circle",
@@ -311,12 +318,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍊"
     },
     {
       "label": "8",
       "description": "eight",
-      "alt": "8 dots: eight",
+      "alt": "8 footballs",
       "elements": [
         {
           "tag": "circle",
@@ -390,12 +398,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "⚽"
     },
     {
       "label": "9",
       "description": "nine",
-      "alt": "9 dots: nine",
+      "alt": "9 green apples",
       "elements": [
         {
           "tag": "circle",
@@ -478,12 +487,13 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍏"
     },
     {
       "label": "10",
       "description": "ten",
-      "alt": "10 dots: ten",
+      "alt": "10 cherries",
       "elements": [
         {
           "tag": "circle",
@@ -575,11 +585,12 @@
             "fill": "currentColor"
           }
         }
-      ]
+      ],
+      "emoji": "🍒"
     }
   ],
   "rules": [
-    "Point to each dot once as you count.",
+    "Point to each object once as you count.",
     "Say the number name and match it to the numeral.",
     "Two rows of five make ten."
   ],
@@ -594,12 +605,12 @@
     {
       "question": "Write 10 in words.",
       "steps": [
-        "Read the number name beneath the dots."
+        "Read the number name on the matching card."
       ],
       "answer": "ten"
     },
     {
-      "question": "How many dots are in 1 full groups of ten?",
+      "question": "How many objects are in one full group of ten?",
       "steps": [
         "Count ten for each full group."
       ],
