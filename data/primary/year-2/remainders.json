@@ -7,123 +7,14 @@
   "definition": "Sometimes equal grouping leaves some objects unused. The remainder is the amount left after making as many complete groups as possible. It must be less than the positive divisor.",
   "visuals": [
     {
-      "label": "8 ÷ 3",
-      "description": "Two complete groups and two leftover counters.",
-      "alt": "8 ÷ 3 — Two complete groups and two leftover counters.",
-      "elements": [
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 5,
-            "y": 12,
-            "width": 46,
-            "height": 76
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 28,
-            "cy": 27,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 28,
-            "cy": 49,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 28,
-            "cy": 71,
-            "r": 6
-          }
-        },
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 55,
-            "y": 12,
-            "width": 46,
-            "height": 76
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 78,
-            "cy": 27,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 78,
-            "cy": 49,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 78,
-            "cy": 71,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 130,
-            "cy": 35,
-            "r": 6
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 130,
-            "cy": 60,
-            "r": 6
-          }
-        }
-      ]
+      "label": "8 ÷ 3 = 2 remainder 2",
+      "description": "The first two groups contain three objects each. The last group contains the two left over.",
+      "count": [
+        3,
+        3,
+        2
+      ],
+      "alt": "The first two groups contain three objects each. The last group contains the two left over."
     }
   ],
   "formulas": [
