@@ -88,15 +88,16 @@ async function render(){
  if(title==='Visual guide'){
  const grid=document.createElement('div');grid.className='visual-grid';
  for(const v of value){const figure=document.createElement('figure');figure.className='visual-card';
- const countValue=Number.isInteger(v.count)&&v.count>=0&&v.count<=30?v.count:null;
- if(countValue!==null){
+ const quantities=Array.isArray(v.count)?v.count:Number.isInteger(v.count)?(v.count===0?[0]:Array.from({length:Math.ceil(v.count/10)},(_,i)=>Math.min(10,v.count-i*10))):null;
+ if(quantities&&quantities.length>0&&quantities.length<=10&&quantities.every(n=>Number.isInteger(n)&&n>=0&&n<=30)&&quantities.reduce((a,b)=>a+b,0)<=30){
  figure.classList.add('count-card');
  const emojis=['🍎','🍌','🍐','🍊','🍇','🍓','🍒','🐟','🐱','🐶','⭐','⚽','🌸','🍉','🐢','🐰','🚗','🎈'];
  const emoji=emojis[Math.floor(Math.random()*emojis.length)];
- const count=document.createElement('div');count.className='count-objects';count.setAttribute('role','img');count.setAttribute('aria-label',countValue+' objects');
- if(countValue>10){count.style.display='flex';count.style.flexDirection='column';count.style.gap='6px'}
- for(let i=0;i<countValue;i+=10){const group=document.createElement('div');group.className='count-group';group.style.display='grid';group.style.gridTemplateColumns='repeat(5,minmax(0,1fr))';group.style.gap='3px';if(countValue>10&&countValue-i>=10){group.style.border='1px solid var(--line)';group.style.borderRadius='6px';group.style.padding='3px'}for(let j=0;j<Math.min(10,countValue-i);j++){const object=document.createElement('span');object.setAttribute('aria-hidden','true');object.textContent=emoji;group.append(object)}if(countValue<=10){count.append(...group.children)}else{count.append(group)}}
- const caption=document.createElement('figcaption');const number=document.createElement('strong');number.textContent=v.label??String(countValue);const word=document.createElement('p');word.textContent=v.description||'';caption.append(number,word);figure.append(count,caption);grid.append(figure);continue
+ const count=document.createElement('div');count.className='count-objects';count.setAttribute('role','img');count.setAttribute('aria-label',v.alt||quantities.join(', ')+' objects in groups');
+ const grouped=Array.isArray(v.count)||quantities.length>1;
+ if(grouped)count.classList.add('count-grouped');
+ for(const n of quantities){const group=document.createElement('div');group.className='count-group';if(Array.isArray(v.count)||n===10&&grouped)group.classList.add('count-box');for(let j=0;j<n;j++){const object=document.createElement('span');object.setAttribute('aria-hidden','true');object.textContent=emoji;group.append(object)}count.append(group)}
+ const caption=document.createElement('figcaption');const number=document.createElement('strong');number.textContent=v.label??String(v.count);const word=document.createElement('p');word.textContent=v.description||'';caption.append(number,word);figure.append(count,caption);grid.append(figure);continue
  }
  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 160 100');svg.setAttribute('role','img');svg.setAttribute('aria-label',v.alt||v.label);
  for(const item of v.elements||[]){if(!['circle','ellipse','rect','polygon','polyline','line','path','text'].includes(item.tag))continue;const el=document.createElementNS('http://www.w3.org/2000/svg',item.tag);for(const [key,val] of Object.entries(item.attrs||{})){if(['x','y','x1','x2','y1','y2','cx','cy','r','rx','ry','width','height','points','d','fill','stroke','stroke-width','font-size','text-anchor','stroke-dasharray'].includes(key))el.setAttribute(key,String(val))}if(item.tag==='text')el.textContent=item.text||'';svg.append(el)}
