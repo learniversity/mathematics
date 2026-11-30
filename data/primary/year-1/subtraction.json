@@ -70,5 +70,25 @@
   "relatedTopics": [
     "primary-1-addition",
     "primary-1-multiplication"
+  ],
+  "visuals": [
+    {
+      "label": "9 − 4 = 5",
+      "description": "Start with nine objects. Remove the second group of four; five remain.",
+      "count": [
+        5,
+        4
+      ],
+      "alt": "Start with nine objects. Remove the second group of four; five remain."
+    },
+    {
+      "label": "12 − 3 = 9",
+      "description": "Remove the second group of three; nine remain.",
+      "count": [
+        9,
+        3
+      ],
+      "alt": "Remove the second group of three; nine remain."
+    }
   ]
 }
