@@ -44,5 +44,26 @@
   "summary": "Division can mean sharing a quantity equally or finding how many equal groups fit into it.",
   "relatedTopics": [
     "primary-1-multiplication"
+  ],
+  "visuals": [
+    {
+      "label": "12 ÷ 3 = 4",
+      "description": "Share twelve objects equally into three groups of four.",
+      "count": [
+        4,
+        4,
+        4
+      ],
+      "alt": "Share twelve objects equally into three groups of four."
+    },
+    {
+      "label": "10 ÷ 2 = 5",
+      "description": "Share ten objects equally into two groups of five.",
+      "count": [
+        5,
+        5
+      ],
+      "alt": "Share ten objects equally into two groups of five."
+    }
   ]
 }
