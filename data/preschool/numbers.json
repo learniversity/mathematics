@@ -9,584 +9,68 @@
     {
       "label": "0",
       "description": "zero",
-      "alt": "Zero objects",
-      "elements": [],
-      "emoji": ""
+      "alt": "0 objects: zero",
+      "count": 0
     },
     {
       "label": "1",
       "description": "one",
-      "alt": "1 apple",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍎"
+      "alt": "1 objects: one",
+      "count": 1
     },
     {
       "label": "2",
       "description": "two",
-      "alt": "2 bananas",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍌"
+      "alt": "2 objects: two",
+      "count": 2
     },
     {
       "label": "3",
       "description": "three",
-      "alt": "3 strawberries",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍓"
+      "alt": "3 objects: three",
+      "count": 3
     },
     {
       "label": "4",
       "description": "four",
-      "alt": "4 fish",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🐟"
+      "alt": "4 objects: four",
+      "count": 4
     },
     {
       "label": "5",
       "description": "five",
-      "alt": "5 stars",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "⭐"
+      "alt": "5 objects: five",
+      "count": 5
     },
     {
       "label": "6",
       "description": "six",
-      "alt": "6 flowers",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🌸"
+      "alt": "6 objects: six",
+      "count": 6
     },
     {
       "label": "7",
       "description": "seven",
-      "alt": "7 oranges",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍊"
+      "alt": "7 objects: seven",
+      "count": 7
     },
     {
       "label": "8",
       "description": "eight",
-      "alt": "8 footballs",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "⚽"
+      "alt": "8 objects: eight",
+      "count": 8
     },
     {
       "label": "9",
       "description": "nine",
-      "alt": "9 green apples",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍏"
+      "alt": "9 objects: nine",
+      "count": 9
     },
     {
       "label": "10",
       "description": "ten",
-      "alt": "10 cherries",
-      "elements": [
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 26,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 24,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 52,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 80,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 108,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "cx": 136,
-            "cy": 50,
-            "r": 7,
-            "fill": "currentColor"
-          }
-        }
-      ],
-      "emoji": "🍒"
+      "alt": "10 objects: ten",
+      "count": 10
     }
   ],
   "rules": [
