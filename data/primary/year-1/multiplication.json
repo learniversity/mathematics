@@ -45,5 +45,26 @@
   "relatedTopics": [
     "primary-1-subtraction",
     "primary-1-division"
+  ],
+  "visuals": [
+    {
+      "label": "3 × 4 = 12",
+      "description": "Three equal groups of four objects.",
+      "count": [
+        4,
+        4,
+        4
+      ],
+      "alt": "Three equal groups of four objects."
+    },
+    {
+      "label": "2 × 5 = 10",
+      "description": "Two equal groups of five objects.",
+      "count": [
+        5,
+        5
+      ],
+      "alt": "Two equal groups of five objects."
+    }
   ]
 }
