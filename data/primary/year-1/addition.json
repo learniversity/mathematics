@@ -74,5 +74,25 @@
   "relatedTopics": [
     "primary-1-place-value",
     "primary-1-subtraction"
+  ],
+  "visuals": [
+    {
+      "label": "4 + 3 = 7",
+      "description": "Combine four objects and three objects.",
+      "count": [
+        4,
+        3
+      ],
+      "alt": "Combine four objects and three objects."
+    },
+    {
+      "label": "8 + 5 = 13",
+      "description": "Combine the two groups to make thirteen.",
+      "count": [
+        8,
+        5
+      ],
+      "alt": "Combine the two groups to make thirteen."
+    }
   ]
 }
