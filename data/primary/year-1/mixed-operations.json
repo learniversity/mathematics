@@ -5,7 +5,17 @@
   "category": "Arithmetic",
   "introduction": "Learn mixed addition and subtraction through explanations and practice.",
   "definition": "When an expression contains only addition and subtraction and no brackets, calculate from left to right. Use the result of each step in the next step.",
-  "visuals": [],
+  "visuals": [
+    {
+      "label": "6 + 4 − 3 = 7",
+      "description": "The first two groups of six and four make ten. Remove three of these ten objects to leave seven.",
+      "count": [
+        6,
+        4
+      ],
+      "alt": "The first two groups of six and four make ten. Remove three of these ten objects to leave seven."
+    }
+  ],
   "formulas": [
     {
       "expression": "18 + 7 − 5 = 25 − 5 = 20",
