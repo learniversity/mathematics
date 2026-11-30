@@ -99,6 +99,17 @@
           "text": "6"
         }
       ]
+    },
+    {
+      "label": "14 ÷ 4 = 3 remainder 2",
+      "description": "The first three groups contain four objects each. The last two objects are left over. This illustrates grouping by four before using long division.",
+      "count": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "alt": "The first three groups contain four objects each. The last two objects are left over. This illustrates grouping by four before using long division."
     }
   ],
   "formulas": [
