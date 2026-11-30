@@ -88,10 +88,7 @@ async function render(){
  if(title==='Visual guide'){
  const grid=document.createElement('div');grid.className='visual-grid';
  for(const v of value){const figure=document.createElement('figure');figure.className='visual-card';
- const numericCount=String(v.label??'').trim()!==''?Number(v.label):NaN;
- const dots=Array.isArray(v.elements)?v.elements.filter(item=>item.tag==='circle'):[];
- const isCountingLevel=t.level==='preschool'||t.level==='primary-1'||t.level==='primary-2';
- const countValue=Number.isInteger(v.count)&&v.count>=0&&v.count<=30?v.count:isCountingLevel&&Number.isInteger(numericCount)&&numericCount>=0&&numericCount<=30&&Array.isArray(v.elements)&&dots.length===numericCount&&v.elements.every(item=>item.tag==='circle'||(item.tag==='rect'&&item.attrs?.fill==='none'))?numericCount:null;
+ const countValue=Number.isInteger(v.count)&&v.count>=0&&v.count<=30?v.count:null;
  if(countValue!==null){
  figure.classList.add('count-card');
  const emojis=['🍎','🍌','🍐','🍊','🍇','🍓','🍒','🐟','🐱','🐶','⭐','⚽','🌸','🍉','🐢','🐰','🚗','🎈'];
