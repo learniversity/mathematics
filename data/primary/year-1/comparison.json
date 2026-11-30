@@ -5,7 +5,26 @@
   "category": "Arithmetic",
   "introduction": "Learn comparing and ordering numbers through explanations and practice.",
   "definition": "Compare whole numbers by checking the tens digit first, then the ones digit. The symbols >, < and = mean greater than, less than and equal to.",
-  "visuals": [],
+  "visuals": [
+    {
+      "label": "4 < 7",
+      "description": "The first group has four objects and the second has seven.",
+      "count": [
+        4,
+        7
+      ],
+      "alt": "The first group has four objects and the second has seven."
+    },
+    {
+      "label": "6 = 6",
+      "description": "Both groups have six objects.",
+      "count": [
+        6,
+        6
+      ],
+      "alt": "Both groups have six objects."
+    }
+  ],
   "formulas": [
     {
       "expression": "47 < 52",
