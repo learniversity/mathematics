@@ -8,32 +8,12 @@
   "visuals": [
     {
       "label": "2 + 3 = 5",
-      "description": "Two dots and three dots make five.",
-      "elements": [
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 30,
-            "font-size": 17,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● + ● ● ●"
-        },
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 70,
-            "font-size": 19,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ● ● ●"
-        }
+      "description": "Combine the two groups to make five objects.",
+      "count": [
+        2,
+        3
       ],
-      "alt": "2 + 3 = 5"
+      "alt": "Combine the two groups to make five objects."
     }
   ],
   "formulas": [
