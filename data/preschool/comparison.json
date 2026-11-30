@@ -7,62 +7,31 @@
   "definition": "More means a larger quantity, less means a smaller quantity, and equal means the same quantity.",
   "visuals": [
     {
-      "label": "More",
-      "description": "Five is more than two.",
-      "elements": [
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 35,
-            "font-size": 19,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ● ● ●"
-        },
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 72,
-            "font-size": 19,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ●"
-        }
+      "label": "5 > 2",
+      "description": "The first group has five objects; the second has two.",
+      "count": [
+        5,
+        2
       ],
-      "alt": "More"
+      "alt": "The first group has five objects; the second has two."
     },
     {
-      "label": "Equal",
-      "description": "Both groups have three.",
-      "elements": [
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 35,
-            "font-size": 20,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ●"
-        },
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 72,
-            "font-size": 20,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ●"
-        }
+      "label": "3 = 3",
+      "description": "Both groups have three objects.",
+      "count": [
+        3,
+        3
       ],
-      "alt": "Equal"
+      "alt": "Both groups have three objects."
+    },
+    {
+      "label": "2 < 4",
+      "description": "Two objects are fewer than four.",
+      "count": [
+        2,
+        4
+      ],
+      "alt": "Two objects are fewer than four."
     }
   ],
   "formulas": [
