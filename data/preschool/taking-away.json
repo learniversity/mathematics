@@ -8,44 +8,12 @@
   "visuals": [
     {
       "label": "5 − 2 = 3",
-      "description": "Two of five dots are taken away.",
-      "elements": [
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 30,
-            "font-size": 19,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ● ● ●"
-        },
-        {
-          "tag": "line",
-          "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 3,
-            "x1": 93,
-            "y1": 23,
-            "x2": 136,
-            "y2": 23
-          }
-        },
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 80,
-            "y": 70,
-            "font-size": 20,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "● ● ●"
-        }
+      "description": "Start with five objects. Take away the second group of two; three remain in the first group.",
+      "count": [
+        3,
+        2
       ],
-      "alt": "5 − 2 = 3"
+      "alt": "Start with five objects. Take away the second group of two; three remain in the first group."
     }
   ],
   "formulas": [
