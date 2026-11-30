@@ -5,7 +5,26 @@
   "category": "Arithmetic",
   "introduction": "Explore number bonds and number patterns using everyday examples.",
   "definition": "A number bond shows two parts that combine to make a total. Count in ones, twos, fives and tens to recognise repeating increases or decreases.",
-  "visuals": [],
+  "visuals": [
+    {
+      "label": "7 + 3 = 10",
+      "description": "Seven and three are two parts of ten.",
+      "count": [
+        7,
+        3
+      ],
+      "alt": "Seven and three are two parts of ten."
+    },
+    {
+      "label": "6 + 4 = 10",
+      "description": "Another way to make ten.",
+      "count": [
+        6,
+        4
+      ],
+      "alt": "Another way to make ten."
+    }
+  ],
   "formulas": [],
   "examples": [
     {
