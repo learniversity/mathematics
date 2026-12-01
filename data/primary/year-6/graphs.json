@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Statistics",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through interpreting and comparing statistical graphs.",
-  "definition": "Choose graphs appropriate to the data: bar charts compare categories, line graphs show ordered changes, and pie charts show parts of a whole. Read scales, units and axis ranges carefully. A truncated axis can exaggerate visual differences.",
+  "definition": "Choose graphs appropriate to the data: bar charts compare categories, line graphs show ordered changes, and pie charts show parts of a whole. Read scales, units and axis ranges carefully. A truncated axis can exaggerate visual differences. To complete a pie chart, find the total quantity, calculate each share of 360°, mark the sectors from the centre using a protractor and label them. A 45° sector represents one eighth, 90° one quarter, and 180° one half.",
   "visuals": [
     {
       "label": "72° sector",
@@ -43,12 +43,95 @@
           "text": "20%"
         }
       ]
+    },
+    {
+      "label": "Completed pie chart: 40 pupils",
+      "description": "Football 20 (180°), badminton 10 (90°), swimming 5 (45°), running 5 (45°).",
+      "alt": "Four labelled sectors of 180, 90, 45 and 45 degrees.",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M55 50 L55 10 A40 40 0 0 1 55 90 Z",
+            "fill": "#6096ba",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M55 50 L55 90 A40 40 0 0 1 15 50 Z",
+            "fill": "#9dc183",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M55 50 L15 50 A40 40 0 0 1 26.72 21.72 Z",
+            "fill": "#e4b363",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M55 50 L26.72 21.72 A40 40 0 0 1 55 10 Z",
+            "fill": "#b8a1d9",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 18,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Football 180°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 37,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Badminton 90°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 56,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Swimming 45°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Running 45°"
+        }
+      ]
     }
   ],
   "formulas": [
     {
       "expression": "Sector angle = category fraction × 360°",
       "description": "Pie chart."
+    },
+    {
+      "expression": "Missing sector angle = 360° − sum of known angles",
+      "description": "Complete a pie chart."
     }
   ],
   "examples": [
@@ -65,6 +148,27 @@
         "Difference=30; 30÷120×100."
       ],
       "answer": "25% increase"
+    },
+    {
+      "question": "A class of 40 pupils has 20 choosing football, 10 badminton, 5 swimming and 5 running. Give the four sector angles in that order.",
+      "steps": [
+        "20/40 × 360 = 180; 10/40 × 360 = 90; 5/40 × 360 = 45 for each remaining category. Draw and label each sector."
+      ],
+      "answer": "180°, 90°, 45°, 45°"
+    },
+    {
+      "question": "A pie chart has sectors 180°, 90° and 45°. Find the missing angle in degrees.",
+      "steps": [
+        "360 − 180 − 90 − 45 = 45."
+      ],
+      "answer": "45"
+    },
+    {
+      "question": "8 of 64 pupils choose cycling. Find the sector angle in degrees.",
+      "steps": [
+        "8 ÷ 64 × 360 = 45."
+      ],
+      "answer": "45"
     }
   ],
   "exercises": [
@@ -123,9 +227,65 @@
       "question": "A pie chart shows 30% red and 45% blue. What percentage is left?",
       "answer": 25,
       "solution": "100 − 30 − 45 = 25. Answer: 25"
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A class of 40 pupils has 20 choosing football, 10 badminton, 5 swimming and 5 running. Give the four sector angles in that order.",
+      "answer": "180°, 90°, 45°, 45°",
+      "solution": "20/40 × 360 = 180; 10/40 × 360 = 90; 5/40 × 360 = 45 for each remaining category. Draw and label each sector."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A pie chart has sectors 180°, 90° and 45°. Find the missing angle in degrees.",
+      "answer": 45,
+      "solution": "360 − 180 − 90 − 45 = 45."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "8 of 64 pupils choose cycling. Find the sector angle in degrees.",
+      "answer": 45,
+      "solution": "8 ÷ 64 × 360 = 45."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "12 of 48 pupils choose chess. Find the angle in degrees.",
+      "answer": 90,
+      "solution": "12 ÷ 48 × 360 = 90."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "30 of 60 pupils choose reading. Find the angle in degrees.",
+      "answer": 180,
+      "solution": "30 ÷ 60 × 360 = 180."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A 45° sector represents how many of 80 pupils?",
+      "answer": 10,
+      "solution": "45 ÷ 360 × 80 = 10."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "Two sectors are 90° each and one is 180°. How many degrees remain?",
+      "answer": 0,
+      "solution": "360 − 90 − 90 − 180 = 0."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A 180° sector represents how many of 56 pupils?",
+      "answer": 28,
+      "solution": "180 ÷ 360 × 56 = 28."
     }
   ],
-  "summary": "Choose graphs appropriate to the data: bar charts compare categories, line graphs show ordered changes, and pie charts show parts of a whole. Read scales, units and axis ranges carefully. A truncated axis can exaggerate visual differences.",
+  "summary": "Choose graphs appropriate to the data: bar charts compare categories, line graphs show ordered changes, and pie charts show parts of a whole. Read scales, units and axis ranges carefully. A truncated axis can exaggerate visual differences. To complete a pie chart, find the total quantity, calculate each share of 360°, mark the sectors from the centre using a protractor and label them. A 45° sector represents one eighth, 90° one quarter, and 180° one half.",
   "relatedTopics": [
     "secondary-2-frequency-table-measures",
     "secondary-4-combined-probability"

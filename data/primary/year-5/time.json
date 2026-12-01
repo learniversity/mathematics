@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Measurement",
   "introduction": "Build on earlier mathematics by studying elapsed time and timetables.",
-  "definition": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates.",
+  "definition": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating.",
   "visuals": [
     {
       "label": "08:47 to 11:23",
@@ -159,6 +159,14 @@
     {
       "expression": "1 h = 60 min",
       "description": "Time conversion."
+    },
+    {
+      "expression": "1 day = 24 h; 1 year = 12 months",
+      "description": "Convert fractions and decimals of days and years."
+    },
+    {
+      "expression": "1 decade = 10 years; 1 century = 10 decades = 100 years",
+      "description": "Convert longer time units."
     }
   ],
   "examples": [
@@ -183,6 +191,41 @@
         "90 + 45 = 135 minutes."
       ],
       "answer": "2 hours 15 minutes"
+    },
+    {
+      "question": "Convert 3/4 day to hours.",
+      "steps": [
+        "24 × 3/4 = 18 hours."
+      ],
+      "answer": "18"
+    },
+    {
+      "question": "Convert 2/3 year to months.",
+      "steps": [
+        "12 × 2/3 = 8 months."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "Convert 4/5 decade to years.",
+      "steps": [
+        "10 × 4/5 = 8 years."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "Convert 3/5 century to decades.",
+      "steps": [
+        "10 × 3/5 = 6 decades."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "Convert 3/4 century to years.",
+      "steps": [
+        "100 × 3/4 = 75 years."
+      ],
+      "answer": "75"
     }
   ],
   "exercises": [
@@ -283,9 +326,79 @@
       "question": "Convert 2.5 days to hours.",
       "answer": 60,
       "solution": "2.5 × 24 = 60. Answer: 60"
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "Convert 3/4 day to hours.",
+      "answer": 18,
+      "solution": "24 × 3/4 = 18 hours."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "Convert 2/3 year to months.",
+      "answer": 8,
+      "solution": "12 × 2/3 = 8 months."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "Convert 4/5 decade to years.",
+      "answer": 8,
+      "solution": "10 × 4/5 = 8 years."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "Convert 3/5 century to decades.",
+      "answer": 6,
+      "solution": "10 × 3/5 = 6 decades."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "Convert 3/4 century to years.",
+      "answer": 75,
+      "solution": "100 × 3/4 = 75 years."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "Convert 0.6 century to decades.",
+      "answer": 6,
+      "solution": "0.6 × 10 = 6 decades."
+    },
+    {
+      "id": "q21",
+      "type": "numeric",
+      "question": "Convert 1.25 centuries to years.",
+      "answer": 125,
+      "solution": "1.25 × 100 = 125 years."
+    },
+    {
+      "id": "q22",
+      "type": "numeric",
+      "question": "Convert 0.75 year to months.",
+      "answer": 9,
+      "solution": "0.75 × 12 = 9 months."
+    },
+    {
+      "id": "q23",
+      "type": "numeric",
+      "question": "Convert 0.5 decade to years.",
+      "answer": 5,
+      "solution": "0.5 × 10 = 5 years."
+    },
+    {
+      "id": "q24",
+      "type": "numeric",
+      "question": "Add 1/4 day and 6 hours. Answer in hours.",
+      "answer": 12,
+      "solution": "24 × 1/4 + 6 = 12 hours."
     }
   ],
-  "summary": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates.",
+  "summary": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating.",
   "relatedTopics": [
     "primary-5-money",
     "secondary-2-speed-distance-time"

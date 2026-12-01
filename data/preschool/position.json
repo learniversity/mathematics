@@ -1,0 +1,202 @@
+{
+  "id": "preschool-position",
+  "title": "Position of Objects",
+  "level": "preschool",
+  "category": "Geometry",
+  "introduction": "Look at where objects are.",
+  "definition": "Use above, below, in front of, behind, inside and outside to describe where something is. Its position is described compared with another object.",
+  "visuals": [
+    {
+      "label": "Above and below",
+      "description": "The ball is above the box. The box is below the ball.",
+      "alt": "A circle above a square.",
+      "elements": [
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 20,
+            "r": 12,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 55,
+            "y": 48,
+            "width": 50,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Inside and outside",
+      "description": "One ball is inside the box and one ball is outside.",
+      "alt": "One circle inside a rectangle and one outside.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "width": 80,
+            "height": 70,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 55,
+            "cy": 50,
+            "r": 12,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 125,
+            "cy": 50,
+            "r": 12,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    }
+  ],
+  "formulas": [],
+  "examples": [
+    {
+      "question": "A bird flies over a tree. Is the bird above or below the tree?",
+      "steps": [
+        "The bird is higher than the tree."
+      ],
+      "answer": "above"
+    },
+    {
+      "question": "A cat hides under a table. Is it above or below?",
+      "steps": [
+        "The cat is lower than the table."
+      ],
+      "answer": "below"
+    },
+    {
+      "question": "A toy is in a closed box. Is it inside or outside?",
+      "steps": [
+        "The box surrounds the toy."
+      ],
+      "answer": "inside"
+    },
+    {
+      "question": "A ball lies beside a basket, not in it. Inside or outside?",
+      "steps": [
+        "The ball is not in the basket."
+      ],
+      "answer": "outside"
+    },
+    {
+      "question": "You stand facing a door. Is the door in front of or behind you?",
+      "steps": [
+        "You face the door."
+      ],
+      "answer": "in front of"
+    },
+    {
+      "question": "Your bag is on your back. Is it in front of or behind you?",
+      "steps": [
+        "Your back is behind you."
+      ],
+      "answer": "behind"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "A bird flies over a tree. Is the bird above or below the tree?",
+      "answer": "above",
+      "solution": "The bird is higher than the tree."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "A cat hides under a table. Is it above or below?",
+      "answer": "below",
+      "solution": "The cat is lower than the table."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "A toy is in a closed box. Is it inside or outside?",
+      "answer": "inside",
+      "solution": "The box surrounds the toy."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "A ball lies beside a basket, not in it. Inside or outside?",
+      "answer": "outside",
+      "solution": "The ball is not in the basket."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "You stand facing a door. Is the door in front of or behind you?",
+      "answer": "in front of",
+      "solution": "You face the door."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Your bag is on your back. Is it in front of or behind you?",
+      "answer": "behind",
+      "solution": "Your back is behind you."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "A lamp hangs over a desk. Is the desk above or below the lamp?",
+      "answer": "below",
+      "solution": "The desk is lower."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A pencil is in a pencil case. Is it inside or outside?",
+      "answer": "inside",
+      "solution": "It is in the case."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A child stands facing you. Is the child in front of or behind you?",
+      "answer": "in front of",
+      "solution": "The child is ahead of you."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "A dog stands behind a chair. Where is the dog?",
+      "answer": "behind",
+      "solution": "The chair is in front of the dog."
+    }
+  ],
+  "summary": "Describe positions using above, below, in front of, behind, inside and outside.",
+  "relatedTopics": [
+    "preschool-shapes"
+  ]
+}

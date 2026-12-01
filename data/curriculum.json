@@ -148,6 +148,12 @@
       "path": "data/preschool/measurement.json"
     },
     {
+      "id": "preschool-position",
+      "title": "Position of Objects",
+      "level": "preschool",
+      "path": "data/preschool/position.json"
+    },
+    {
       "id": "primary-1-whole-numbers",
       "level": "primary-1",
       "title": "Whole Numbers",
@@ -324,7 +330,7 @@
     {
       "id": "primary-2-rounding",
       "level": "primary-2",
-      "title": "Rounding to the Nearest Ten",
+      "title": "Rounding to Tens and Hundreds",
       "path": "data/primary/year-2/rounding.json"
     },
     {
@@ -486,7 +492,7 @@
     {
       "id": "primary-3-rounding",
       "level": "primary-3",
-      "title": "Rounding to Tens and Hundreds",
+      "title": "Rounding to Tens, Hundreds and Thousands",
       "path": "data/primary/year-3/rounding.json"
     },
     {

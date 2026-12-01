@@ -1,10 +1,10 @@
 {
   "id": "primary-3-rounding",
-  "title": "Rounding to Tens and Hundreds",
+  "title": "Rounding to Tens, Hundreds and Thousands",
   "level": "primary-3",
   "category": "Arithmetic",
-  "introduction": "Develop Primary 3 skills in rounding to tens and hundreds.",
-  "definition": "To round to the nearest ten, inspect the ones digit. To round to the nearest hundred, inspect the tens digit. Digits 0–4 round down and 5–9 round up; replace lower places with zeros.",
+  "introduction": "Practise rounding whole numbers to the nearest ten, hundred and thousand.",
+  "definition": "To round to the nearest ten, inspect the ones digit. To round to the nearest hundred, inspect the tens digit. Digits 0–4 round down and 5–9 round up; replace lower places with zeros. To round to the nearest thousand, inspect the hundreds digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "visuals": [
     {
       "label": "2,467 → 2,500",
@@ -92,6 +92,66 @@
           "text": "2467"
         }
       ]
+    },
+    {
+      "label": "2700 rounds to 3000",
+      "description": "2700 is closer to 3000 than 2000.",
+      "alt": "Number line from 2000 to 3000 with 2700 marked.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 15,
+            "y1": 50,
+            "x2": 145,
+            "y2": 50,
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 106,
+            "cy": 50,
+            "r": 4,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 75,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2000"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 145,
+            "y": 75,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3000"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 106,
+            "y": 32,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2700"
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -109,6 +169,27 @@
         "The ones digit is 4, so round down."
       ],
       "answer": "3980"
+    },
+    {
+      "question": "Round 2,349 to the nearest thousand.",
+      "steps": [
+        "2349 lies between 2000 and 3000; the hundreds digit is 3, so round to 2000."
+      ],
+      "answer": "2000"
+    },
+    {
+      "question": "Round 2,500 to the nearest thousand.",
+      "steps": [
+        "2500 lies between 2000 and 3000; the hundreds digit is 5, so round to 3000."
+      ],
+      "answer": "3000"
+    },
+    {
+      "question": "Round 6,789 to the nearest thousand.",
+      "steps": [
+        "6789 lies between 6000 and 7000; the hundreds digit is 7, so round to 7000."
+      ],
+      "answer": "7000"
     }
   ],
   "exercises": [
@@ -153,9 +234,65 @@
       "question": "Round 1,050 to nearest hundred.",
       "answer": 1100,
       "solution": "1,050 is halfway between 1,000 and 1,100; round up to 1,100."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Round 2,349 to the nearest thousand.",
+      "answer": 2000,
+      "solution": "2349 lies between 2000 and 3000; the hundreds digit is 3, so round to 2000."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Round 2,500 to the nearest thousand.",
+      "answer": 3000,
+      "solution": "2500 lies between 2000 and 3000; the hundreds digit is 5, so round to 3000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Round 6,789 to the nearest thousand.",
+      "answer": 7000,
+      "solution": "6789 lies between 6000 and 7000; the hundreds digit is 7, so round to 7000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Round 9,000 to the nearest thousand.",
+      "answer": 9000,
+      "solution": "9000 is already a multiple of 1000."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Round 499 to the nearest thousand.",
+      "answer": 0,
+      "solution": "499 lies between 0 and 1000; the hundreds digit is 4, so round to 0."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Round 9,500 to the nearest thousand.",
+      "answer": 10000,
+      "solution": "9500 lies between 9000 and 10000; the hundreds digit is 5, so round to 10000."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Round 7,499 to the nearest thousand.",
+      "answer": 7000,
+      "solution": "7499 lies between 7000 and 8000; the hundreds digit is 4, so round to 7000."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Round 8,001 to the nearest thousand.",
+      "answer": 8000,
+      "solution": "8001 lies between 8000 and 9000; the hundreds digit is 0, so round to 8000."
     }
   ],
-  "summary": "To round to the nearest ten, inspect the ones digit. To round to the nearest hundred, inspect the tens digit. Digits 0–4 round down and 5–9 round up; replace lower places with zeros.",
+  "summary": "To round to the nearest ten, inspect the ones digit. To round to the nearest hundred, inspect the tens digit. Digits 0–4 round down and 5–9 round up; replace lower places with zeros. To round to the nearest thousand, inspect the hundreds digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "relatedTopics": [
     "primary-3-comparison",
     "primary-3-addition"

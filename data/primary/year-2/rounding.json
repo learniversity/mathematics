@@ -1,10 +1,10 @@
 {
   "id": "primary-2-rounding",
-  "title": "Rounding to the Nearest Ten",
+  "title": "Rounding to Tens and Hundreds",
   "level": "primary-2",
   "category": "Arithmetic",
-  "introduction": "Build on Primary 1 knowledge and practise rounding to the nearest ten.",
-  "definition": "Rounding replaces a number with a nearby multiple of ten. If the ones digit is 0–4, round down; if it is 5–9, round up. A number already ending in zero stays unchanged.",
+  "introduction": "Practise rounding whole numbers to the nearest ten and hundred.",
+  "definition": "Rounding replaces a number with a nearby multiple of ten. If the ones digit is 0–4, round down; if it is 5–9, round up. A number already ending in zero stays unchanged. To round to the nearest hundred, inspect the tens digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "visuals": [
     {
       "label": "67 rounds to 70",
@@ -200,6 +200,66 @@
           }
         }
       ]
+    },
+    {
+      "label": "270 rounds to 300",
+      "description": "270 is closer to 300 than 200.",
+      "alt": "Number line from 200 to 300 with 270 marked.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 15,
+            "y1": 50,
+            "x2": 145,
+            "y2": 50,
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 106,
+            "cy": 50,
+            "r": 4,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 75,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "200"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 145,
+            "y": 75,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "300"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 106,
+            "y": 32,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "270"
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -218,6 +278,27 @@
         "The ones digit is 5, so round up."
       ],
       "answer": "250"
+    },
+    {
+      "question": "Round 249 to the nearest hundred.",
+      "steps": [
+        "249 lies between 200 and 300; the tens digit is 4, so round to 200."
+      ],
+      "answer": "200"
+    },
+    {
+      "question": "Round 250 to the nearest hundred.",
+      "steps": [
+        "250 lies between 200 and 300; the tens digit is 5, so round to 300."
+      ],
+      "answer": "300"
+    },
+    {
+      "question": "Round 376 to the nearest hundred.",
+      "steps": [
+        "376 lies between 300 and 400; the tens digit is 7, so round to 400."
+      ],
+      "answer": "400"
     }
   ],
   "exercises": [
@@ -262,9 +343,65 @@
       "question": "Round 760 to the nearest ten.",
       "answer": 760,
       "solution": "760 ÷ 10 = 76 with no remainder; it is already a multiple of ten."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Round 249 to the nearest hundred.",
+      "answer": 200,
+      "solution": "249 lies between 200 and 300; the tens digit is 4, so round to 200."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Round 250 to the nearest hundred.",
+      "answer": 300,
+      "solution": "250 lies between 200 and 300; the tens digit is 5, so round to 300."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Round 376 to the nearest hundred.",
+      "answer": 400,
+      "solution": "376 lies between 300 and 400; the tens digit is 7, so round to 400."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Round 900 to the nearest hundred.",
+      "answer": 900,
+      "solution": "900 is already a multiple of 100."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Round 49 to the nearest hundred.",
+      "answer": 0,
+      "solution": "49 lies between 0 and 100; the tens digit is 4, so round to 0."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Round 950 to the nearest hundred.",
+      "answer": 1000,
+      "solution": "950 lies between 900 and 1000; the tens digit is 5, so round to 1000."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Round 645 to the nearest hundred.",
+      "answer": 600,
+      "solution": "645 lies between 600 and 700; the tens digit is 4, so round to 600."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Round 701 to the nearest hundred.",
+      "answer": 700,
+      "solution": "701 lies between 700 and 800; the tens digit is 0, so round to 700."
     }
   ],
-  "summary": "Rounding replaces a number with a nearby multiple of ten. If the ones digit is 0–4, round down; if it is 5–9, round up. A number already ending in zero stays unchanged.",
+  "summary": "Rounding replaces a number with a nearby multiple of ten. If the ones digit is 0–4, round down; if it is 5–9, round up. A number already ending in zero stays unchanged. To round to the nearest hundred, inspect the tens digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "relatedTopics": [
     "primary-2-comparison",
     "primary-2-addition"
