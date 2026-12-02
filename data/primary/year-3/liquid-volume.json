@@ -1,0 +1,166 @@
+{
+  "id": "primary-3-liquid-volume",
+  "title": "Liquid Volume: Conversions and Calculations",
+  "level": "primary-3",
+  "category": "Measurement",
+  "introduction": "Liquid volume is measured in litres and millilitres. 1 L equals 1000 mL.",
+  "definition": "Liquid volume is measured in litres and millilitres. 1 L equals 1000 mL.",
+  "rules": [
+    "Use a common unit before calculating.",
+    "Add, subtract, multiply or divide liquid volumes; record units."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "Convert 2 L 350 mL to mL.",
+      "steps": [
+        "2 × 1000 + 350 = 2350."
+      ],
+      "answer": "2350"
+    },
+    {
+      "question": "Convert 4 L 75 mL to mL.",
+      "steps": [
+        "4 × 1000 + 75 = 4075."
+      ],
+      "answer": "4075"
+    },
+    {
+      "question": "Convert 6 L 800 mL to mL.",
+      "steps": [
+        "6 × 1000 + 800 = 6800."
+      ],
+      "answer": "6800"
+    },
+    {
+      "question": "Convert 1 L 250 mL to mL.",
+      "steps": [
+        "1 × 1000 + 250 = 1250."
+      ],
+      "answer": "1250"
+    },
+    {
+      "question": "Add 1250 mL, 350 mL and 400 mL. Total in mL?",
+      "steps": [
+        "1250+350+400=2000."
+      ],
+      "answer": "2000"
+    },
+    {
+      "question": "Add 2400 mL, 600 mL and 750 mL. Total in mL?",
+      "steps": [
+        "2400+600+750=3750."
+      ],
+      "answer": "3750"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "Add 3000 mL, 500 mL and 250 mL. Total in mL?",
+      "answer": 3750,
+      "solution": "3000+500+250=3750."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "Add 450 mL, 750 mL and 800 mL. Total in mL?",
+      "answer": 2000,
+      "solution": "450+750+800=2000."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "5000 mL − 1200 mL − 800 mL. Answer in mL.",
+      "answer": 3000,
+      "solution": "5000−1200−800=3000."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "3200 mL − 750 mL − 450 mL. Answer in mL.",
+      "answer": 2000,
+      "solution": "3200−750−450=2000."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "2000 mL − 350 mL − 650 mL. Answer in mL.",
+      "answer": 1000,
+      "solution": "2000−350−650=1000."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "7000 mL − 1500 mL − 2500 mL. Answer in mL.",
+      "answer": 3000,
+      "solution": "7000−1500−2500=3000."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "6 equal quantities of 250 mL. Total in mL?",
+      "answer": 1500,
+      "solution": "250 × 6 = 1500."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "4 equal quantities of 750 mL. Total in mL?",
+      "answer": 3000,
+      "solution": "750 × 4 = 3000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "5 equal quantities of 1200 mL. Total in mL?",
+      "answer": 6000,
+      "solution": "1200 × 5 = 6000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "8 equal quantities of 350 mL. Total in mL?",
+      "answer": 2800,
+      "solution": "350 × 8 = 2800."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Share 3600 mL equally among 6 containers. Each in mL?",
+      "answer": 600,
+      "solution": "3600 ÷ 6 = 600."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Share 4800 mL equally among 8 containers. Each in mL?",
+      "answer": 600,
+      "solution": "4800 ÷ 8 = 600."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Share 2500 mL equally among 5 containers. Each in mL?",
+      "answer": 500,
+      "solution": "2500 ÷ 5 = 500."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Share 4200 mL equally among 7 containers. Each in mL?",
+      "answer": 600,
+      "solution": "4200 ÷ 7 = 600."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A 2 L jug and a 350 mL bottle contain a total of how many millilitres?",
+      "answer": 2350,
+      "solution": "2000 + 350 = 2350."
+    }
+  ],
+  "summary": "Liquid volume is measured in litres and millilitres. 1 L equals 1000 mL.",
+  "relatedTopics": []
+}

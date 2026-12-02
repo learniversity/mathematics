@@ -125,6 +125,34 @@
         "Two triangular faces and three rectangular faces."
       ],
       "answer": "5"
+    },
+    {
+      "question": "Is a cube a prism or non-prism?",
+      "steps": [
+        "It has two congruent parallel polygonal bases joined by flat side faces."
+      ],
+      "answer": "prism"
+    },
+    {
+      "question": "Is a cuboid a prism or non-prism?",
+      "steps": [
+        "It has two congruent parallel polygonal bases joined by flat side faces."
+      ],
+      "answer": "prism"
+    },
+    {
+      "question": "Is a triangular prism a prism or non-prism?",
+      "steps": [
+        "It has two congruent parallel polygonal bases joined by flat side faces."
+      ],
+      "answer": "prism"
+    },
+    {
+      "question": "Is a pentagonal prism a prism or non-prism?",
+      "steps": [
+        "It has two congruent parallel polygonal bases joined by flat side faces."
+      ],
+      "answer": "prism"
     }
   ],
   "exercises": [
@@ -169,11 +197,127 @@
       "question": "Edges of a triangular prism?",
       "answer": 9,
       "solution": "3 + 3 + 3 = 9 edges."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "text",
+      "question": "Is a square pyramid a prism or non-prism?",
+      "answer": "non-prism",
+      "solution": "It does not have two congruent parallel polygonal bases joined by flat side faces."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "text",
+      "question": "Is a cone a prism or non-prism?",
+      "answer": "non-prism",
+      "solution": "It does not have two congruent parallel polygonal bases joined by flat side faces."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "text",
+      "question": "Is a sphere a prism or non-prism?",
+      "answer": "non-prism",
+      "solution": "It does not have two congruent parallel polygonal bases joined by flat side faces."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "text",
+      "question": "Is a cylinder a prism or non-prism?",
+      "answer": "non-prism",
+      "solution": "It does not have two congruent parallel polygonal bases joined by flat side faces."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "How many faces does a triangular prism have?",
+      "answer": 5,
+      "solution": "3 side faces plus two bases."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "How many edges does a triangular prism have?",
+      "answer": 9,
+      "solution": "Three sets of 3 edges."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "How many vertices does a triangular prism have?",
+      "answer": 6,
+      "solution": "Two bases each have 3 vertices."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "How many faces does a rectangular prism have?",
+      "answer": 6,
+      "solution": "4 side faces plus two bases."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "How many edges does a rectangular prism have?",
+      "answer": 12,
+      "solution": "Three sets of 4 edges."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "How many vertices does a rectangular prism have?",
+      "answer": 8,
+      "solution": "Two bases each have 4 vertices."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "How many faces does a pentagonal prism have?",
+      "answer": 7,
+      "solution": "5 side faces plus two bases."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "How many edges does a pentagonal prism have?",
+      "answer": 15,
+      "solution": "Three sets of 5 edges."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "How many vertices does a pentagonal prism have?",
+      "answer": 10,
+      "solution": "Two bases each have 5 vertices."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "How many faces does a hexagonal prism have?",
+      "answer": 8,
+      "solution": "6 side faces plus two bases."
+    },
+    {
+      "id": "audit-p3-15",
+      "type": "numeric",
+      "question": "How many edges does a hexagonal prism have?",
+      "answer": 18,
+      "solution": "Three sets of 6 edges."
+    },
+    {
+      "id": "audit-p3-16",
+      "type": "numeric",
+      "question": "How many vertices does a hexagonal prism have?",
+      "answer": 12,
+      "solution": "Two bases each have 6 vertices."
     }
   ],
   "summary": "Polyhedra are solids with flat polygonal faces. Faces meet along edges, and edges meet at vertices. A cube and cuboid each have 6 faces, 12 edges and 8 vertices. A triangular prism has 5 faces, 9 edges and 6 vertices.",
   "relatedTopics": [
     "primary-4-rectangle-area",
     "primary-3-data-handling"
+  ],
+  "rules": [
+    "Identify and compare prisms and non-prisms by their bases and side faces.",
+    "Build or inspect models of triangular, rectangular and other prisms; describe their similarities and differences."
   ]
 }

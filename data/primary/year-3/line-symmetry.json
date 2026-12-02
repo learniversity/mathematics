@@ -1,0 +1,666 @@
+{
+  "id": "primary-3-line-symmetry",
+  "title": "Lines of Symmetry",
+  "level": "primary-3",
+  "category": "Geometry",
+  "introduction": "A line of symmetry divides a shape into mirror-image halves.",
+  "definition": "A line of symmetry divides a shape into mirror-image halves.",
+  "rules": [
+    "Fold or trace a shape to test symmetry.",
+    "Draw every line of symmetry; regular polygons have as many lines as sides."
+  ],
+  "visuals": [
+    {
+      "label": "triangle",
+      "description": "3 lines of symmetry",
+      "alt": "3 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 113.77,74.50 46.23,74.50",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 41.8948822334847,
+            "y1": 77,
+            "x2": 118.10511776651529,
+            "y2": 33,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 41.894882233484694,
+            "y1": 33.00000000000001,
+            "x2": 118.1051177665153,
+            "y2": 77,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    },
+    {
+      "label": "square",
+      "description": "4 lines of symmetry",
+      "alt": "4 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 119.00,55.00 80.00,94.00 41.00,55.00",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 48.887301627791906,
+            "y1": 86.11269837220809,
+            "x2": 111.11269837220809,
+            "y2": 23.887301627791913,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 36,
+            "y1": 55,
+            "x2": 124,
+            "y2": 55,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 48.887301627791906,
+            "y1": 23.887301627791913,
+            "x2": 111.11269837220809,
+            "y2": 86.11269837220809,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    },
+    {
+      "label": "pentagon",
+      "description": "5 lines of symmetry",
+      "alt": "5 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 117.09,42.95 102.92,86.55 57.08,86.55 42.91,42.95",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 54.137448899131186,
+            "y1": 90.59674775249769,
+            "x2": 105.86255110086881,
+            "y2": 19.40325224750231,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38.15351328301325,
+            "y1": 68.59674775249769,
+            "x2": 121.84648671698676,
+            "y2": 41.403252247502316,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38.15351328301325,
+            "y1": 41.403252247502316,
+            "x2": 121.84648671698676,
+            "y2": 68.59674775249769,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 54.137448899131186,
+            "y1": 19.40325224750231,
+            "x2": 105.86255110086881,
+            "y2": 90.59674775249769,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    },
+    {
+      "label": "hexagon",
+      "description": "6 lines of symmetry",
+      "alt": "6 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 113.77,35.50 113.77,74.50 80.00,94.00 46.23,74.50 46.23,35.50",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 58,
+            "y1": 93.1051177665153,
+            "x2": 102,
+            "y2": 16.894882233484694,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 41.8948822334847,
+            "y1": 77,
+            "x2": 118.10511776651529,
+            "y2": 33,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 36,
+            "y1": 55,
+            "x2": 124,
+            "y2": 55,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 41.894882233484694,
+            "y1": 33.00000000000001,
+            "x2": 118.1051177665153,
+            "y2": 77,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 58,
+            "y1": 16.894882233484694,
+            "x2": 102,
+            "y2": 93.1051177665153,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    },
+    {
+      "label": "heptagon",
+      "description": "7 lines of symmetry",
+      "alt": "7 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 110.49,30.68 118.02,63.68 96.92,90.14 63.08,90.14 41.98,63.68 49.51,30.68",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 60.909115478827445,
+            "y1": 94.64263018770644,
+            "x2": 99.09088452117255,
+            "y2": 15.357369812293555,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 45.599414771406686,
+            "y1": 82.43355128178428,
+            "x2": 114.40058522859331,
+            "y2": 27.566448718215728,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 37.10317186399976,
+            "y1": 64.79092109407783,
+            "x2": 122.89682813600024,
+            "y2": 45.20907890592217,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 37.10317186399976,
+            "y1": 45.20907890592217,
+            "x2": 122.89682813600024,
+            "y2": 64.79092109407783,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 45.599414771406686,
+            "y1": 27.566448718215728,
+            "x2": 114.40058522859331,
+            "y2": 82.43355128178428,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 60.909115478827445,
+            "y1": 15.357369812293555,
+            "x2": 99.09088452117255,
+            "y2": 94.64263018770644,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    },
+    {
+      "label": "octagon",
+      "description": "8 lines of symmetry",
+      "alt": "8 lines of symmetry",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 107.58,27.42 119.00,55.00 107.58,82.58 80.00,94.00 52.42,82.58 41.00,55.00 52.42,27.42",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 99,
+            "x2": 80,
+            "y2": 11,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 63.16192897593605,
+            "y1": 95.65069943049662,
+            "x2": 96.83807102406395,
+            "y2": 14.349300569503384,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 48.887301627791906,
+            "y1": 86.11269837220809,
+            "x2": 111.11269837220809,
+            "y2": 23.887301627791913,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 39.349300569503384,
+            "y1": 71.83807102406395,
+            "x2": 120.65069943049662,
+            "y2": 38.16192897593605,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 36,
+            "y1": 55,
+            "x2": 124,
+            "y2": 55,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 39.349300569503384,
+            "y1": 38.16192897593605,
+            "x2": 120.65069943049662,
+            "y2": 71.83807102406395,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 48.887301627791906,
+            "y1": 23.887301627791913,
+            "x2": 111.11269837220809,
+            "y2": 86.11269837220809,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 63.16192897593605,
+            "y1": 14.349300569503384,
+            "x2": 96.83807102406395,
+            "y2": 95.65069943049662,
+            "stroke": "#e8790c",
+            "stroke-width": 1.5,
+            "stroke-dasharray": "3 2"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "How many lines of symmetry does a square have?",
+      "steps": [
+        "There are 4 lines along which the halves match."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "steps": [
+        "There are 2 lines along which the halves match."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "How many lines of symmetry does a equilateral triangle have?",
+      "steps": [
+        "There are 3 lines along which the halves match."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "steps": [
+        "There are 5 lines along which the halves match."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "How many lines of symmetry does a regular hexagon have?",
+      "steps": [
+        "There are 6 lines along which the halves match."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "How many lines of symmetry does a regular heptagon have?",
+      "steps": [
+        "There are 7 lines along which the halves match."
+      ],
+      "answer": "7"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a regular octagon have?",
+      "answer": 8,
+      "solution": "There are 8 lines along which the halves match."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a scalene triangle have?",
+      "answer": 0,
+      "solution": "There are 0 lines along which the halves match."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a non-equilateral isosceles triangle have?",
+      "answer": 1,
+      "solution": "There are 1 lines along which the halves match."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Does a square have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 4 matching fold lines."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Does a non-square rectangle have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 2 matching fold lines."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Does a equilateral triangle have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 3 matching fold lines."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Does a regular pentagon have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 5 matching fold lines."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Does a regular hexagon have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 6 matching fold lines."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Does a regular heptagon have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 7 matching fold lines."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Does a regular octagon have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 8 matching fold lines."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Does a scalene triangle have at least one line of symmetry? (yes/no)",
+      "answer": "no",
+      "solution": "No straight fold makes its halves match."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Does a non-equilateral isosceles triangle have at least one line of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "It has 1 matching fold lines."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "How many diagonal lines of symmetry does a square have?",
+      "answer": 2,
+      "solution": "Both diagonals make matching halves."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Does a non-square rectangle have a diagonal line of symmetry? (yes/no)",
+      "answer": "no",
+      "solution": "Its diagonal does not create matching halves."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What is the name of a line dividing a shape into mirror-image halves?",
+      "answer": "line of symmetry",
+      "solution": "It is the matching fold line."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Can a circle be folded along any diameter to make matching halves? (yes/no)",
+      "answer": "yes",
+      "solution": "Every diameter is a line of symmetry."
+    }
+  ],
+  "summary": "A line of symmetry divides a shape into mirror-image halves.",
+  "relatedTopics": []
+}

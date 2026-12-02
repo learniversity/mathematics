@@ -1,0 +1,2404 @@
+{
+  "id": "primary-3-coordinates",
+  "title": "Coordinates in the First Quadrant",
+  "level": "primary-3",
+  "category": "Coordinates",
+  "introduction": "Coordinates (x, y) identify a point on a grid. Read the horizontal x-axis first, then the vertical y-axis.",
+  "definition": "Coordinates (x, y) identify a point on a grid. Read the horizontal x-axis first, then the vertical y-axis.",
+  "rules": [
+    "Start from the origin (0, 0).",
+    "Move right x units, then up y units; plot and label the point.",
+    "Points on the axes can have zero as one coordinate."
+  ],
+  "visuals": [
+    {
+      "label": "(1, 2)",
+      "description": "Point at x = 1, y = 2",
+      "alt": "Point at x = 1, y = 2",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 38,
+            "cy": 64,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 53,
+            "y": 59,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    },
+    {
+      "label": "(2, 4)",
+      "description": "Point at x = 2, y = 4",
+      "alt": "Point at x = 2, y = 4",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 51,
+            "cy": 38,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 66,
+            "y": 33,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    },
+    {
+      "label": "(3, 1)",
+      "description": "Point at x = 3, y = 1",
+      "alt": "Point at x = 3, y = 1",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 64,
+            "cy": 77,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 79,
+            "y": 72,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    },
+    {
+      "label": "(4, 5)",
+      "description": "Point at x = 4, y = 5",
+      "alt": "Point at x = 4, y = 5",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 77,
+            "cy": 25,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 92,
+            "y": 20,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    },
+    {
+      "label": "(5, 3)",
+      "description": "Point at x = 5, y = 3",
+      "alt": "Point at x = 5, y = 3",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 51,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 105,
+            "y": 46,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    },
+    {
+      "label": "(0, 4)",
+      "description": "Point at x = 0, y = 4",
+      "alt": "Point at x = 0, y = 4",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 25,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 38,
+            "y1": 12,
+            "x2": 38,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 77,
+            "x2": 103,
+            "y2": 77,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 38,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 51,
+            "y1": 12,
+            "x2": 51,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 64,
+            "x2": 103,
+            "y2": 64,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 51,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 67,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 64,
+            "y1": 12,
+            "x2": 64,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 51,
+            "x2": 103,
+            "y2": 51,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 64,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 54,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 77,
+            "y1": 12,
+            "x2": 77,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 38,
+            "x2": 103,
+            "y2": 38,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 77,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 41,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 90,
+            "y1": 12,
+            "x2": 90,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 103,
+            "y2": 25,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 90,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 103,
+            "y1": 12,
+            "x2": 103,
+            "y2": 90,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 12,
+            "x2": 103,
+            "y2": 12,
+            "stroke": "#94a3b8",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 103,
+            "y": 103,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 15,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 115,
+            "y2": 90,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 90,
+            "x2": 25,
+            "y2": 5,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 123,
+            "y": 93,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "x"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 7,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "y"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 25,
+            "cy": 38,
+            "r": 3.5,
+            "fill": "#2563eb"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 40,
+            "y": 33,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "P"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "Move 1 units right and 2 units up from the origin. Write (x, y).",
+      "steps": [
+        "The horizontal coordinate is 1, the vertical coordinate is 2."
+      ],
+      "answer": "(1, 2)"
+    },
+    {
+      "question": "What is the x-coordinate of (1, 2)?",
+      "steps": [
+        "Read the first number."
+      ],
+      "answer": "1"
+    },
+    {
+      "question": "Move 2 units right and 4 units up from the origin. Write (x, y).",
+      "steps": [
+        "The horizontal coordinate is 2, the vertical coordinate is 4."
+      ],
+      "answer": "(2, 4)"
+    },
+    {
+      "question": "What is the x-coordinate of (2, 4)?",
+      "steps": [
+        "Read the first number."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "Move 3 units right and 1 units up from the origin. Write (x, y).",
+      "steps": [
+        "The horizontal coordinate is 3, the vertical coordinate is 1."
+      ],
+      "answer": "(3, 1)"
+    },
+    {
+      "question": "What is the x-coordinate of (3, 1)?",
+      "steps": [
+        "Read the first number."
+      ],
+      "answer": "3"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Move 4 units right and 5 units up from the origin. Write (x, y).",
+      "answer": "(4, 5)",
+      "solution": "The horizontal coordinate is 4, the vertical coordinate is 5."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (4, 5)?",
+      "answer": 4,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Move 5 units right and 3 units up from the origin. Write (x, y).",
+      "answer": "(5, 3)",
+      "solution": "The horizontal coordinate is 5, the vertical coordinate is 3."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (5, 3)?",
+      "answer": 5,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Move 0 units right and 4 units up from the origin. Write (x, y).",
+      "answer": "(0, 4)",
+      "solution": "The horizontal coordinate is 0, the vertical coordinate is 4."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (0, 4)?",
+      "answer": 0,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Move 4 units right and 0 units up from the origin. Write (x, y).",
+      "answer": "(4, 0)",
+      "solution": "The horizontal coordinate is 4, the vertical coordinate is 0."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (4, 0)?",
+      "answer": 4,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Move 0 units right and 0 units up from the origin. Write (x, y).",
+      "answer": "(0, 0)",
+      "solution": "The horizontal coordinate is 0, the vertical coordinate is 0."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "What is the y-coordinate of (0, 0)?",
+      "answer": 0,
+      "solution": "Read the second number."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Move 6 units right and 2 units up from the origin. Write (x, y).",
+      "answer": "(6, 2)",
+      "solution": "The horizontal coordinate is 6, the vertical coordinate is 2."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (6, 2)?",
+      "answer": 6,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Move 2 units right and 6 units up from the origin. Write (x, y).",
+      "answer": "(2, 6)",
+      "solution": "The horizontal coordinate is 2, the vertical coordinate is 6."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (2, 6)?",
+      "answer": 2,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Move 5 units right and 5 units up from the origin. Write (x, y).",
+      "answer": "(5, 5)",
+      "solution": "The horizontal coordinate is 5, the vertical coordinate is 5."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "What is the y-coordinate of (5, 5)?",
+      "answer": 5,
+      "solution": "Read the second number."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Move 1 units right and 6 units up from the origin. Write (x, y).",
+      "answer": "(1, 6)",
+      "solution": "The horizontal coordinate is 1, the vertical coordinate is 6."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "What is the x-coordinate of (1, 6)?",
+      "answer": 1,
+      "solution": "Read the first number."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "What is the name of the point (0, 0)?",
+      "answer": "origin",
+      "solution": "Both axes meet at the origin."
+    }
+  ],
+  "summary": "Coordinates (x, y) identify a point on a grid. Read the horizontal x-axis first, then the vertical y-axis.",
+  "relatedTopics": []
+}

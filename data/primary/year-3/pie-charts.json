@@ -1,0 +1,572 @@
+{
+  "id": "primary-3-pie-charts",
+  "title": "Reading Pie Charts",
+  "level": "primary-3",
+  "category": "Data Handling",
+  "introduction": "A pie chart shows parts of a whole as sectors of a circle. Larger sectors represent larger quantities.",
+  "definition": "A pie chart shows parts of a whole as sectors of a circle. Larger sectors represent larger quantities.",
+  "rules": [
+    "Read the title, labels and key.",
+    "Compare sector sizes and interpret simple labelled values.",
+    "Connect a pie chart to a bar chart or pictograph showing the same data."
+  ],
+  "visuals": [
+    {
+      "label": "Pie chart",
+      "description": "Apples: 10, Pears: 5, Oranges: 5",
+      "alt": "Apples: 10, Pears: 5, Oranges: 5",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 15 A 40 40 0 0 1 55 95 Z",
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 20,
+            "width": 8,
+            "height": 8,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 27,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Apples"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 95 A 40 40 0 0 1 15 55.00000000000001 Z",
+            "fill": "#f59e0b",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 40,
+            "width": 8,
+            "height": 8,
+            "fill": "#f59e0b"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 47,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Pears"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 15 55.00000000000001 A 40 40 0 0 1 54.99999999999999 15 Z",
+            "fill": "#34d399",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 60,
+            "width": 8,
+            "height": 8,
+            "fill": "#34d399"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 67,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Oranges"
+        }
+      ]
+    },
+    {
+      "label": "Pie chart",
+      "description": "Apples: 12, Pears: 6, Oranges: 6",
+      "alt": "Apples: 12, Pears: 6, Oranges: 6",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 15 A 40 40 0 0 1 55 95 Z",
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 20,
+            "width": 8,
+            "height": 8,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 27,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Apples"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 95 A 40 40 0 0 1 15 55.00000000000001 Z",
+            "fill": "#f59e0b",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 40,
+            "width": 8,
+            "height": 8,
+            "fill": "#f59e0b"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 47,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Pears"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 15 55.00000000000001 A 40 40 0 0 1 54.99999999999999 15 Z",
+            "fill": "#34d399",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 60,
+            "width": 8,
+            "height": 8,
+            "fill": "#34d399"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 67,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Oranges"
+        }
+      ]
+    },
+    {
+      "label": "Pie chart",
+      "description": "Apples: 8, Pears: 4, Oranges: 4",
+      "alt": "Apples: 8, Pears: 4, Oranges: 4",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 15 A 40 40 0 0 1 55 95 Z",
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 20,
+            "width": 8,
+            "height": 8,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 27,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Apples"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 95 A 40 40 0 0 1 15 55.00000000000001 Z",
+            "fill": "#f59e0b",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 40,
+            "width": 8,
+            "height": 8,
+            "fill": "#f59e0b"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 47,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Pears"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 15 55.00000000000001 A 40 40 0 0 1 54.99999999999999 15 Z",
+            "fill": "#34d399",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 60,
+            "width": 8,
+            "height": 8,
+            "fill": "#34d399"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 67,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Oranges"
+        }
+      ]
+    },
+    {
+      "label": "Pie chart",
+      "description": "Apples: 15, Pears: 10, Oranges: 5",
+      "alt": "Apples: 15, Pears: 10, Oranges: 5",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55 15 A 40 40 0 0 1 55.00000000000002 95 Z",
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 20,
+            "width": 8,
+            "height": 8,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 27,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Apples"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 55.00000000000002 95 A 40 40 0 0 1 20.358983848622437 35.00000000000003 Z",
+            "fill": "#f59e0b",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 40,
+            "width": 8,
+            "height": 8,
+            "fill": "#f59e0b"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 47,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Pears"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 55 L 20.358983848622437 35.00000000000003 A 40 40 0 0 1 54.99999999999996 15 Z",
+            "fill": "#34d399",
+            "stroke": "currentColor",
+            "stroke-width": 0.7
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 60,
+            "width": 8,
+            "height": 8,
+            "fill": "#34d399"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 67,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Oranges"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "A pie chart labels apples 10, pears 5 and oranges 5. Total fruit?",
+      "steps": [
+        "10+5+5=20."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "A pie chart labels apples 10, pears 5 and oranges 5. Which fruit has the largest sector?",
+      "steps": [
+        "The largest count has the largest sector."
+      ],
+      "answer": "apples"
+    },
+    {
+      "question": "A bar chart and pie chart both show apples 10, pears 5, oranges 5. How many pears?",
+      "steps": [
+        "Both charts represent the same data."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "A pie chart labels apples 10, pears 5, oranges 5. How many more apples than oranges?",
+      "steps": [
+        "10−5=5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "A pie chart labels apples 12, pears 6 and oranges 6. Total fruit?",
+      "steps": [
+        "12+6+6=24."
+      ],
+      "answer": "24"
+    },
+    {
+      "question": "A pie chart labels apples 12, pears 6 and oranges 6. Which fruit has the largest sector?",
+      "steps": [
+        "The largest count has the largest sector."
+      ],
+      "answer": "apples"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "A bar chart and pie chart both show apples 12, pears 6, oranges 6. How many pears?",
+      "answer": 6,
+      "solution": "Both charts represent the same data."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "A pie chart labels apples 12, pears 6, oranges 6. How many more apples than oranges?",
+      "answer": 6,
+      "solution": "12−6=6."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "A pie chart labels apples 8, pears 4 and oranges 4. Total fruit?",
+      "answer": 16,
+      "solution": "8+4+4=16."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "A pie chart labels apples 8, pears 4 and oranges 4. Which fruit has the largest sector?",
+      "answer": "apples",
+      "solution": "The largest count has the largest sector."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "A bar chart and pie chart both show apples 8, pears 4, oranges 4. How many pears?",
+      "answer": 4,
+      "solution": "Both charts represent the same data."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "A pie chart labels apples 8, pears 4, oranges 4. How many more apples than oranges?",
+      "answer": 4,
+      "solution": "8−4=4."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A pie chart labels apples 15, pears 10 and oranges 5. Total fruit?",
+      "answer": 30,
+      "solution": "15+10+5=30."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A pie chart labels apples 15, pears 10 and oranges 5. Which fruit has the largest sector?",
+      "answer": "apples",
+      "solution": "The largest count has the largest sector."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A bar chart and pie chart both show apples 15, pears 10, oranges 5. How many pears?",
+      "answer": 10,
+      "solution": "Both charts represent the same data."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A pie chart labels apples 15, pears 10, oranges 5. How many more apples than oranges?",
+      "answer": 10,
+      "solution": "15−5=10."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A pie chart labels apples 20, pears 10 and oranges 10. Total fruit?",
+      "answer": 40,
+      "solution": "20+10+10=40."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "A pie chart labels apples 20, pears 10 and oranges 10. Which fruit has the largest sector?",
+      "answer": "apples",
+      "solution": "The largest count has the largest sector."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A bar chart and pie chart both show apples 20, pears 10, oranges 10. How many pears?",
+      "answer": 10,
+      "solution": "Both charts represent the same data."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A pie chart labels apples 20, pears 10, oranges 10. How many more apples than oranges?",
+      "answer": 10,
+      "solution": "20−10=10."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A pie chart labels apples 6, pears 9 and oranges 3. Total fruit?",
+      "answer": 18,
+      "solution": "6+9+3=18."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "A pie chart labels apples 6, pears 9 and oranges 3. Which fruit has the largest sector?",
+      "answer": "pears",
+      "solution": "The largest count has the largest sector."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "A bar chart and pie chart both show apples 6, pears 9, oranges 3. How many pears?",
+      "answer": 9,
+      "solution": "Both charts represent the same data."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "A pie chart labels apples 6, pears 9, oranges 3. How many more apples than oranges?",
+      "answer": 3,
+      "solution": "6−3=3."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Which chart uses circular sectors?",
+      "answer": "pie chart",
+      "solution": "A pie chart divides a circle into sectors."
+    }
+  ],
+  "summary": "A pie chart shows parts of a whole as sectors of a circle. Larger sectors represent larger quantities.",
+  "relatedTopics": []
+}

@@ -1,0 +1,270 @@
+{
+  "id": "primary-3-regular-polygons",
+  "title": "Regular Polygons and Patterns",
+  "level": "primary-3",
+  "category": "Geometry",
+  "introduction": "A regular polygon is a closed flat shape with all sides and all interior angles equal.",
+  "definition": "A regular polygon is a closed flat shape with all sides and all interior angles equal.",
+  "rules": [
+    "Recognise regular pentagons, hexagons, heptagons and octagons.",
+    "Count sides and vertices; build repeating patterns with polygon cut-outs."
+  ],
+  "visuals": [
+    {
+      "label": "Regular triangle",
+      "description": "3 equal sides and angles",
+      "alt": "3 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 113.77,74.50 46.23,74.50",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Regular square",
+      "description": "4 equal sides and angles",
+      "alt": "4 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 119.00,55.00 80.00,94.00 41.00,55.00",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Regular pentagon",
+      "description": "5 equal sides and angles",
+      "alt": "5 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 117.09,42.95 102.92,86.55 57.08,86.55 42.91,42.95",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Regular hexagon",
+      "description": "6 equal sides and angles",
+      "alt": "6 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 113.77,35.50 113.77,74.50 80.00,94.00 46.23,74.50 46.23,35.50",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Regular heptagon",
+      "description": "7 equal sides and angles",
+      "alt": "7 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 110.49,30.68 118.02,63.68 96.92,90.14 63.08,90.14 41.98,63.68 49.51,30.68",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Regular octagon",
+      "description": "8 equal sides and angles",
+      "alt": "8 equal sides and angles",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80.00,16.00 107.58,27.42 119.00,55.00 107.58,82.58 80.00,94.00 52.42,82.58 41.00,55.00 52.42,27.42",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "How many sides does a regular triangle have?",
+      "steps": [
+        "A triangle has 3 sides."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "How many vertices does a regular triangle have?",
+      "steps": [
+        "Each of the 3 sides meets the next at a vertex."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Name a regular polygon with 3 sides.",
+      "steps": [
+        "The polygon has 3 equal sides and angles."
+      ],
+      "answer": "triangle"
+    },
+    {
+      "question": "How many sides does a regular square have?",
+      "steps": [
+        "A square has 4 sides."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "How many vertices does a regular square have?",
+      "steps": [
+        "Each of the 4 sides meets the next at a vertex."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Name a regular polygon with 4 sides.",
+      "steps": [
+        "The polygon has 4 equal sides and angles."
+      ],
+      "answer": "square"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "How many sides does a regular pentagon have?",
+      "answer": 5,
+      "solution": "A pentagon has 5 sides."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "How many vertices does a regular pentagon have?",
+      "answer": 5,
+      "solution": "Each of the 5 sides meets the next at a vertex."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Name a regular polygon with 5 sides.",
+      "answer": "pentagon",
+      "solution": "The polygon has 5 equal sides and angles."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "How many sides does a regular hexagon have?",
+      "answer": 6,
+      "solution": "A hexagon has 6 sides."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "How many vertices does a regular hexagon have?",
+      "answer": 6,
+      "solution": "Each of the 6 sides meets the next at a vertex."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Name a regular polygon with 6 sides.",
+      "answer": "hexagon",
+      "solution": "The polygon has 6 equal sides and angles."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "How many sides does a regular heptagon have?",
+      "answer": 7,
+      "solution": "A heptagon has 7 sides."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "How many vertices does a regular heptagon have?",
+      "answer": 7,
+      "solution": "Each of the 7 sides meets the next at a vertex."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Name a regular polygon with 7 sides.",
+      "answer": "heptagon",
+      "solution": "The polygon has 7 equal sides and angles."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "How many sides does a regular octagon have?",
+      "answer": 8,
+      "solution": "A octagon has 8 sides."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "How many vertices does a regular octagon have?",
+      "answer": 8,
+      "solution": "Each of the 8 sides meets the next at a vertex."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Name a regular polygon with 8 sides.",
+      "answer": "octagon",
+      "solution": "The polygon has 8 equal sides and angles."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Pentagon, hexagon, pentagon, hexagon. What comes next?",
+      "answer": "pentagon",
+      "solution": "Repeat the two shapes."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Heptagon, octagon, octagon, heptagon, octagon. What comes next?",
+      "answer": "octagon",
+      "solution": "Repeat the three-shape unit."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Is a rectangle with unequal adjacent side lengths a regular polygon? (yes/no)",
+      "answer": "no",
+      "solution": "Regular polygons have equal sides."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Can a regular hexagon have unequal interior angles? (yes/no)",
+      "answer": "no",
+      "solution": "All angles must be equal."
+    }
+  ],
+  "summary": "A regular polygon is a closed flat shape with all sides and all interior angles equal.",
+  "relatedTopics": []
+}

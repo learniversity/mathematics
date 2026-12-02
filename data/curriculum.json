@@ -670,6 +670,48 @@
       "path": "data/primary/year-3/length-arithmetic.json"
     },
     {
+      "id": "primary-3-mass",
+      "title": "Mass: Conversions and Calculations",
+      "level": "primary-3",
+      "path": "data/primary/year-3/mass.json"
+    },
+    {
+      "id": "primary-3-liquid-volume",
+      "title": "Liquid Volume: Conversions and Calculations",
+      "level": "primary-3",
+      "path": "data/primary/year-3/liquid-volume.json"
+    },
+    {
+      "id": "primary-3-asean-currencies",
+      "title": "ASEAN Currencies",
+      "level": "primary-3",
+      "path": "data/primary/year-3/asean-currencies.json"
+    },
+    {
+      "id": "primary-3-regular-polygons",
+      "title": "Regular Polygons and Patterns",
+      "level": "primary-3",
+      "path": "data/primary/year-3/regular-polygons.json"
+    },
+    {
+      "id": "primary-3-line-symmetry",
+      "title": "Lines of Symmetry",
+      "level": "primary-3",
+      "path": "data/primary/year-3/line-symmetry.json"
+    },
+    {
+      "id": "primary-3-coordinates",
+      "title": "Coordinates in the First Quadrant",
+      "level": "primary-3",
+      "path": "data/primary/year-3/coordinates.json"
+    },
+    {
+      "id": "primary-3-pie-charts",
+      "title": "Reading Pie Charts",
+      "level": "primary-3",
+      "path": "data/primary/year-3/pie-charts.json"
+    },
+    {
       "id": "primary-4-order-of-operations",
       "level": "primary-4",
       "title": "Order of Operations",

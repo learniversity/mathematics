@@ -31,6 +31,34 @@
         "8:45 to 9:00 = 15 min; 9:00 to 10:00 = 60 min; 10:00 to 10:10 = 10 min."
       ],
       "answer": "85 minutes"
+    },
+    {
+      "question": "Add 2 hours 35 minutes and 1 hours 20 minutes. Answer in minutes.",
+      "steps": [
+        "Convert each duration to minutes: 155 + 80 = 235."
+      ],
+      "answer": "235"
+    },
+    {
+      "question": "Add 3 hours 45 minutes and 2 hours 30 minutes. Answer in minutes.",
+      "steps": [
+        "Convert each duration to minutes: 225 + 150 = 375."
+      ],
+      "answer": "375"
+    },
+    {
+      "question": "Add 1 hours 25 minutes and 2 hours 50 minutes. Answer in minutes.",
+      "steps": [
+        "Convert each duration to minutes: 85 + 170 = 255."
+      ],
+      "answer": "255"
+    },
+    {
+      "question": "Add 4 hours 15 minutes and 3 hours 40 minutes. Answer in minutes.",
+      "steps": [
+        "Convert each duration to minutes: 255 + 220 = 475."
+      ],
+      "answer": "475"
     }
   ],
   "exercises": [
@@ -75,11 +103,113 @@
       "question": "1 hour in seconds?",
       "answer": 3600,
       "solution": "60 × 60 = 3,600 seconds."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Subtract 2 hours 40 minutes from 4 hours 15 minutes. Answer in minutes.",
+      "answer": 95,
+      "solution": "255 − 160 = 95 minutes."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Subtract 1 hours 45 minutes from 3 hours 10 minutes. Answer in minutes.",
+      "answer": 85,
+      "solution": "190 − 105 = 85 minutes."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Subtract 0 hours 35 minutes from 2 hours 0 minutes. Answer in minutes.",
+      "answer": 85,
+      "solution": "120 − 35 = 85 minutes."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Subtract 2 hours 55 minutes from 5 hours 30 minutes. Answer in minutes.",
+      "answer": 155,
+      "solution": "330 − 175 = 155 minutes."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "3 activities each last 2 hours 15 minutes. Total minutes?",
+      "answer": 405,
+      "solution": "135 × 3 = 405."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "4 activities each last 1 hours 20 minutes. Total minutes?",
+      "answer": 320,
+      "solution": "80 × 4 = 320."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "6 activities each last 0 hours 45 minutes. Total minutes?",
+      "answer": 270,
+      "solution": "45 × 6 = 270."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "2 activities each last 3 hours 5 minutes. Total minutes?",
+      "answer": 370,
+      "solution": "185 × 2 = 370."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "180 minutes divided equally into 3 sessions. Minutes per session?",
+      "answer": 60,
+      "solution": "180 ÷ 3 = 60."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "240 minutes divided equally into 4 sessions. Minutes per session?",
+      "answer": 60,
+      "solution": "240 ÷ 4 = 60."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "150 minutes divided equally into 5 sessions. Minutes per session?",
+      "answer": 30,
+      "solution": "150 ÷ 5 = 30."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "360 minutes divided equally into 6 sessions. Minutes per session?",
+      "answer": 60,
+      "solution": "360 ÷ 6 = 60."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "Convert 4 minutes 25 seconds to seconds.",
+      "answer": 265,
+      "solution": "4 × 60 + 25 = 265."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "A timer runs for 90 seconds twice. Total seconds?",
+      "answer": 180,
+      "solution": "90 × 2 = 180."
     }
   ],
   "summary": "Time duration measures how long an event lasts. One minute is 60 seconds and one hour is 60 minutes. Convert to a common unit before adding or subtracting durations.",
   "relatedTopics": [
     "primary-3-money",
     "primary-3-calendar"
+  ],
+  "rules": [
+    "Add and subtract up to three durations in hours, minutes or seconds.",
+    "Multiply and divide durations by a one-digit whole number; regroup 60 seconds or minutes when needed."
   ]
 }

@@ -199,6 +199,34 @@
         "12 + 18 + 15."
       ],
       "answer": "45"
+    },
+    {
+      "question": "Bar chart: apples 12, pears 18, oranges 10. Total fruit?",
+      "steps": [
+        "12+18+10=40."
+      ],
+      "answer": "40"
+    },
+    {
+      "question": "Bar chart: apples 12, pears 18, oranges 10. Difference between largest and smallest counts?",
+      "steps": [
+        "Subtract the smallest from the largest."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "Bar chart: apples 15, pears 25, oranges 20. Total fruit?",
+      "steps": [
+        "15+25+20=60."
+      ],
+      "answer": "60"
+    },
+    {
+      "question": "Bar chart: apples 15, pears 25, oranges 20. Difference between largest and smallest counts?",
+      "steps": [
+        "Subtract the smallest from the largest."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -243,11 +271,99 @@
       "question": "A pictograph symbol represents 4 people; 6 symbols represent?",
       "answer": 24,
       "solution": "6 × 4 = 24 people."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Bar chart: apples 8, pears 16, oranges 12. Total fruit?",
+      "answer": 36,
+      "solution": "8+16+12=36."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Bar chart: apples 8, pears 16, oranges 12. Difference between largest and smallest counts?",
+      "answer": 8,
+      "solution": "Subtract the smallest from the largest."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Bar chart: apples 20, pears 30, oranges 10. Total fruit?",
+      "answer": 60,
+      "solution": "20+30+10=60."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Bar chart: apples 20, pears 30, oranges 10. Difference between largest and smallest counts?",
+      "answer": 20,
+      "solution": "Subtract the smallest from the largest."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "Bar chart: apples 25, pears 15, oranges 35. Total fruit?",
+      "answer": 75,
+      "solution": "25+15+35=75."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "Bar chart: apples 25, pears 15, oranges 35. Difference between largest and smallest counts?",
+      "answer": 20,
+      "solution": "Subtract the smallest from the largest."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "Bar chart: apples 40, pears 20, oranges 30. Total fruit?",
+      "answer": 90,
+      "solution": "40+20+30=90."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "Bar chart: apples 40, pears 20, oranges 30. Difference between largest and smallest counts?",
+      "answer": 20,
+      "solution": "Subtract the smallest from the largest."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "A pictograph uses one picture for five pupils. Four pictures represent how many pupils?",
+      "answer": 20,
+      "solution": "4 × 5 = 20."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "A bar chart starts at 0 and counts in tens. The third interval shows what value?",
+      "answer": 30,
+      "solution": "3 × 10 = 30."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "A survey records blue, red, blue, green, red, blue. How many blue votes?",
+      "answer": 3,
+      "solution": "Count three blue responses."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "text",
+      "question": "Which chart uses slices of a circle?",
+      "answer": "pie chart",
+      "solution": "A pie chart divides a circle into sectors."
     }
   ],
   "summary": "A bar chart compares categories using bars of equal width and a common scale starting at zero. Labels identify categories and the vertical scale shows frequencies. Compare heights to interpret the data.",
   "relatedTopics": [
     "primary-3-solids",
     "primary-3-patterns"
+  ],
+  "rules": [
+    "Collect and classify data and draw a labelled bar chart or pictograph using an appropriate key or scale.",
+    "Compare the same data displayed in pictographs, bar charts and pie charts."
   ]
 }

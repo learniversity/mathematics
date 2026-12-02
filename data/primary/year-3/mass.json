@@ -1,0 +1,166 @@
+{
+  "id": "primary-3-mass",
+  "title": "Mass: Conversions and Calculations",
+  "level": "primary-3",
+  "category": "Measurement",
+  "introduction": "Mass is measured in kilograms and grams. 1 kg equals 1000 g.",
+  "definition": "Mass is measured in kilograms and grams. 1 kg equals 1000 g.",
+  "rules": [
+    "Use a common unit before calculating.",
+    "Add, subtract, multiply or divide masses; record units."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "Convert 2 kg 350 g to g.",
+      "steps": [
+        "2 × 1000 + 350 = 2350."
+      ],
+      "answer": "2350"
+    },
+    {
+      "question": "Convert 4 kg 75 g to g.",
+      "steps": [
+        "4 × 1000 + 75 = 4075."
+      ],
+      "answer": "4075"
+    },
+    {
+      "question": "Convert 6 kg 800 g to g.",
+      "steps": [
+        "6 × 1000 + 800 = 6800."
+      ],
+      "answer": "6800"
+    },
+    {
+      "question": "Convert 1 kg 250 g to g.",
+      "steps": [
+        "1 × 1000 + 250 = 1250."
+      ],
+      "answer": "1250"
+    },
+    {
+      "question": "Add 1250 g, 350 g and 400 g. Total in g?",
+      "steps": [
+        "1250+350+400=2000."
+      ],
+      "answer": "2000"
+    },
+    {
+      "question": "Add 2400 g, 600 g and 750 g. Total in g?",
+      "steps": [
+        "2400+600+750=3750."
+      ],
+      "answer": "3750"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "Add 3000 g, 500 g and 250 g. Total in g?",
+      "answer": 3750,
+      "solution": "3000+500+250=3750."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "Add 450 g, 750 g and 800 g. Total in g?",
+      "answer": 2000,
+      "solution": "450+750+800=2000."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "5000 g − 1200 g − 800 g. Answer in g.",
+      "answer": 3000,
+      "solution": "5000−1200−800=3000."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "3200 g − 750 g − 450 g. Answer in g.",
+      "answer": 2000,
+      "solution": "3200−750−450=2000."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "2000 g − 350 g − 650 g. Answer in g.",
+      "answer": 1000,
+      "solution": "2000−350−650=1000."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "7000 g − 1500 g − 2500 g. Answer in g.",
+      "answer": 3000,
+      "solution": "7000−1500−2500=3000."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "6 equal quantities of 250 g. Total in g?",
+      "answer": 1500,
+      "solution": "250 × 6 = 1500."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "4 equal quantities of 750 g. Total in g?",
+      "answer": 3000,
+      "solution": "750 × 4 = 3000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "5 equal quantities of 1200 g. Total in g?",
+      "answer": 6000,
+      "solution": "1200 × 5 = 6000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "8 equal quantities of 350 g. Total in g?",
+      "answer": 2800,
+      "solution": "350 × 8 = 2800."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Share 3600 g equally among 6 containers. Each in g?",
+      "answer": 600,
+      "solution": "3600 ÷ 6 = 600."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Share 4800 g equally among 8 containers. Each in g?",
+      "answer": 600,
+      "solution": "4800 ÷ 8 = 600."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Share 2500 g equally among 5 containers. Each in g?",
+      "answer": 500,
+      "solution": "2500 ÷ 5 = 500."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Share 4200 g equally among 7 containers. Each in g?",
+      "answer": 600,
+      "solution": "4200 ÷ 7 = 600."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A 3 kg bag and a 750 g bag have a combined mass of how many grams?",
+      "answer": 3750,
+      "solution": "3000 + 750 = 3750."
+    }
+  ],
+  "summary": "Mass is measured in kilograms and grams. 1 kg equals 1000 g.",
+  "relatedTopics": []
+}

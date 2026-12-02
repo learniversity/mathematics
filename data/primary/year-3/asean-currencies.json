@@ -1,0 +1,464 @@
+{
+  "id": "primary-3-asean-currencies",
+  "title": "ASEAN Currencies",
+  "level": "primary-3",
+  "category": "Money",
+  "introduction": "Neighbouring Southeast Asian countries use different currencies. Identify currency names without memorising changing exchange rates.",
+  "definition": "Neighbouring Southeast Asian countries use different currencies. Identify currency names without memorising changing exchange rates.",
+  "rules": [
+    "Match countries to their currency names.",
+    "Currency names and exchange rates are different concepts."
+  ],
+  "visuals": [
+    {
+      "label": "Malaysia",
+      "description": "ringgit",
+      "alt": "ringgit",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Malaysia"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "ringgit"
+        }
+      ]
+    },
+    {
+      "label": "Brunei",
+      "description": "Brunei dollar",
+      "alt": "Brunei dollar",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Brunei"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Brunei dollar"
+        }
+      ]
+    },
+    {
+      "label": "Cambodia",
+      "description": "riel",
+      "alt": "riel",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Cambodia"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "riel"
+        }
+      ]
+    },
+    {
+      "label": "Indonesia",
+      "description": "rupiah",
+      "alt": "rupiah",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Indonesia"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "rupiah"
+        }
+      ]
+    },
+    {
+      "label": "Laos",
+      "description": "kip",
+      "alt": "kip",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Laos"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "kip"
+        }
+      ]
+    },
+    {
+      "label": "Myanmar",
+      "description": "kyat",
+      "alt": "kyat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Myanmar"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "kyat"
+        }
+      ]
+    },
+    {
+      "label": "Philippines",
+      "description": "peso",
+      "alt": "peso",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Philippines"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "peso"
+        }
+      ]
+    },
+    {
+      "label": "Singapore",
+      "description": "Singapore dollar",
+      "alt": "Singapore dollar",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Singapore"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Singapore dollar"
+        }
+      ]
+    },
+    {
+      "label": "Thailand",
+      "description": "baht",
+      "alt": "baht",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Thailand"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "baht"
+        }
+      ]
+    },
+    {
+      "label": "Vietnam",
+      "description": "dong",
+      "alt": "dong",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 42,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Vietnam"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 66,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "dong"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "What is the currency of Malaysia?",
+      "steps": [
+        "Malaysia uses the ringgit."
+      ],
+      "answer": "ringgit"
+    },
+    {
+      "question": "What is the currency of Brunei?",
+      "steps": [
+        "Brunei uses the Brunei dollar."
+      ],
+      "answer": "Brunei dollar"
+    },
+    {
+      "question": "What is the currency of Cambodia?",
+      "steps": [
+        "Cambodia uses the riel."
+      ],
+      "answer": "riel"
+    },
+    {
+      "question": "What is the currency of Indonesia?",
+      "steps": [
+        "Indonesia uses the rupiah."
+      ],
+      "answer": "rupiah"
+    },
+    {
+      "question": "What is the currency of Laos?",
+      "steps": [
+        "Laos uses the kip."
+      ],
+      "answer": "kip"
+    },
+    {
+      "question": "What is the currency of Myanmar?",
+      "steps": [
+        "Myanmar uses the kyat."
+      ],
+      "answer": "kyat"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What is the currency of Philippines?",
+      "answer": "peso",
+      "solution": "Philippines uses the peso."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is the currency of Singapore?",
+      "answer": "Singapore dollar",
+      "solution": "Singapore uses the Singapore dollar."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is the currency of Thailand?",
+      "answer": "baht",
+      "solution": "Thailand uses the baht."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is the currency of Vietnam?",
+      "answer": "dong",
+      "solution": "Vietnam uses the dong."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which country in this lesson uses the ringgit?",
+      "answer": "Malaysia",
+      "solution": "The ringgit is the currency of Malaysia."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which country in this lesson uses the Brunei dollar?",
+      "answer": "Brunei",
+      "solution": "The Brunei dollar is the currency of Brunei."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which country in this lesson uses the riel?",
+      "answer": "Cambodia",
+      "solution": "The riel is the currency of Cambodia."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which country in this lesson uses the rupiah?",
+      "answer": "Indonesia",
+      "solution": "The rupiah is the currency of Indonesia."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which country in this lesson uses the kip?",
+      "answer": "Laos",
+      "solution": "The kip is the currency of Laos."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which country in this lesson uses the kyat?",
+      "answer": "Myanmar",
+      "solution": "The kyat is the currency of Myanmar."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which country in this lesson uses the peso?",
+      "answer": "Philippines",
+      "solution": "The peso is the currency of Philippines."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which country in this lesson uses the Singapore dollar?",
+      "answer": "Singapore",
+      "solution": "The Singapore dollar is the currency of Singapore."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which country in this lesson uses the baht?",
+      "answer": "Thailand",
+      "solution": "The baht is the currency of Thailand."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which country in this lesson uses the dong?",
+      "answer": "Vietnam",
+      "solution": "The dong is the currency of Vietnam."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Do all ASEAN countries use ringgit? (yes/no)",
+      "answer": "no",
+      "solution": "Different countries have different currencies."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which currency is used in Thailand: baht or kip?",
+      "answer": "baht",
+      "solution": "Thailand uses baht."
+    }
+  ],
+  "summary": "Neighbouring Southeast Asian countries use different currencies. Identify currency names without memorising changing exchange rates.",
+  "relatedTopics": []
+}

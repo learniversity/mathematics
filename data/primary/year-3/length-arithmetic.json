@@ -104,6 +104,34 @@
         "360 ÷ 4 = 90 cm."
       ],
       "answer": "90 cm"
+    },
+    {
+      "question": "Convert 3 m 45 cm to centimetres.",
+      "steps": [
+        "3 × 100 + 45 = 345."
+      ],
+      "answer": "345"
+    },
+    {
+      "question": "Convert 7 m 8 cm to centimetres.",
+      "steps": [
+        "7 × 100 + 8 = 708."
+      ],
+      "answer": "708"
+    },
+    {
+      "question": "Convert 12 m 65 cm to centimetres.",
+      "steps": [
+        "12 × 100 + 65 = 1265."
+      ],
+      "answer": "1265"
+    },
+    {
+      "question": "Convert 5 m 90 cm to centimetres.",
+      "steps": [
+        "5 × 100 + 90 = 590."
+      ],
+      "answer": "590"
     }
   ],
   "exercises": [
@@ -162,11 +190,140 @@
       "question": "Find 2 m 40 cm + 85 cm in cm.",
       "answer": 325,
       "solution": "2 m 40 cm = 240 cm; 240 + 85 = 325 cm."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Add 235 cm, 180 cm and 95 cm. Total cm?",
+      "answer": 510,
+      "solution": "235+180+95=510."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Add 450 cm, 75 cm and 125 cm. Total cm?",
+      "answer": 650,
+      "solution": "450+75+125=650."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Add 620 cm, 80 cm and 90 cm. Total cm?",
+      "answer": 790,
+      "solution": "620+80+90=790."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Add 105 cm, 215 cm and 320 cm. Total cm?",
+      "answer": 640,
+      "solution": "105+215+320=640."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "800 cm − 245 cm − 155 cm. Answer in cm.",
+      "answer": 400,
+      "solution": "800−245−155=400."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "600 cm − 80 cm − 120 cm. Answer in cm.",
+      "answer": 400,
+      "solution": "600−80−120=400."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "900 cm − 325 cm − 75 cm. Answer in cm.",
+      "answer": 500,
+      "solution": "900−325−75=500."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "500 cm − 150 cm − 50 cm. Answer in cm.",
+      "answer": 300,
+      "solution": "500−150−50=300."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "6 pieces of 125 cm. Total cm?",
+      "answer": 750,
+      "solution": "125 × 6 = 750."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "4 pieces of 240 cm. Total cm?",
+      "answer": 960,
+      "solution": "240 × 4 = 960."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "2 pieces of 350 cm. Total cm?",
+      "answer": 700,
+      "solution": "350 × 2 = 700."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "8 pieces of 75 cm. Total cm?",
+      "answer": 600,
+      "solution": "75 × 8 = 600."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "Divide 720 cm into 6 equal lengths. Each in cm?",
+      "answer": 120,
+      "solution": "720 ÷ 6 = 120."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "Divide 960 cm into 8 equal lengths. Each in cm?",
+      "answer": 120,
+      "solution": "960 ÷ 8 = 120."
+    },
+    {
+      "id": "audit-p3-15",
+      "type": "numeric",
+      "question": "Divide 450 cm into 5 equal lengths. Each in cm?",
+      "answer": 90,
+      "solution": "450 ÷ 5 = 90."
+    },
+    {
+      "id": "audit-p3-16",
+      "type": "numeric",
+      "question": "Divide 840 cm into 7 equal lengths. Each in cm?",
+      "answer": 120,
+      "solution": "840 ÷ 7 = 120."
+    },
+    {
+      "id": "audit-p3-17",
+      "type": "numeric",
+      "question": "Convert 3 km to metres.",
+      "answer": 3000,
+      "solution": "1 km = 1000 m; 3 × 1000 = 3000."
+    },
+    {
+      "id": "audit-p3-18",
+      "type": "numeric",
+      "question": "A journey is 2 km 450 m. Express in metres.",
+      "answer": 2450,
+      "solution": "2000 + 450 = 2450."
     }
   ],
   "summary": "Use common units and apply arithmetic to lengths.",
   "relatedTopics": [
     "primary-3-mass-capacity",
     "primary-2-length"
+  ],
+  "rules": [
+    "Convert between metres and centimetres and kilometres and metres where appropriate; practise all four operations with matching units."
   ]
 }

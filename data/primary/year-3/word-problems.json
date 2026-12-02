@@ -23,6 +23,34 @@
         "1,200 + 250 = 1,450."
       ],
       "answer": "1,450 m"
+    },
+    {
+      "question": "A library has 1200 books, receives 800 and lends 250. How many remain?",
+      "steps": [
+        "1200+800−250=1750."
+      ],
+      "answer": "1750"
+    },
+    {
+      "question": "A library has 2500 books, receives 1500 and lends 1000. How many remain?",
+      "steps": [
+        "2500+1500−1000=3000."
+      ],
+      "answer": "3000"
+    },
+    {
+      "question": "A library has 3000 books, receives 400 and lends 700. How many remain?",
+      "steps": [
+        "3000+400−700=2700."
+      ],
+      "answer": "2700"
+    },
+    {
+      "question": "A library has 4500 books, receives 200 and lends 750. How many remain?",
+      "steps": [
+        "4500+200−750=3950."
+      ],
+      "answer": "3950"
     }
   ],
   "exercises": [
@@ -67,10 +95,97 @@
       "question": "A class has 36 pupils. One third leave, then 4 return. Total?",
       "answer": 28,
       "solution": "36 ÷ 3 = 12; 36 − 12 + 4 = 28 pupils."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "6 parcels each weigh 125 g. Remove 40 g in total. Remaining grams?",
+      "answer": 710,
+      "solution": "125×6−40=710."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "4 parcels each weigh 240 g. Remove 120 g in total. Remaining grams?",
+      "answer": 840,
+      "solution": "240×4−120=840."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "2 parcels each weigh 350 g. Remove 75 g in total. Remaining grams?",
+      "answer": 625,
+      "solution": "350×2−75=625."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "8 parcels each weigh 75 g. Remove 100 g in total. Remaining grams?",
+      "answer": 500,
+      "solution": "75×8−100=500."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "RM3600 is shared equally among 6 groups. Each group spends RM100. Remaining RM per group?",
+      "answer": 500,
+      "solution": "3600÷6−100=500."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "RM4800 is shared equally among 8 groups. Each group spends RM50. Remaining RM per group?",
+      "answer": 550,
+      "solution": "4800÷8−50=550."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "RM2500 is shared equally among 5 groups. Each group spends RM75. Remaining RM per group?",
+      "answer": 425,
+      "solution": "2500÷5−75=425."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "RM4200 is shared equally among 7 groups. Each group spends RM20. Remaining RM per group?",
+      "answer": 580,
+      "solution": "4200÷7−20=580."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "A 3 km journey has 1200 m completed. Remaining metres?",
+      "answer": 1800,
+      "solution": "3000 − 1200 = 1800."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "A lesson lasts 45 minutes and a second lasts 35 minutes. Total minutes?",
+      "answer": 80,
+      "solution": "45 + 35 = 80."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "A grid has 100 squares; 35 are shaded. Percentage unshaded (number only)?",
+      "answer": 65,
+      "solution": "100 − 35 = 65."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "A bar chart shows 25 cats and 35 dogs. Total animals?",
+      "answer": 60,
+      "solution": "25 + 35 = 60."
     }
   ],
   "summary": "A multi-step problem requires a plan. Identify relevant quantities, use matching units, choose operations, calculate in a logical order and check the final answer against the question.",
   "relatedTopics": [
     "primary-3-patterns"
+  ],
+  "rules": [
+    "Use one or more operations as appropriate; show each step with its unit."
   ]
 }

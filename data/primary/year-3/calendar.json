@@ -27,6 +27,34 @@
         "2028 is divisible by 4 and is not a century year."
       ],
       "answer": "yes"
+    },
+    {
+      "question": "A school activity runs from 3 June to 7 June, including both dates. How many days?",
+      "steps": [
+        "7 − 3 + 1 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "A school activity runs from 10 June to 15 June, including both dates. How many days?",
+      "steps": [
+        "15 − 10 + 1 = 6."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "A school activity runs from 21 June to 28 June, including both dates. How many days?",
+      "steps": [
+        "28 − 21 + 1 = 8."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "A school activity runs from 5 June to 12 June, including both dates. How many days?",
+      "steps": [
+        "12 − 5 + 1 = 8."
+      ],
+      "answer": "8"
     }
   ],
   "exercises": [
@@ -71,11 +99,98 @@
       "question": "Is 2100 a leap year? yes/no",
       "answer": "no",
       "solution": "2100 ÷ 400 = 5 remainder 100; century years must be divisible by 400, so no."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "A school activity runs from 17 June to 20 June, including both dates. How many days?",
+      "answer": 4,
+      "solution": "20 − 17 + 1 = 4."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "A school activity runs from 1 June to 9 June, including both dates. How many days?",
+      "answer": 9,
+      "solution": "9 − 1 + 1 = 9."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "A school activity runs from 22 June to 30 June, including both dates. How many days?",
+      "answer": 9,
+      "solution": "30 − 22 + 1 = 9."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "A school activity runs from 12 June to 19 June, including both dates. How many days?",
+      "answer": 8,
+      "solution": "19 − 12 + 1 = 8."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "A project lasts 2 weeks and 3 days. Total days?",
+      "answer": 17,
+      "solution": "2 × 7 + 3 = 17."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "A project lasts 4 weeks and 2 days. Total days?",
+      "answer": 30,
+      "solution": "4 × 7 + 2 = 30."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "A project lasts 5 weeks and 4 days. Total days?",
+      "answer": 39,
+      "solution": "5 × 7 + 4 = 39."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "A project lasts 6 weeks and 1 days. Total days?",
+      "answer": 43,
+      "solution": "6 × 7 + 1 = 43."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "text",
+      "question": "A timetable lists Art at 9:00 and Music at 10:30. Which starts first?",
+      "answer": "Art",
+      "solution": "9:00 is before 10:30."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "A bus leaves at 8:15 a.m. and arrives at 9:00 a.m. Travel time in minutes?",
+      "answer": 45,
+      "solution": "From 8:15 to 9:00 is 45 minutes."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "text",
+      "question": "A class starts at 10:20 a.m. and lasts 35 minutes. End time in H:MM?",
+      "answer": "10:55",
+      "solution": "20 + 35 = 55 minutes past ten."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "How many months are in three years?",
+      "answer": 36,
+      "solution": "3 × 12 = 36."
     }
   ],
   "summary": "Calendar calculations use the actual number of days in each month. In the Gregorian calendar, February has 28 days normally and 29 in leap years. A leap year is divisible by 4, except century years must also be divisible by 400.",
   "relatedTopics": [
     "primary-3-time",
     "primary-4-kilometres-millimetres"
+  ],
+  "rules": [
+    "Read timetables and calendars in real situations; distinguish inclusive date counts from elapsed days."
   ]
 }
