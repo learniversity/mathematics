@@ -14,6 +14,41 @@
         "After essential spending, RM12 remains, which is less than RM15."
       ],
       "answer": "Cannot afford both"
+    },
+    {
+      "question": "Is safe drinking water usually a need or a want?",
+      "steps": [
+        "It supports health, safety or essential daily activities."
+      ],
+      "answer": "need"
+    },
+    {
+      "question": "Is essential school supplies usually a need or a want?",
+      "steps": [
+        "It supports health, safety or essential daily activities."
+      ],
+      "answer": "need"
+    },
+    {
+      "question": "Is basic food usually a need or a want?",
+      "steps": [
+        "It supports health, safety or essential daily activities."
+      ],
+      "answer": "need"
+    },
+    {
+      "question": "Is necessary medicine usually a need or a want?",
+      "steps": [
+        "It supports health, safety or essential daily activities."
+      ],
+      "answer": "need"
+    },
+    {
+      "question": "Is shelter usually a need or a want?",
+      "steps": [
+        "It supports health, safety or essential daily activities."
+      ],
+      "answer": "need"
     }
   ],
   "exercises": [
@@ -58,8 +93,88 @@
       "question": "Can you afford RM18 and RM16 from RM30? yes/no",
       "answer": "no",
       "solution": "RM18 + RM16 = RM34; RM34 > RM30, so no."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "text",
+      "question": "Is essential transport to school usually a need or a want?",
+      "answer": "need",
+      "solution": "It supports health, safety or essential daily activities."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "text",
+      "question": "Is an extra toy when you have enough usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "text",
+      "question": "Is a luxury watch usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "text",
+      "question": "Is an optional game upgrade usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "text",
+      "question": "Is a second decorative bag usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "text",
+      "question": "Is an extra souvenir usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "text",
+      "question": "Is a luxury collectible usually a need or a want?",
+      "answer": "want",
+      "solution": "It is desirable but not essential in this situation."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Putting money aside for future use is called saving or spending?",
+      "answer": "saving",
+      "solution": "Saving keeps money for future needs."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "text",
+      "question": "Paying for a meal is saving or spending?",
+      "answer": "spending",
+      "solution": "Money is used to buy something."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "A budget is RM100 and essential costs are RM60. Remaining RM?",
+      "answer": 40,
+      "solution": "100 − 60 = 40."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "text",
+      "question": "Should essentials usually be considered before optional purchases? (yes/no)",
+      "answer": "yes",
+      "solution": "Needs take priority when money is limited."
     }
   ],
   "summary": "A need is something essential in a given situation; a want is something desirable but not essential. Compare costs within a budget, set aside savings and keep a simple record of spending.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Explain the difference between needs and wants, saving and spending. Calculations are optional applications."
+  ]
 }

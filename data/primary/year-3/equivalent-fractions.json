@@ -193,6 +193,41 @@
         "Double the numerator and denominator."
       ],
       "answer": "2"
+    },
+    {
+      "question": "Complete 1/2 = ?/4",
+      "steps": [
+        "Multiply both parts by 2."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "Complete 1/2 = ?/8",
+      "steps": [
+        "Multiply both parts by 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Complete 1/3 = ?/6",
+      "steps": [
+        "Multiply both parts by 2."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "Complete 1/3 = ?/9",
+      "steps": [
+        "Multiply both parts by 3."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Complete 2/3 = ?/9",
+      "steps": [
+        "Multiply both parts by 3."
+      ],
+      "answer": "6"
     }
   ],
   "exercises": [
@@ -230,11 +265,91 @@
       "question": "Write >, < or = : 2/4 __ 1/2",
       "answer": "=",
       "solution": "2/4 = (2 ÷ 2)/(4 ÷ 2) = 1/2."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Complete 1/4 = ?/8",
+      "answer": 2,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Complete 3/4 = ?/8",
+      "answer": 6,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Complete 1/5 = ?/10",
+      "answer": 2,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Complete 2/5 = ?/10",
+      "answer": 4,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "Complete 3/5 = ?/10",
+      "answer": 6,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "Complete 4/5 = ?/10",
+      "answer": 8,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "Complete 2/4 = ?/8",
+      "answer": 4,
+      "solution": "Multiply both parts by 2."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Simplify 3/6 to an equivalent fraction in lowest terms.",
+      "answer": "1/2",
+      "solution": "Divide both parts by 3."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "text",
+      "question": "Simplify 4/8 to an equivalent fraction in lowest terms.",
+      "answer": "1/2",
+      "solution": "Divide both parts by 4."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "text",
+      "question": "Simplify 5/10 to an equivalent fraction in lowest terms.",
+      "answer": "1/2",
+      "solution": "Divide both parts by 5."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "text",
+      "question": "Simplify 2/6 to an equivalent fraction in lowest terms.",
+      "answer": "1/3",
+      "solution": "Divide both parts by 2."
     }
   ],
   "summary": "Equivalent fractions name the same part of a whole. For fractions with the same denominator, the larger numerator gives the larger fraction. For positive unit fractions of the same whole, a larger denominator gives a smaller part.",
   "relatedTopics": [
     "primary-2-fractions",
     "primary-2-decimals"
+  ],
+  "rules": [
+    "Use equal fraction strips and denominators up to ten for core practice."
   ]
 }

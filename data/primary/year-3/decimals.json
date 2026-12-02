@@ -1212,6 +1212,7248 @@
           }
         }
       ]
+    },
+    {
+      "label": "0.01",
+      "description": "1 of 100 equal squares",
+      "alt": "1 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "0.10",
+      "description": "10 of 100 equal squares",
+      "alt": "10 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "0.25",
+      "description": "25 of 100 equal squares",
+      "alt": "25 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "0.50",
+      "description": "50 of 100 equal squares",
+      "alt": "50 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "0.75",
+      "description": "75 of 100 equal squares",
+      "alt": "75 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "0.99",
+      "description": "99 of 100 equal squares",
+      "alt": "99 shaded squares",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 5,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 15,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 25,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 35,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 45,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 55,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 65,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 75,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 85,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 30,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 100,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 120,
+            "y": 95,
+            "width": 10,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 0.5
+          }
+        }
+      ]
     }
   ],
   "formulas": [
@@ -1239,6 +8481,41 @@
         "60 hundredths is greater than 58 hundredths."
       ],
       "answer": "0.6 > 0.58"
+    },
+    {
+      "question": "Write 1/100 as a decimal.",
+      "steps": [
+        "1 hundredths equals 0.01."
+      ],
+      "answer": "0.01"
+    },
+    {
+      "question": "Write 7/100 as a decimal.",
+      "steps": [
+        "7 hundredths equals 0.07."
+      ],
+      "answer": "0.07"
+    },
+    {
+      "question": "Write 12/100 as a decimal.",
+      "steps": [
+        "12 hundredths equals 0.12."
+      ],
+      "answer": "0.12"
+    },
+    {
+      "question": "Write 25/100 as a decimal.",
+      "steps": [
+        "25 hundredths equals 0.25."
+      ],
+      "answer": "0.25"
+    },
+    {
+      "question": "Write 39/100 as a decimal.",
+      "steps": [
+        "39 hundredths equals 0.39."
+      ],
+      "answer": "0.39"
     }
   ],
   "exercises": [
@@ -1283,11 +8560,91 @@
       "question": "How many hundredths make one tenth?",
       "answer": 10,
       "solution": "1/10 = 10/100; ten hundredths."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Write 48/100 as a decimal.",
+      "answer": 0.48,
+      "solution": "48 hundredths equals 0.48."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Write 65/100 as a decimal.",
+      "answer": 0.65,
+      "solution": "65 hundredths equals 0.65."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Write 72/100 as a decimal.",
+      "answer": 0.72,
+      "solution": "72 hundredths equals 0.72."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Write 90/100 as a decimal.",
+      "answer": 0.9,
+      "solution": "90 hundredths equals 0.90."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "Write 99/100 as a decimal.",
+      "answer": 0.99,
+      "solution": "99 hundredths equals 0.99."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "text",
+      "question": "Insert >, < or = : 0.07 __ 0.70",
+      "answer": "<",
+      "solution": "Compare the number of hundredths."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "text",
+      "question": "Insert >, < or = : 0.19 __ 0.91",
+      "answer": "<",
+      "solution": "Compare the number of hundredths."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Insert >, < or = : 0.45 __ 0.54",
+      "answer": "<",
+      "solution": "Compare the number of hundredths."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "text",
+      "question": "Insert >, < or = : 0.90 __ 0.09",
+      "answer": ">",
+      "solution": "Compare the number of hundredths."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "text",
+      "question": "Insert >, < or = : 0.66 __ 0.66",
+      "answer": "=",
+      "solution": "Compare the number of hundredths."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "text",
+      "question": "Insert >, < or = : 0.03 __ 0.30",
+      "answer": "<",
+      "solution": "Compare the number of hundredths."
     }
   ],
   "summary": "Decimal places to the right of the point represent tenths, hundredths and smaller parts. A hundredth is one of 100 equal parts. Trailing zeros do not change a decimal value.",
   "relatedTopics": [
     "primary-3-fraction-operations",
     "primary-3-decimal-operations"
+  ],
+  "rules": [
+    "Core Year 3 representation covers 0.01 through 0.99; use a hundred-square grid, fraction notation and decimal words."
   ]
 }

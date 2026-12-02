@@ -14,6 +14,41 @@
         "Four quarters form one whole, one quarter remains."
       ],
       "answer": "1 1/4"
+    },
+    {
+      "question": "Is 5/3 proper or improper?",
+      "steps": [
+        "5 = 1 × 3 + 2; numerator is at least the denominator."
+      ],
+      "answer": "improper"
+    },
+    {
+      "question": "How many whole units are contained in 7/4?",
+      "steps": [
+        "7 = 1 × 4 + 3; numerator is at least the denominator."
+      ],
+      "answer": "1"
+    },
+    {
+      "question": "Is 9/5 proper or improper?",
+      "steps": [
+        "9 = 1 × 5 + 4; numerator is at least the denominator."
+      ],
+      "answer": "improper"
+    },
+    {
+      "question": "How many whole units are contained in 11/6?",
+      "steps": [
+        "11 = 1 × 6 + 5; numerator is at least the denominator."
+      ],
+      "answer": "1"
+    },
+    {
+      "question": "Is 13/8 proper or improper?",
+      "steps": [
+        "13 = 1 × 8 + 5; numerator is at least the denominator."
+      ],
+      "answer": "improper"
     }
   ],
   "exercises": [
@@ -58,8 +93,88 @@
       "question": "How many halves make two wholes?",
       "answer": 4,
       "solution": "Each whole contains 2 halves; 2 × 2 = 4 halves."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "How many whole units are contained in 17/10?",
+      "answer": 1,
+      "solution": "17 = 1 × 10 + 7; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "text",
+      "question": "Is 4/4 proper or improper?",
+      "answer": "improper",
+      "solution": "4 = 1 × 4 + 0; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "How many whole units are contained in 10/5?",
+      "answer": 2,
+      "solution": "10 = 2 × 5 + 0; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "text",
+      "question": "Is 8/3 proper or improper?",
+      "answer": "improper",
+      "solution": "8 = 2 × 3 + 2; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "How many whole units are contained in 11/4?",
+      "answer": 2,
+      "solution": "11 = 2 × 4 + 3; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "text",
+      "question": "Is 14/5 proper or improper?",
+      "answer": "improper",
+      "solution": "14 = 2 × 5 + 4; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "How many whole units are contained in 13/6?",
+      "answer": 2,
+      "solution": "13 = 2 × 6 + 1; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Is 15/7 proper or improper?",
+      "answer": "improper",
+      "solution": "15 = 2 × 7 + 1; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "How many whole units are contained in 19/10?",
+      "answer": 1,
+      "solution": "19 = 1 × 10 + 9; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "text",
+      "question": "Is 3/2 proper or improper?",
+      "answer": "improper",
+      "solution": "3 = 1 × 2 + 1; numerator is at least the denominator."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "How many whole units are contained in 7/2?",
+      "answer": 3,
+      "solution": "7 = 3 × 2 + 1; numerator is at least the denominator."
     }
   ],
   "summary": "A proper fraction is less than one whole. An improper fraction has numerator at least its positive denominator. A mixed number shows whole units plus a proper fraction. Use equal partitions with denominators up to ten.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise improper fractions and mixed numbers using denominators up to ten; use diagrams of whole units and leftover parts."
+  ]
 }

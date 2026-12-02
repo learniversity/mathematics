@@ -31,6 +31,41 @@
         "50.00 − 31.30 = 18.70."
       ],
       "answer": "RM18.70"
+    },
+    {
+      "question": "Three purchases cost RM1250, RM450 and RM235. Total in RM?",
+      "steps": [
+        "1250+450+235=1935."
+      ],
+      "answer": "1935"
+    },
+    {
+      "question": "Three purchases cost RM3000, RM2400 and RM1550. Total in RM?",
+      "steps": [
+        "3000+2400+1550=6950."
+      ],
+      "answer": "6950"
+    },
+    {
+      "question": "Three purchases cost RM6000, RM1200 and RM800. Total in RM?",
+      "steps": [
+        "6000+1200+800=8000."
+      ],
+      "answer": "8000"
+    },
+    {
+      "question": "Three purchases cost RM4900, RM350 and RM750. Total in RM?",
+      "steps": [
+        "4900+350+750=6000."
+      ],
+      "answer": "6000"
+    },
+    {
+      "question": "A budget of RM10000 pays RM4500 then RM750. Remaining RM?",
+      "steps": [
+        "10000−4500−750=4750."
+      ],
+      "answer": "4750"
     }
   ],
   "exercises": [
@@ -75,11 +110,126 @@
       "question": "Share RM24 equally among 6 children. RM each?",
       "answer": 4,
       "solution": "RM24 ÷ 6 = RM4.00."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "A budget of RM8000 pays RM2350 then RM1250. Remaining RM?",
+      "answer": 4400,
+      "solution": "8000−2350−1250=4400."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "A budget of RM5000 pays RM1400 then RM800. Remaining RM?",
+      "answer": 2800,
+      "solution": "5000−1400−800=2800."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "A budget of RM9000 pays RM2100 then RM600. Remaining RM?",
+      "answer": 6300,
+      "solution": "9000−2100−600=6300."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "RM125.00 × 10. Answer in RM.",
+      "answer": 1250,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "RM45.00 × 100. Answer in RM.",
+      "answer": 4500,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "RM8.00 × 1000. Answer in RM.",
+      "answer": 8000,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "RM1275.00 × 4. Answer in RM.",
+      "answer": 5100,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "RM25.50 × 100. Answer in RM.",
+      "answer": 2550,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "RM3.75 × 1000. Answer in RM.",
+      "answer": 3750,
+      "solution": "Multiply in sen or align place values."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "RM7500 ÷ 10. Answer in RM.",
+      "answer": 750,
+      "solution": "7500 ÷ 10 = 750."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "RM8400 ÷ 100. Answer in RM.",
+      "answer": 84,
+      "solution": "8400 ÷ 100 = 84."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "RM9000 ÷ 1000. Answer in RM.",
+      "answer": 9,
+      "solution": "9000 ÷ 1000 = 9."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "RM9600 ÷ 8. Answer in RM.",
+      "answer": 1200,
+      "solution": "9600 ÷ 8 = 1200."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "RM5550 ÷ 5. Answer in RM.",
+      "answer": 1110,
+      "solution": "5550 ÷ 5 = 1110."
+    },
+    {
+      "id": "audit-p3-15",
+      "type": "numeric",
+      "question": "RM3600 ÷ 100. Answer in RM.",
+      "answer": 36,
+      "solution": "3600 ÷ 100 = 36."
+    },
+    {
+      "id": "audit-p3-16",
+      "type": "numeric",
+      "question": "A fund has RM4500, receives RM1800 and spends RM2700. Balance RM?",
+      "answer": 3600,
+      "solution": "4500 + 1800 − 2700 = 3600."
     }
   ],
   "summary": "Calculate total cost, change and the cost of multiple identical items. Convert ringgit to sen if helpful to avoid errors with decimal places. A budget is the amount available to spend.",
   "relatedTopics": [
     "primary-3-decimal-operations",
     "primary-3-time"
+  ],
+  "rules": [
+    "Practise up to three money amounts, mixed addition and subtraction, multiplication and division by one digit, 10, 100 and 1000 within RM10,000."
   ]
 }
