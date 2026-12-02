@@ -107,6 +107,34 @@
         "Count its five segments and the corners where they meet."
       ],
       "answer": "5 sides and 5 vertices"
+    },
+    {
+      "question": "Which flat shape has four equal sides and four square corners?",
+      "steps": [
+        "A square has four equal sides and four right angles."
+      ],
+      "answer": "square"
+    },
+    {
+      "question": "Which flat shape has three straight sides?",
+      "steps": [
+        "A triangle has three sides."
+      ],
+      "answer": "triangle"
+    },
+    {
+      "question": "Which flat shape has a curved boundary and no corners?",
+      "steps": [
+        "A circle has no vertices."
+      ],
+      "answer": "circle"
+    },
+    {
+      "question": "What shape is traced around the circular base of a cone?",
+      "steps": [
+        "Its base is a circle."
+      ],
+      "answer": "circle"
     }
   ],
   "exercises": [
@@ -144,11 +172,99 @@
       "question": "Name a polygon with six sides.",
       "answer": "hexagon",
       "solution": "The prefix hexa- means six; a six-sided polygon is a hexagon."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "text",
+      "question": "What shape is traced around one face of a cube?",
+      "answer": "square",
+      "solution": "All cube faces are squares."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "How many sides does a rectangle have?",
+      "answer": 4,
+      "solution": "A rectangle has four sides."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "How many corners does a triangle have?",
+      "answer": 3,
+      "solution": "Three sides meet at three vertices."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "How many straight sides does a circle have?",
+      "answer": 0,
+      "solution": "A circle has a curved boundary."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "How many vertices does a square have?",
+      "answer": 4,
+      "solution": "A square has four vertices."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "What shape is traced around a non-square rectangular face of a box?",
+      "answer": "rectangle",
+      "solution": "The face is rectangular."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Does a triangle have a closed boundary? (yes/no)",
+      "answer": "yes",
+      "solution": "Its three sides join."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "How many sides do two separate triangles have altogether?",
+      "answer": 6,
+      "solution": "3 + 3 = 6."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "How many vertices does a hexagon have?",
+      "answer": 6,
+      "solution": "A hexagon has six vertices."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "How many sides does a pentagon have?",
+      "answer": 5,
+      "solution": "A pentagon has five sides."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "What tool helps draw a straight line? (ruler or clock)",
+      "answer": "ruler",
+      "solution": "A ruler has a straight edge."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "What shape can be drawn by tracing a cylinder base?",
+      "answer": "circle",
+      "solution": "The cylinder has circular bases."
     }
   ],
   "summary": "A line segment is straight and has two endpoints. A polygon is a closed flat shape made of straight line segments. Its sides meet at vertices. A right angle is a square corner.",
   "relatedTopics": [
     "primary-2-capacity",
     "primary-2-symmetry"
+  ],
+  "rules": [
+    "Identify squares, rectangles, triangles and circles by their straight or curved boundaries and corners.",
+    "Trace faces of solid objects to draw flat shapes. Other polygons and line terminology are enrichment."
   ]
 }

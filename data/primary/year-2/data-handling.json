@@ -220,6 +220,161 @@
           "text": "C"
         }
       ]
+    },
+    {
+      "label": "Favourite fruit",
+      "description": "A bar chart with counts: apples 4, pears 6, oranges 3.",
+      "alt": "Favourite fruit",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 20 10 V 90 H 150",
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 93,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 81,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 69,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 57,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 45,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 33,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 15,
+            "y": 21,
+            "font-size": 8,
+            "text-anchor": "end",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 35,
+            "y": 42,
+            "width": 20,
+            "height": 48,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 45,
+            "y": 103,
+            "font-size": 8,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Apple"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 75,
+            "y": 18,
+            "width": 20,
+            "height": 72,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 85,
+            "y": 103,
+            "font-size": 8,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Pear"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 115,
+            "y": 54,
+            "width": 20,
+            "height": 36,
+            "fill": "#60a5fa"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 125,
+            "y": 103,
+            "font-size": 8,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Orange"
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -239,6 +394,34 @@
         "8 + 5 + 3 = 16."
       ],
       "answer": "16"
+    },
+    {
+      "question": "Bar chart values: apples 5, pears 8, oranges 3. Total fruit?",
+      "steps": [
+        "Add the three bar values: 5+8+3=16."
+      ],
+      "answer": "16"
+    },
+    {
+      "question": "Bar chart values: apples 5, pears 8, oranges 3. How many more in the largest category than the smallest?",
+      "steps": [
+        "Subtract the smallest bar value from the largest."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Bar chart values: apples 9, pears 4, oranges 6. Total fruit?",
+      "steps": [
+        "Add the three bar values: 9+4+6=19."
+      ],
+      "answer": "19"
+    },
+    {
+      "question": "Bar chart values: apples 9, pears 4, oranges 6. How many more in the largest category than the smallest?",
+      "steps": [
+        "Subtract the smallest bar value from the largest."
+      ],
+      "answer": "5"
     }
   ],
   "exercises": [
@@ -283,11 +466,99 @@
       "question": "A bar chart scale counts in twos. A bar reaches the fourth interval. Value?",
       "answer": 8,
       "solution": "4 × 2 = 8."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "Bar chart values: apples 7, pears 7, oranges 2. Total fruit?",
+      "answer": 16,
+      "solution": "Add the three bar values: 7+7+2=16."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "Bar chart values: apples 7, pears 7, oranges 2. How many more in the largest category than the smallest?",
+      "answer": 5,
+      "solution": "Subtract the smallest bar value from the largest."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "Bar chart values: apples 3, pears 6, oranges 9. Total fruit?",
+      "answer": 18,
+      "solution": "Add the three bar values: 3+6+9=18."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "Bar chart values: apples 3, pears 6, oranges 9. How many more in the largest category than the smallest?",
+      "answer": 6,
+      "solution": "Subtract the smallest bar value from the largest."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "Bar chart values: apples 8, pears 2, oranges 5. Total fruit?",
+      "answer": 15,
+      "solution": "Add the three bar values: 8+2+5=15."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "Bar chart values: apples 8, pears 2, oranges 5. How many more in the largest category than the smallest?",
+      "answer": 6,
+      "solution": "Subtract the smallest bar value from the largest."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "Bar chart values: apples 4, pears 9, oranges 1. Total fruit?",
+      "answer": 14,
+      "solution": "Add the three bar values: 4+9+1=14."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "Bar chart values: apples 4, pears 9, oranges 1. How many more in the largest category than the smallest?",
+      "answer": 8,
+      "solution": "Subtract the smallest bar value from the largest."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "A vertical bar chart has fruit names along the bottom. Which axis lists the categories?",
+      "answer": "horizontal",
+      "solution": "The horizontal axis lists fruit categories."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "A vertical bar chart has counts on the left. Which axis shows the counts?",
+      "answer": "vertical",
+      "solution": "The vertical axis shows the numerical scale."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "A bar reaches 12 on the scale. What count does it show?",
+      "answer": 12,
+      "solution": "Read the top of the bar against the scale."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "A survey has votes red, blue, red, green, blue, red. How many red votes?",
+      "answer": 3,
+      "solution": "Classify and count the three red responses."
     }
   ],
   "summary": "A tally records counts using marks. A pictograph uses pictures with a key. A bar chart uses bars of equal width whose lengths represent quantities on a consistent scale.",
   "relatedTopics": [
     "primary-4-perimeter-introduction",
     "primary-2-patterns"
+  ],
+  "rules": [
+    "Collect and classify data from a simple survey, record counts and interpret a bar chart.",
+    "Identify the horizontal and vertical axes and use the numerical scale. Pictographs and tallies reinforce earlier learning."
   ]
 }

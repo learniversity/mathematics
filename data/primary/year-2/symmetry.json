@@ -140,6 +140,34 @@
         "Its diagonals do not."
       ],
       "answer": "2"
+    },
+    {
+      "question": "How many lines of symmetry does a square have?",
+      "steps": [
+        "There are 4 fold lines that produce matching halves."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "steps": [
+        "There are 2 fold lines that produce matching halves."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "How many lines of symmetry does a equilateral triangle have?",
+      "steps": [
+        "There are 3 fold lines that produce matching halves."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "How many lines of symmetry does a non-equilateral isosceles triangle have?",
+      "steps": [
+        "There are 1 fold lines that produce matching halves."
+      ],
+      "answer": "1"
     }
   ],
   "exercises": [
@@ -177,11 +205,98 @@
       "question": "How many halves are formed by a line of symmetry?",
       "answer": 2,
       "solution": "A line of symmetry divides a shape into two matching halves."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a scalene triangle have?",
+      "answer": 0,
+      "solution": "There are 0 fold lines that produce matching halves."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "answer": 5,
+      "solution": "There are 5 fold lines that produce matching halves."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "How many lines of symmetry does a regular hexagon have?",
+      "answer": 6,
+      "solution": "There are 6 fold lines that produce matching halves."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "Can a circle be folded along any diameter to make matching halves? (yes/no)",
+      "answer": "yes",
+      "solution": "Every diameter is a symmetry line."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "Does a symmetry fold make matching halves? (yes/no)",
+      "answer": "yes",
+      "solution": "The halves coincide when folded."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "Does a non-square rectangle have diagonal lines of symmetry? (yes/no)",
+      "answer": "no",
+      "solution": "The corners do not match when folded along a diagonal."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Does a square have diagonal lines of symmetry? (yes/no)",
+      "answer": "yes",
+      "solution": "Each diagonal joins opposite corners and makes matching halves."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "How many vertical symmetry lines does an upright square have?",
+      "answer": 1,
+      "solution": "One vertical line passes through its centre."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "How many horizontal symmetry lines does an upright square have?",
+      "answer": 1,
+      "solution": "One horizontal line passes through its centre."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "A shape folds into two identical halves along a straight line. Is this line a symmetry line? (yes/no)",
+      "answer": "yes",
+      "solution": "The two halves match exactly."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "Does a scalene triangle have a line of symmetry? (yes/no)",
+      "answer": "no",
+      "solution": "Its three sides have different lengths."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "How many diagonal symmetry lines does a square have?",
+      "answer": 2,
+      "solution": "Both diagonals are symmetry lines."
     }
   ],
   "summary": "A shape has line symmetry when it can be folded along a line so that the two halves match exactly. The fold line is called a line of symmetry.",
   "relatedTopics": [
     "primary-2-geometry",
     "primary-4-perimeter-introduction"
+  ],
+  "rules": [
+    "This is enrichment beyond the Year 2 Edition 3 core geometry requirements. Use paper folding rather than memorising answers."
   ]
 }

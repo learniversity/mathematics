@@ -5,7 +5,368 @@
   "category": "Arithmetic",
   "introduction": "Identify solids by their flat and curved surfaces, edges and vertices.",
   "definition": "Identify solids by their flat and curved surfaces, edges and vertices.",
-  "visuals": [],
+  "visuals": [
+    {
+      "label": "Cube net 1",
+      "description": "Six equal squares in a cross.",
+      "alt": "Cube net 1",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 20,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 20,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 95,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 70,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "Cube net 2",
+      "description": "Another arrangement of six squares.",
+      "alt": "Cube net 2",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 20,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 95,
+            "y": 45,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 20,
+            "y": 20,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 70,
+            "width": 25,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "Cuboid net",
+      "description": "Four side rectangles and two matching end faces.",
+      "alt": "Cuboid net",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 40,
+            "width": 35,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 50,
+            "y": 40,
+            "width": 20,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 70,
+            "y": 40,
+            "width": 35,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 105,
+            "y": 40,
+            "width": 20,
+            "height": 25,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 20,
+            "width": 35,
+            "height": 20,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 65,
+            "width": 35,
+            "height": 20,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "Square pyramid net",
+      "description": "One square and four triangles.",
+      "alt": "Square pyramid net",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 60,
+            "y": 40,
+            "width": 40,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "60,40 100,40 80,8",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "100,40 100,80 132,60",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "60,80 100,80 80,112",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "60,40 60,80 28,60",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "Cylinder net",
+      "description": "One rectangle and two circles.",
+      "alt": "Cylinder net",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 25,
+            "y": 42,
+            "width": 100,
+            "height": 35,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 75,
+            "cy": 26.1,
+            "r": 15.9,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 75,
+            "cy": 92.9,
+            "r": 15.9,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "label": "Cone net",
+      "description": "A circular sector and a circular base.",
+      "alt": "Cone net",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 55 12 L 100 57 A 63.64 63.64 0 0 1 10 57 Z",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 124,
+            "cy": 65,
+            "r": 15.91,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        }
+      ]
+    }
+  ],
   "formulas": [],
   "examples": [
     {
@@ -21,6 +382,34 @@
         "Four top and four bottom vertices."
       ],
       "answer": "8"
+    },
+    {
+      "question": "Which solid has a square base and four triangular faces?",
+      "steps": [
+        "The triangular faces meet at the tip."
+      ],
+      "answer": "square pyramid"
+    },
+    {
+      "question": "Which solid has one circular base and one pointed tip?",
+      "steps": [
+        "A cone has a circular base and curved surface."
+      ],
+      "answer": "cone"
+    },
+    {
+      "question": "How many faces has a cuboid?",
+      "steps": [
+        "A cuboid has six flat faces."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "How many edges has a cube?",
+      "steps": [
+        "Four on top, four below and four joining them."
+      ],
+      "answer": "12"
     }
   ],
   "exercises": [
@@ -51,8 +440,96 @@
       "question": "How many circular flat faces does a cylinder have?",
       "answer": 2,
       "solution": "A cylinder has one circular flat face at each end: 1 + 1 = 2."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "How many vertices has a square pyramid?",
+      "answer": 5,
+      "solution": "Four base vertices and one tip."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "How many edges has a square pyramid?",
+      "answer": 8,
+      "solution": "Four base edges and four sloping edges."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "How many square faces has a cube?",
+      "answer": 6,
+      "solution": "Each of its six faces is a square."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "What flat shape is the base of a cone?",
+      "answer": "circle",
+      "solution": "The cone has a circular base."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "What flat shape is the base of a square pyramid?",
+      "answer": "square",
+      "solution": "Its base has four equal sides."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "A net has six equal squares arranged to fold into a box. What solid?",
+      "answer": "cube",
+      "solution": "Six square faces form a cube."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "A net has one square and four triangles. What solid?",
+      "answer": "square pyramid",
+      "solution": "The triangles meet above the square base."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "A net has two circles and one rectangle. What solid?",
+      "answer": "cylinder",
+      "solution": "The rectangle wraps around the two circular bases."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "A net has a circle and a circular sector. What solid?",
+      "answer": "cone",
+      "solution": "The sector wraps into the curved surface."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "How many faces appear in a cuboid net?",
+      "answer": 6,
+      "solution": "One flat piece for each face."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "Can any random arrangement of six squares fold into a cube? (yes/no)",
+      "answer": "no",
+      "solution": "The squares must fold without overlapping."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "A cube net has five squares. Is one face missing? (yes/no)",
+      "answer": "yes",
+      "solution": "A cube has six square faces."
     }
   ],
   "summary": "Identify solids by their flat and curved surfaces, edges and vertices.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Identify solids by faces, edges, vertices and curved surfaces.",
+    "Recognise and fold nets of cubes, cuboids, square pyramids, cylinders and cones. Draw flat faces by tracing the solid."
+  ]
 }

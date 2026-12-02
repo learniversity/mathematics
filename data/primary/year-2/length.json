@@ -211,6 +211,34 @@
         "Compare two lengths of one metre."
       ],
       "answer": "About 2 m"
+    },
+    {
+      "question": "An object starts at 0 cm and ends at 14 cm on a ruler. Length in cm?",
+      "steps": [
+        "14 − 0 = 14 cm."
+      ],
+      "answer": "14"
+    },
+    {
+      "question": "An object starts at 3 cm and ends at 16 cm on a ruler. Length in cm?",
+      "steps": [
+        "16 − 3 = 13 cm."
+      ],
+      "answer": "13"
+    },
+    {
+      "question": "An object starts at 5 cm and ends at 20 cm on a ruler. Length in cm?",
+      "steps": [
+        "20 − 5 = 15 cm."
+      ],
+      "answer": "15"
+    },
+    {
+      "question": "An object starts at 2 cm and ends at 9 cm on a ruler. Length in cm?",
+      "steps": [
+        "9 − 2 = 7 cm."
+      ],
+      "answer": "7"
     }
   ],
   "exercises": [
@@ -255,11 +283,99 @@
       "type": "numeric",
       "solution": "11 − 3 = 8 cm.",
       "id": "q6"
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "An object starts at 7 cm and ends at 18 cm on a ruler. Length in cm?",
+      "answer": 11,
+      "solution": "18 − 7 = 11 cm."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "An object starts at 10 cm and ends at 25 cm on a ruler. Length in cm?",
+      "answer": 15,
+      "solution": "25 − 10 = 15 cm."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "An object starts at 4 cm and ends at 12 cm on a ruler. Length in cm?",
+      "answer": 8,
+      "solution": "12 − 4 = 8 cm."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "An object starts at 0 cm and ends at 19 cm on a ruler. Length in cm?",
+      "answer": 19,
+      "solution": "19 − 0 = 19 cm."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "An object starts at 8 cm and ends at 21 cm on a ruler. Length in cm?",
+      "answer": 13,
+      "solution": "21 − 8 = 13 cm."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "An object starts at 6 cm and ends at 15 cm on a ruler. Length in cm?",
+      "answer": 9,
+      "solution": "15 − 6 = 9 cm."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Which unit is suitable for measuring a hall: cm or m?",
+      "answer": "m",
+      "solution": "Metres suit longer distances."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "Which unit is suitable for measuring a eraser: cm or m?",
+      "answer": "cm",
+      "solution": "Centimetres suit short objects."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "A reference strip is 20 cm long. Another strip is visibly shorter. Is its length more or less than 20 cm?",
+      "answer": "less",
+      "solution": "Compare with the known reference."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "A rope is about twice as long as a 3 m rope. Estimate its length in m.",
+      "answer": 6,
+      "solution": "Two groups of 3 m make about 6 m."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "A book is about as long as a 25 cm strip. Estimate its length in cm.",
+      "answer": 25,
+      "solution": "Use the known reference length."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "What tool measures the length of a pencil? (ruler or scale)",
+      "answer": "ruler",
+      "solution": "A ruler measures length."
     }
   ],
   "summary": "Use centimetres (cm) and metres (m) to measure length with a ruler or measuring tape. Start at zero and read the end mark. Estimate length by comparing with a familiar reference of known length. One metre equals 100 centimetres.",
   "relatedTopics": [
     "primary-2-calendar",
     "primary-2-mass"
+  ],
+  "rules": [
+    "Recognise cm and m, choose an appropriate measuring tool, measure from the zero mark and record the unit.",
+    "Estimate using known references. Conversions and calculations are enrichment beyond the measurement focus of Edition 3."
   ]
 }

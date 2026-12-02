@@ -91,6 +91,34 @@
         "Estimate 1 kg + 1 kg."
       ],
       "answer": "About 2 kg"
+    },
+    {
+      "question": "A scale reads 150 g. Record the measurement in g.",
+      "steps": [
+        "Read the marked value 150 g."
+      ],
+      "answer": "150"
+    },
+    {
+      "question": "A scale reads 250 g. Record the measurement in g.",
+      "steps": [
+        "Read the marked value 250 g."
+      ],
+      "answer": "250"
+    },
+    {
+      "question": "A scale reads 350 g. Record the measurement in g.",
+      "steps": [
+        "Read the marked value 350 g."
+      ],
+      "answer": "350"
+    },
+    {
+      "question": "A scale reads 450 g. Record the measurement in g.",
+      "steps": [
+        "Read the marked value 450 g."
+      ],
+      "answer": "450"
     }
   ],
   "exercises": [
@@ -135,11 +163,99 @@
       "type": "numeric",
       "solution": "The scale reading is 3 and its unit is kilograms, giving 3 kg.",
       "id": "q6"
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "A scale reads 550 g. Record the measurement in g.",
+      "answer": 550,
+      "solution": "Read the marked value 550 g."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "A scale reads 650 g. Record the measurement in g.",
+      "answer": 650,
+      "solution": "Read the marked value 650 g."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "A scale reads 850 g. Record the measurement in g.",
+      "answer": 850,
+      "solution": "Read the marked value 850 g."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "A scale reads 950 g. Record the measurement in g.",
+      "answer": 950,
+      "solution": "Read the marked value 950 g."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "Which unit suits a small eraser: g or kg?",
+      "answer": "g",
+      "solution": "Use g for small measurements."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "Which unit suits a heavy suitcase: g or kg?",
+      "answer": "kg",
+      "solution": "Use kg for larger measurements."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "A parcel has about twice the mass of a 200 g reference. Estimate in g.",
+      "answer": 400,
+      "solution": "Two groups of 200 g make about 400 g."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "A reference parcel measures 500 g. Another has visibly greater mass. Is its measurement more or less than 500 g?",
+      "answer": "more",
+      "solution": "Compare the new object with the known reference."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "Which is greater: 350 g or 530 g? Enter the number.",
+      "answer": 530,
+      "solution": "530 is greater than 350."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "Which is smaller: 2 kg or 5 kg? Enter the number.",
+      "answer": 2,
+      "solution": "2 is smaller than 5."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "A scale reads 3 kg. Record the number.",
+      "answer": 3,
+      "solution": "The reading is 3 kg."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "A parcel measures about half a 600 g reference. Estimate in g.",
+      "answer": 300,
+      "solution": "Half of 600 is 300."
     }
   ],
   "summary": "Mass is measured in grams (g) and kilograms (kg). Use a balance or scale, read its markings and estimate by comparing with known masses. One kilogram equals 1,000 grams.",
   "relatedTopics": [
     "primary-2-length",
     "primary-2-capacity"
+  ],
+  "rules": [
+    "Weigh real objects with a scale and record the correct unit.",
+    "Choose suitable units and estimate with a familiar reference. Unit conversions and arithmetic are enrichment; formal conversion practice continues in Year 3."
   ]
 }

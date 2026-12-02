@@ -315,6 +315,34 @@
         "9 − 2 = 7."
       ],
       "answer": "7 cm"
+    },
+    {
+      "question": "An object starts at 0 cm and ends at 14 cm on a ruler. Length in cm?",
+      "steps": [
+        "14 − 0 = 14 cm."
+      ],
+      "answer": "14"
+    },
+    {
+      "question": "An object starts at 3 cm and ends at 16 cm on a ruler. Length in cm?",
+      "steps": [
+        "16 − 3 = 13 cm."
+      ],
+      "answer": "13"
+    },
+    {
+      "question": "An object starts at 5 cm and ends at 20 cm on a ruler. Length in cm?",
+      "steps": [
+        "20 − 5 = 15 cm."
+      ],
+      "answer": "15"
+    },
+    {
+      "question": "An object starts at 2 cm and ends at 9 cm on a ruler. Length in cm?",
+      "steps": [
+        "9 − 2 = 7 cm."
+      ],
+      "answer": "7"
     }
   ],
   "exercises": [
@@ -352,8 +380,96 @@
       "question": "A 4 cm ribbon and a 5 cm ribbon total how many cm?",
       "answer": 9,
       "solution": "4 + 5 = 9 cm."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "An object starts at 7 cm and ends at 18 cm on a ruler. Length in cm?",
+      "answer": 11,
+      "solution": "18 − 7 = 11 cm."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "An object starts at 10 cm and ends at 25 cm on a ruler. Length in cm?",
+      "answer": 15,
+      "solution": "25 − 10 = 15 cm."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "An object starts at 4 cm and ends at 12 cm on a ruler. Length in cm?",
+      "answer": 8,
+      "solution": "12 − 4 = 8 cm."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "An object starts at 0 cm and ends at 19 cm on a ruler. Length in cm?",
+      "answer": 19,
+      "solution": "19 − 0 = 19 cm."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "An object starts at 8 cm and ends at 21 cm on a ruler. Length in cm?",
+      "answer": 13,
+      "solution": "21 − 8 = 13 cm."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "An object starts at 6 cm and ends at 15 cm on a ruler. Length in cm?",
+      "answer": 9,
+      "solution": "15 − 6 = 9 cm."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Which unit is suitable for measuring a classroom: cm or m?",
+      "answer": "m",
+      "solution": "Metres suit longer distances."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "Which unit is suitable for measuring a pencil: cm or m?",
+      "answer": "cm",
+      "solution": "Centimetres suit short objects."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "A reference strip is 20 cm long. Another strip is visibly shorter. Is its length more or less than 20 cm?",
+      "answer": "less",
+      "solution": "Compare with the known reference."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "A rope is about twice as long as a 3 m rope. Estimate its length in m.",
+      "answer": 6,
+      "solution": "Two groups of 3 m make about 6 m."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "A book is about as long as a 25 cm strip. Estimate its length in cm.",
+      "answer": 25,
+      "solution": "Use the known reference length."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "What tool measures the length of a pencil? (ruler or scale)",
+      "answer": "ruler",
+      "solution": "A ruler measures length."
     }
   ],
   "summary": "Length measures how far apart two points are. Use a ruler starting at zero to measure in centimetres (cm). Longer distances may be measured in metres (m).",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise cm and m, choose an appropriate measuring tool, measure from the zero mark and record the unit.",
+    "Estimate using known references. Conversions and calculations are enrichment beyond the measurement focus of Edition 3."
+  ]
 }

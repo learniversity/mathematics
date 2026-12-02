@@ -80,6 +80,34 @@
         "Estimate two cups."
       ],
       "answer": "About 500 mL"
+    },
+    {
+      "question": "A measuring jug reads 150 mL. Record the measurement in mL.",
+      "steps": [
+        "Read the marked value 150 mL."
+      ],
+      "answer": "150"
+    },
+    {
+      "question": "A measuring jug reads 250 mL. Record the measurement in mL.",
+      "steps": [
+        "Read the marked value 250 mL."
+      ],
+      "answer": "250"
+    },
+    {
+      "question": "A measuring jug reads 350 mL. Record the measurement in mL.",
+      "steps": [
+        "Read the marked value 350 mL."
+      ],
+      "answer": "350"
+    },
+    {
+      "question": "A measuring jug reads 450 mL. Record the measurement in mL.",
+      "steps": [
+        "Read the marked value 450 mL."
+      ],
+      "answer": "450"
     }
   ],
   "exercises": [
@@ -124,11 +152,92 @@
       "type": "numeric",
       "solution": "The label gives a capacity of 2 litres.",
       "id": "q6"
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "A measuring jug reads 550 mL. Record the measurement in mL.",
+      "answer": 550,
+      "solution": "Read the marked value 550 mL."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "A measuring jug reads 650 mL. Record the measurement in mL.",
+      "answer": 650,
+      "solution": "Read the marked value 650 mL."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "A measuring jug reads 850 mL. Record the measurement in mL.",
+      "answer": 850,
+      "solution": "Read the marked value 850 mL."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "A measuring jug reads 950 mL. Record the measurement in mL.",
+      "answer": 950,
+      "solution": "Read the marked value 950 mL."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "Which unit suits a spoonful of water: mL or L?",
+      "answer": "mL",
+      "solution": "Use mL for small measurements."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "A jug has about twice the capacity of a 200 mL reference. Estimate in mL.",
+      "answer": 400,
+      "solution": "Two groups of 200 mL make about 400 mL."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "A reference jug measures 500 mL. Another has visibly greater capacity. Is its measurement more or less than 500 mL?",
+      "answer": "more",
+      "solution": "Compare the new object with the known reference."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "Which is greater: 350 mL or 530 mL? Enter the number.",
+      "answer": 530,
+      "solution": "530 is greater than 350."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "Which is smaller: 2 L or 5 L? Enter the number.",
+      "answer": 2,
+      "solution": "2 is smaller than 5."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "A measuring jug reads 3 L. Record the number.",
+      "answer": 3,
+      "solution": "The reading is 3 L."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "A jug measures about half a 600 mL reference. Estimate in mL.",
+      "answer": 300,
+      "solution": "Half of 600 is 300."
     }
   ],
   "summary": "Liquid volume is measured in litres (L) and millilitres (mL). Read the scale on a measuring jug at eye level and estimate by comparing with a known container. Capacity is the maximum volume a container can hold.",
   "relatedTopics": [
     "primary-2-mass",
     "primary-2-geometry"
+  ],
+  "rules": [
+    "Measure liquid volume with a graduated jug at eye level and record the unit.",
+    "Choose suitable units and estimate with a familiar reference. Unit conversions and arithmetic are enrichment; formal conversion practice continues in Year 3."
   ]
 }
