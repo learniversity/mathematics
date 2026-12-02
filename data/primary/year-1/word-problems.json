@@ -23,6 +23,41 @@
         "18 − 7 = 11."
       ],
       "answer": "11"
+    },
+    {
+      "question": "A class has 28 pencils and receives 12 more. Total?",
+      "steps": [
+        "28 + 12 = 40."
+      ],
+      "answer": "40"
+    },
+    {
+      "question": "A shop has 75 books and sells 38. Remaining?",
+      "steps": [
+        "75 − 38 = 37."
+      ],
+      "answer": "37"
+    },
+    {
+      "question": "A basket has 46 red apples and 19 green apples. Total?",
+      "steps": [
+        "46 + 19 = 65."
+      ],
+      "answer": "65"
+    },
+    {
+      "question": "Nora has 63 beads. Mei has 48. How many more has Nora?",
+      "steps": [
+        "63 − 48 = 15."
+      ],
+      "answer": "15"
+    },
+    {
+      "question": "Four packs have 5 erasers each. Total?",
+      "steps": [
+        "5 + 5 + 5 + 5 = 20."
+      ],
+      "answer": "20"
     }
   ],
   "exercises": [
@@ -60,8 +95,89 @@
       "question": "A pen costs RM3 and a book RM5. Total in RM?",
       "answer": 8,
       "solution": "3 + 5 = RM8."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "Put 40 counters into groups of 10. Number of groups?",
+      "answer": 4,
+      "solution": "40 − 10 − 10 − 10 − 10 = 0."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "A toy costs RM7. Pay RM10. Change in RM?",
+      "answer": 3,
+      "solution": "10 − 7 = 3."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "A bus has 30 pupils, 8 leave, then 5 enter. How many now?",
+      "answer": 27,
+      "solution": "30 − 8 = 22; 22 + 5 = 27."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "A box holds 9 blocks. Another holds 6. How many more?",
+      "answer": 3,
+      "solution": "9 − 6 = 3."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "A plant is 7 equal clips tall and another is 4 clips tall. Difference in clips?",
+      "answer": 3,
+      "solution": "7 − 4 = 3."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "There are 50 chairs and 44 pupils. Empty chairs?",
+      "answer": 6,
+      "solution": "50 − 44 = 6."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "A picture chart shows 8 cats and 5 dogs. Total animals?",
+      "answer": 13,
+      "solution": "8 + 5 = 13."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "A jar has 18 sweets. 9 are eaten. Remaining?",
+      "answer": 9,
+      "solution": "18 − 9 = 9."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Two groups of 10 pupils join a group of 5. Total?",
+      "answer": 25,
+      "solution": "10 + 10 + 5 = 25."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "A shelf has 80 books. Add 20. Total?",
+      "answer": 100,
+      "solution": "80 + 20 = 100."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Share 12 stickers equally among two pupils. How many each?",
+      "answer": 6,
+      "solution": "6 + 6 = 12."
     }
   ],
   "summary": "A word problem describes a mathematical situation. Identify what is known, what must be found, and the operation that connects them. Check whether the answer makes sense.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Use objects or a drawing to identify what is known and what is missing.",
+    "Write a number sentence before calculating; check the answer against the situation."
+  ]
 }

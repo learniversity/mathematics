@@ -38,6 +38,41 @@
         "22 + 4 = 26"
       ],
       "answer": "26"
+    },
+    {
+      "question": "12 + 8 − 5",
+      "steps": [
+        "First 12 + 8 = 20. Then 20 − 5 = 15."
+      ],
+      "answer": "15"
+    },
+    {
+      "question": "40 + 20 − 10",
+      "steps": [
+        "First 40 + 20 = 60. Then 60 − 10 = 50."
+      ],
+      "answer": "50"
+    },
+    {
+      "question": "25 + 15 − 12",
+      "steps": [
+        "First 25 + 15 = 40. Then 40 − 12 = 28."
+      ],
+      "answer": "28"
+    },
+    {
+      "question": "63 + 7 − 9",
+      "steps": [
+        "First 63 + 7 = 70. Then 70 − 9 = 61."
+      ],
+      "answer": "61"
+    },
+    {
+      "question": "15 + 5 − 4",
+      "steps": [
+        "First 15 + 5 = 20. Then 20 − 4 = 16."
+      ],
+      "answer": "16"
     }
   ],
   "exercises": [
@@ -75,8 +110,89 @@
       "question": "12 − 2 + 9",
       "answer": 19,
       "solution": "12 − 2 = 10; 10 + 9 = 19"
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "50 + 25 − 13",
+      "answer": 62,
+      "solution": "First 50 + 25 = 75. Then 75 − 13 = 62."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "42 + 8 − 21",
+      "answer": 29,
+      "solution": "First 42 + 8 = 50. Then 50 − 21 = 29."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "77 + 3 − 30",
+      "answer": 50,
+      "solution": "First 77 + 3 = 80. Then 80 − 30 = 50."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "8 + 9 − 6",
+      "answer": 11,
+      "solution": "First 8 + 9 = 17. Then 17 − 6 = 11."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "36 + 14 − 25",
+      "answer": 25,
+      "solution": "First 36 + 14 = 50. Then 50 − 25 = 25."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "54 + 6 − 7",
+      "answer": 53,
+      "solution": "First 54 + 6 = 60. Then 60 − 7 = 53."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "80 + 10 − 40",
+      "answer": 50,
+      "solution": "First 80 + 10 = 90. Then 90 − 40 = 50."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "2 + 3 − 5",
+      "answer": 0,
+      "solution": "First 2 + 3 = 5. Then 5 − 5 = 0."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "24 + 16 − 8",
+      "answer": 32,
+      "solution": "First 24 + 16 = 40. Then 40 − 8 = 32."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "69 + 11 − 19",
+      "answer": 61,
+      "solution": "First 69 + 11 = 80. Then 80 − 19 = 61."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "90 + 10 − 20",
+      "answer": 80,
+      "solution": "First 90 + 10 = 100. Then 100 − 20 = 80."
     }
   ],
   "summary": "When an expression contains only addition and subtraction and no brackets, calculate from left to right. Use the result of each step in the next step.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Keep all intermediate quantities between 0 and 100.",
+    "Work from left to right; this is enrichment for the revised sequence."
+  ]
 }

@@ -33,6 +33,41 @@
         "Count from 7 to 10: three more."
       ],
       "answer": "3"
+    },
+    {
+      "question": "4 + ? = 9",
+      "steps": [
+        "9 − 4 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "0 + ? = 10",
+      "steps": [
+        "10 − 0 = 10."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "9 + ? = 18",
+      "steps": [
+        "18 − 9 = 9."
+      ],
+      "answer": "9"
+    },
+    {
+      "question": "7 + ? = 20",
+      "steps": [
+        "20 − 7 = 13."
+      ],
+      "answer": "13"
+    },
+    {
+      "question": "12 + ? = 30",
+      "steps": [
+        "30 − 12 = 18."
+      ],
+      "answer": "18"
     }
   ],
   "exercises": [
@@ -77,8 +112,103 @@
       "question": "20 + ? = 50",
       "answer": 30,
       "solution": "50 − 20 = 30; check: 20 + 30 = 50."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "28 + ? = 50",
+      "answer": 22,
+      "solution": "50 − 28 = 22."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "60 + ? = 100",
+      "answer": 40,
+      "solution": "100 − 60 = 40."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "99 + ? = 100",
+      "answer": 1,
+      "solution": "100 − 99 = 1."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "25 + ? = 75",
+      "answer": 50,
+      "solution": "75 − 25 = 50."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "20 + ? = 46",
+      "answer": 26,
+      "solution": "46 − 20 = 26."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "31, 32, 33, ?",
+      "answer": 34,
+      "solution": "Each number increases by 1."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "46, 48, 50, ?",
+      "answer": 52,
+      "solution": "Each number increases by 2."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "35, 40, 45, ?",
+      "answer": 50,
+      "solution": "Each number increases by 5."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "60, 70, 80, ?",
+      "answer": 90,
+      "solution": "Each number increases by 10."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "93, 92, 91, ?",
+      "answer": 90,
+      "solution": "Each number decreases by 1."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "88, 86, 84, ?",
+      "answer": 82,
+      "solution": "Each number decreases by 2."
+    },
+    {
+      "id": "audit-p1-12",
+      "type": "numeric",
+      "question": "75, 70, 65, ?",
+      "answer": 60,
+      "solution": "Each number decreases by 5."
+    },
+    {
+      "id": "audit-p1-13",
+      "type": "numeric",
+      "question": "100, 90, 80, ?",
+      "answer": 70,
+      "solution": "Each number decreases by 10."
     }
   ],
   "summary": "A number bond shows two parts that combine to make a total. Count in ones, twos, fives and tens to recognise repeating increases or decreases.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Find pairs making totals within 10, then 20, 50 and 100.",
+    "Practise ascending and descending patterns in ones, twos, fives and tens."
+  ]
 }

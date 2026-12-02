@@ -50,6 +50,41 @@
         "Compare the tens: 1, 8 and 2."
       ],
       "answer": "18, 28, 81"
+    },
+    {
+      "question": "Match 8 cups to 6 plates. How many cups have no plate?",
+      "steps": [
+        "8 − 6 = 2."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "There are 12 red and 12 blue counters. Are the groups equal? (yes/no)",
+      "steps": [
+        "Both have 12."
+      ],
+      "answer": "yes"
+    },
+    {
+      "question": "Write >, < or =: 97 __ 100",
+      "steps": [
+        "97 is less than 100."
+      ],
+      "answer": "<"
+    },
+    {
+      "question": "Write >, < or =: 68 __ 61",
+      "steps": [
+        "The tens are equal; 8 ones exceed 1."
+      ],
+      "answer": ">"
+    },
+    {
+      "question": "Which is smallest: 90, 19, 91?",
+      "steps": [
+        "19 has the fewest tens."
+      ],
+      "answer": "19"
     }
   ],
   "exercises": [
@@ -87,8 +122,89 @@
       "question": "Write >, < or = : 80 __ 80",
       "answer": "=",
       "solution": "Both numbers have 8 tens and 0 ones, so 80 = 80."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "Which is largest: 55, 50, 59?",
+      "answer": 59,
+      "solution": "59 has the most ones."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "text",
+      "question": "Arrange 42, 24, 40 from smallest to largest, separated by commas.",
+      "answer": "24, 40, 42",
+      "solution": "Compare tens first."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "text",
+      "question": "Arrange 71, 17, 70 from largest to smallest, separated by commas.",
+      "answer": "71, 70, 17",
+      "solution": "Compare tens, then ones."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "What is between 79 and 81?",
+      "answer": 80,
+      "solution": "79 + 1 = 80."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "Which group has fewer: 23 or 32?",
+      "answer": 23,
+      "solution": "Two tens are fewer than three."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "text",
+      "question": "Write >, < or =: 0 __ 10",
+      "answer": "<",
+      "solution": "Zero is less than ten."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "text",
+      "question": "Write >, < or =: 100 __ 100",
+      "answer": "=",
+      "solution": "Both numbers are equal."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "A has 5 objects and B has 8. How many more does B have?",
+      "answer": 3,
+      "solution": "8 − 5 = 3."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Which is greater: 87 or 78?",
+      "answer": 87,
+      "solution": "Eight tens are more than seven."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Which is smaller: 99 or 100?",
+      "answer": 99,
+      "solution": "99 comes before 100."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Which comes first when counting up: 56 or 65?",
+      "answer": 56,
+      "solution": "56 is smaller."
     }
   ],
   "summary": "Compare whole numbers by checking the tens digit first, then the ones digit. The symbols >, < and = mean greater than, less than and equal to.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Match objects one to one to compare quantities.",
+    "Compare tens before ones; use a number line to order numbers."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "primary-1-division",
-  "title": "Introduction to Division",
+  "title": "Repeated Subtraction and Equal Sharing",
   "level": "primary-1",
   "category": "Arithmetic",
   "introduction": "Explore introduction to division through definitions, examples and practice.",
@@ -16,29 +16,120 @@
       "question": "Share 12 apples equally among 3 children.",
       "steps": [],
       "answer": "4"
+    },
+    {
+      "question": "Remove groups of 2 from 10 until none remain. How many groups?",
+      "steps": [
+        "10 − 2 − 2 − 2 − 2 − 2 = 0. There are 5 groups."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Remove groups of 5 from 20 until none remain. How many groups?",
+      "steps": [
+        "20 − 5 − 5 − 5 − 5 = 0. There are 4 groups."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Remove groups of 10 from 30 until none remain. How many groups?",
+      "steps": [
+        "30 − 10 − 10 − 10 = 0. There are 3 groups."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Remove groups of 2 from 16 until none remain. How many groups?",
+      "steps": [
+        "16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 − 2 = 0. There are 8 groups."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "Remove groups of 5 from 35 until none remain. How many groups?",
+      "steps": [
+        "35 − 5 − 5 − 5 − 5 − 5 − 5 − 5 = 0. There are 7 groups."
+      ],
+      "answer": "7"
     }
   ],
   "exercises": [
     {
-      "id": "q1",
+      "id": "audit-p1-1",
       "type": "numeric",
-      "question": "6 ÷ 2",
-      "answer": 3,
-      "solution": "6 ÷ 2 = 3 because 2 × 3 = 6"
+      "question": "Remove groups of 10 from 60 until none remain. How many groups?",
+      "answer": 6,
+      "solution": "60 − 10 − 10 − 10 − 10 − 10 − 10 = 0. There are 6 groups."
     },
     {
-      "id": "q2",
+      "id": "audit-p1-2",
       "type": "numeric",
-      "question": "10 ÷ 5",
-      "answer": 2,
-      "solution": "10 ÷ 5 = 2 because 5 × 2 = 10"
+      "question": "Remove groups of 2 from 12 until none remain. How many groups?",
+      "answer": 6,
+      "solution": "12 − 2 − 2 − 2 − 2 − 2 − 2 = 0. There are 6 groups."
     },
     {
-      "id": "q3",
+      "id": "audit-p1-3",
       "type": "numeric",
-      "question": "15 ÷ 3",
+      "question": "Remove groups of 5 from 45 until none remain. How many groups?",
+      "answer": 9,
+      "solution": "45 − 5 − 5 − 5 − 5 − 5 − 5 − 5 − 5 − 5 = 0. There are 9 groups."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "Remove groups of 10 from 100 until none remain. How many groups?",
+      "answer": 10,
+      "solution": "100 − 10 − 10 − 10 − 10 − 10 − 10 − 10 − 10 − 10 − 10 = 0. There are 10 groups."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "Remove groups of 2 from 8 until none remain. How many groups?",
+      "answer": 4,
+      "solution": "8 − 2 − 2 − 2 − 2 = 0. There are 4 groups."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "Remove groups of 5 from 25 until none remain. How many groups?",
       "answer": 5,
-      "solution": "15 ÷ 3 = 5 because 3 × 5 = 15"
+      "solution": "25 − 5 − 5 − 5 − 5 − 5 = 0. There are 5 groups."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "Remove groups of 10 from 50 until none remain. How many groups?",
+      "answer": 5,
+      "solution": "50 − 10 − 10 − 10 − 10 − 10 = 0. There are 5 groups."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "Share 10 pencils equally between 2 children. How many each?",
+      "answer": 5,
+      "solution": "Give one at a time to each child until each has five."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Put 20 apples into bags of 5. How many bags?",
+      "answer": 4,
+      "solution": "20 − 5 − 5 − 5 − 5 = 0."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Share 30 beads equally among 3 children. How many each?",
+      "answer": 10,
+      "solution": "10 + 10 + 10 = 30."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "text",
+      "question": "Two children share 8 sweets. Is 3 and 5 an equal share? (yes/no)",
+      "answer": "no",
+      "solution": "Each child needs four."
     }
   ],
   "summary": "Division can mean sharing a quantity equally or finding how many equal groups fit into it.",
@@ -65,5 +156,9 @@
       ],
       "alt": "Share ten objects equally into two groups of five."
     }
+  ],
+  "rules": [
+    "Focus on repeated subtraction in twos, fives and tens and equal sharing.",
+    "Use counters to remove equal groups until zero; formal division facts are developed in Year 2."
   ]
 }

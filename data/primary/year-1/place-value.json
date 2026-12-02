@@ -16,6 +16,41 @@
       "question": "Write 47 as tens and ones.",
       "steps": [],
       "answer": "40 + 7"
+    },
+    {
+      "question": "What is the digit value of 8 in 84?",
+      "steps": [
+        "8 is in the tens place."
+      ],
+      "answer": "80"
+    },
+    {
+      "question": "What is the place of 3 in 43?",
+      "steps": [
+        "3 is the rightmost digit."
+      ],
+      "answer": "ones"
+    },
+    {
+      "question": "What is the place of 7 in 79?",
+      "steps": [
+        "7 represents seven tens."
+      ],
+      "answer": "tens"
+    },
+    {
+      "question": "Write 60 + 9 as one number.",
+      "steps": [
+        "60 + 9 = 69."
+      ],
+      "answer": "69"
+    },
+    {
+      "question": "Write 9 tens and 0 ones as a number.",
+      "steps": [
+        "9 tens = 90."
+      ],
+      "answer": "90"
     }
   ],
   "exercises": [
@@ -39,11 +74,92 @@
       "question": "What number has 5 tens and 2 ones?",
       "answer": 52,
       "solution": "5 × 10 + 2 = 52"
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "How many tens are in 100?",
+      "answer": 10,
+      "solution": "Ten groups of ten make 100."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "What is the value of 1 in 100?",
+      "answer": 100,
+      "solution": "The 1 is in the hundreds place."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "How many ones remain after grouping 56 into tens?",
+      "answer": 6,
+      "solution": "56 = 50 + 6."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "What is the digit value of 2 in 82?",
+      "answer": 2,
+      "solution": "2 is in the ones place."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "What number is 30 + 7?",
+      "answer": 37,
+      "solution": "Combine tens and ones."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "What number has 4 tens and 5 ones?",
+      "answer": 45,
+      "solution": "40 + 5 = 45."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "How many complete tens in 99?",
+      "answer": 9,
+      "solution": "99 = 90 + 9."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "What is the value of 0 in 70?",
+      "answer": 0,
+      "solution": "There are no extra ones."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Write 10 + 8 as a number.",
+      "answer": 18,
+      "solution": "10 + 8 = 18."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "How many hundreds in 100?",
+      "answer": 1,
+      "solution": "100 is one hundred."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "What number has 2 tens and 9 ones?",
+      "answer": 29,
+      "solution": "20 + 9 = 29."
     }
   ],
   "summary": "A digit's position determines its value. In a two-digit number, the left digit counts tens and the right digit counts ones.",
   "relatedTopics": [
     "primary-1-whole-numbers",
     "primary-1-addition"
+  ],
+  "rules": [
+    "Distinguish place (tens or ones) from digit value (such as 40 or 4).",
+    "Partition numbers using tens and ones; 100 is ten tens or one hundred."
   ]
 }

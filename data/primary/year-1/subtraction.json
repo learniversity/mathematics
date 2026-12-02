@@ -1,6 +1,6 @@
 {
   "id": "primary-1-subtraction",
-  "title": "Subtraction",
+  "title": "Subtraction within 100",
   "level": "primary-1",
   "category": "Arithmetic",
   "introduction": "Explore subtraction through definitions, examples and practice.",
@@ -20,6 +20,41 @@
       "question": "Find 42 − 15. Regroup one ten as ten ones. Subtract 5 from 12, then 1 ten from 3 tens.",
       "steps": [],
       "answer": "27"
+    },
+    {
+      "question": "16 − 9",
+      "steps": [
+        "Start with 16; take away 9: 16 − 9 = 7."
+      ],
+      "answer": "7"
+    },
+    {
+      "question": "18 − 9",
+      "steps": [
+        "Start with 18; take away 9: 18 − 9 = 9."
+      ],
+      "answer": "9"
+    },
+    {
+      "question": "50 − 23",
+      "steps": [
+        "Start with 50; take away 23: 50 − 23 = 27."
+      ],
+      "answer": "27"
+    },
+    {
+      "question": "100 − 36",
+      "steps": [
+        "Start with 100; take away 36: 100 − 36 = 64."
+      ],
+      "answer": "64"
+    },
+    {
+      "question": "47 − 0",
+      "steps": [
+        "Start with 47; take away 0: 47 − 0 = 47."
+      ],
+      "answer": "47"
     }
   ],
   "exercises": [
@@ -64,6 +99,83 @@
       "question": "There are 23 apples. 8 are eaten. How many remain?",
       "answer": 15,
       "solution": "23 − 8 = 15 apples"
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "60 − 6",
+      "answer": 54,
+      "solution": "Start with 60; take away 6: 60 − 6 = 54."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "35 − 12",
+      "answer": 23,
+      "solution": "Start with 35; take away 12: 35 − 12 = 23."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "82 − 37",
+      "answer": 45,
+      "solution": "Start with 82; take away 37: 82 − 37 = 45."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "91 − 1",
+      "answer": 90,
+      "solution": "Start with 91; take away 1: 91 − 1 = 90."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "77 − 29",
+      "answer": 48,
+      "solution": "Start with 77; take away 29: 77 − 29 = 48."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "95 − 14",
+      "answer": 81,
+      "solution": "Start with 95; take away 14: 95 − 14 = 81."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "52 − 40",
+      "answer": 12,
+      "solution": "Start with 52; take away 40: 52 − 40 = 12."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "100 − 100",
+      "answer": 0,
+      "solution": "Start with 100; take away 100: 100 − 100 = 0."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "A basket has 45 oranges. 19 are sold. How many remain?",
+      "answer": 26,
+      "solution": "45 − 19 = 26."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Ben has 72 stickers and Ali has 55. How many more does Ben have?",
+      "answer": 17,
+      "solution": "72 − 55 = 17."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "text",
+      "question": "Which sign means take away?",
+      "answer": "−",
+      "solution": "The minus sign indicates subtraction."
     }
   ],
   "summary": "Subtraction finds the amount left after taking away a quantity, or the difference between two quantities.",
@@ -90,5 +202,10 @@
       ],
       "alt": "Remove the second group of three; nine remain."
     }
+  ],
+  "rules": [
+    "Use − for taking away or finding differences.",
+    "Start with basic facts, then subtract within 50 and 100.",
+    "Exchange one ten for ten ones when needed."
   ]
 }

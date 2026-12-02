@@ -1,6 +1,6 @@
 {
   "id": "primary-1-multiplication",
-  "title": "Introduction to Multiplication",
+  "title": "Repeated Addition and Multiplication",
   "level": "primary-1",
   "category": "Arithmetic",
   "introduction": "Explore introduction to multiplication through definitions, examples and practice.",
@@ -16,29 +16,120 @@
       "question": "There are 3 groups of 4 objects. Add 4 + 4 + 4.",
       "steps": [],
       "answer": "12"
+    },
+    {
+      "question": "2 + 2 + 2",
+      "steps": [
+        "There are 3 equal groups of 2; count in 2s to 6."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "5 + 5 + 5 + 5",
+      "steps": [
+        "There are 4 equal groups of 5; count in 5s to 20."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "10 + 10",
+      "steps": [
+        "There are 2 equal groups of 10; count in 10s to 20."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "2 + 2 + 2 + 2 + 2",
+      "steps": [
+        "There are 5 equal groups of 2; count in 2s to 10."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "5 + 5 + 5 + 5 + 5 + 5",
+      "steps": [
+        "There are 6 equal groups of 5; count in 5s to 30."
+      ],
+      "answer": "30"
     }
   ],
   "exercises": [
     {
-      "id": "q1",
+      "id": "audit-p1-1",
       "type": "numeric",
-      "question": "2 × 3",
-      "answer": 6,
-      "solution": "2 + 2 + 2 = 6"
+      "question": "10 + 10 + 10 + 10",
+      "answer": 40,
+      "solution": "There are 4 equal groups of 10; count in 10s to 40."
     },
     {
-      "id": "q2",
+      "id": "audit-p1-2",
       "type": "numeric",
-      "question": "4 × 2",
+      "question": "2 + 2 + 2 + 2 + 2 + 2 + 2 + 2",
+      "answer": 16,
+      "solution": "There are 8 equal groups of 2; count in 2s to 16."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5",
+      "answer": 45,
+      "solution": "There are 9 equal groups of 5; count in 5s to 45."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "10 + 10 + 10 + 10 + 10 + 10 + 10 + 10",
+      "answer": 80,
+      "solution": "There are 8 equal groups of 10; count in 10s to 80."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "2 + 2 + 2 + 2 + 2 + 2 + 2",
+      "answer": 14,
+      "solution": "There are 7 equal groups of 2; count in 2s to 14."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "5 + 5 + 5 + 5 + 5",
+      "answer": 25,
+      "solution": "There are 5 equal groups of 5; count in 5s to 25."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "10 + 10 + 10 + 10 + 10 + 10 + 10 + 10 + 10 + 10",
+      "answer": 100,
+      "solution": "There are 10 equal groups of 10; count in 10s to 100."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "There are 4 pairs of socks. How many socks?",
       "answer": 8,
-      "solution": "4 + 4 = 8"
+      "solution": "2 + 2 + 2 + 2 = 8."
     },
     {
-      "id": "q3",
+      "id": "audit-p1-9",
       "type": "numeric",
-      "question": "5 × 3",
+      "question": "Three boxes have 5 crayons each. Total crayons?",
       "answer": 15,
-      "solution": "5 + 5 + 5 = 15"
+      "solution": "5 + 5 + 5 = 15."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Six bags contain 10 beads each. Total beads?",
+      "answer": 60,
+      "solution": "Count six groups of ten."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "text",
+      "question": "Are 2, 2, 3 equal-sized groups? (yes/no)",
+      "answer": "no",
+      "solution": "The third group has three, not two."
     }
   ],
   "summary": "Multiplication counts equal groups efficiently. For whole numbers, it can be understood as repeated addition.",
@@ -66,5 +157,9 @@
       ],
       "alt": "Two equal groups of five objects."
     }
+  ],
+  "rules": [
+    "Focus on repeated addition in groups of two, five and ten.",
+    "Use real objects and count equal groups; × is an optional preview, not a required table drill."
   ]
 }

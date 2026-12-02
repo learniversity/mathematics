@@ -1,6 +1,6 @@
 {
   "id": "primary-1-whole-numbers",
-  "title": "Whole Numbers",
+  "title": "Whole Numbers to 100",
   "level": "primary-1",
   "category": "Arithmetic",
   "introduction": "Explore whole numbers through definitions, examples and practice.",
@@ -22,6 +22,41 @@
         "Add seven individual ones."
       ],
       "answer": "4 tens and 7 ones"
+    },
+    {
+      "question": "Write seventy-four in digits.",
+      "steps": [
+        "Seven tens and four ones make 74."
+      ],
+      "answer": "74"
+    },
+    {
+      "question": "Write 100 in words.",
+      "steps": [
+        "Ten tens make one hundred."
+      ],
+      "answer": "one hundred"
+    },
+    {
+      "question": "Count: 97, 98, 99, ?",
+      "steps": [
+        "Count one more."
+      ],
+      "answer": "100"
+    },
+    {
+      "question": "Count back: 72, 71, ?",
+      "steps": [
+        "Subtract one."
+      ],
+      "answer": "70"
+    },
+    {
+      "question": "There are 6 bundles of ten pencils and 8 loose pencils. How many?",
+      "steps": [
+        "6 × 10 + 8 = 68."
+      ],
+      "answer": "68"
     }
   ],
   "exercises": [
@@ -94,6 +129,83 @@
       "question": "Estimate the number of objects in three groups of about 10.",
       "answer": 30,
       "solution": "3 × 10 = 30"
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "Write forty-six in digits.",
+      "answer": 46,
+      "solution": "Four tens and six ones."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "text",
+      "question": "Write 83 in words.",
+      "answer": "eighty-three",
+      "solution": "Read the tens then ones."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "Count back: 100, 99, ?",
+      "answer": 98,
+      "solution": "Subtract one."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "What comes between 59 and 61?",
+      "answer": 60,
+      "solution": "59 + 1 = 60."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "What is one less than 90?",
+      "answer": 89,
+      "solution": "90 − 1 = 89."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "Which is nearer 40: 38 or 29?",
+      "answer": 38,
+      "solution": "38 is only two away from 40."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "A reference group has 20 beads. A second group looks about twice as large. Estimate its count.",
+      "answer": 40,
+      "solution": "Two groups of about 20 make about 40."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "Round 47 to the nearest ten.",
+      "answer": 50,
+      "solution": "47 is closer to 50 than 40."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Round 24 to the nearest ten.",
+      "answer": 20,
+      "solution": "24 is closer to 20 than 30."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Round 95 to the nearest ten.",
+      "answer": 100,
+      "solution": "At five, round up to the next ten."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Write sixty-nine in digits.",
+      "answer": 69,
+      "solution": "Six tens and nine ones."
     }
   ],
   "summary": "Whole numbers are 0, 1, 2, 3 and so on. In Year 1, read, write, count, compare and represent whole numbers from 0 to 100. Ten ones form one ten, and ten tens form one hundred.",
@@ -516,5 +628,11 @@
         }
       ]
     }
+  ],
+  "rules": [
+    "Count objects one by one or in equal groups; progress through 10, 20, 50 and 100.",
+    "Read and write numerals and English number names.",
+    "Count forwards and backwards; use a reference group to estimate.",
+    "Rounding to nearest ten is retained from the original DSKP as enrichment under Edition 3."
   ]
 }

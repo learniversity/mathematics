@@ -1,6 +1,6 @@
 {
   "id": "primary-1-addition",
-  "title": "Addition",
+  "title": "Addition within 100",
   "level": "primary-1",
   "category": "Arithmetic",
   "introduction": "Explore addition through definitions, examples and practice.",
@@ -24,6 +24,41 @@
       "question": "Find 27 + 15. Add ones: 7 + 5 = 12. Regroup ten ones as one ten. Add tens: 2 + 1 + 1 = 4.",
       "steps": [],
       "answer": "42"
+    },
+    {
+      "question": "8 + 7",
+      "steps": [
+        "Combine 8 and 7: 8 + 7 = 15."
+      ],
+      "answer": "15"
+    },
+    {
+      "question": "9 + 9",
+      "steps": [
+        "Combine 9 and 9: 9 + 9 = 18."
+      ],
+      "answer": "18"
+    },
+    {
+      "question": "36 + 14",
+      "steps": [
+        "Combine 36 and 14: 36 + 14 = 50."
+      ],
+      "answer": "50"
+    },
+    {
+      "question": "67 + 33",
+      "steps": [
+        "Combine 67 and 33: 67 + 33 = 100."
+      ],
+      "answer": "100"
+    },
+    {
+      "question": "0 + 48",
+      "steps": [
+        "Combine 0 and 48: 0 + 48 = 48."
+      ],
+      "answer": "48"
     }
   ],
   "exercises": [
@@ -68,6 +103,83 @@
       "question": "Sam has 16 pencils and gets 9 more. How many pencils?",
       "answer": 25,
       "solution": "16 + 9 = 25 pencils"
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "25 + 5",
+      "answer": 30,
+      "solution": "Combine 25 and 5: 25 + 5 = 30."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "13 + 24",
+      "answer": 37,
+      "solution": "Combine 13 and 24: 13 + 24 = 37."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "28 + 37",
+      "answer": 65,
+      "solution": "Combine 28 and 37: 28 + 37 = 65."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "49 + 1",
+      "answer": 50,
+      "solution": "Combine 49 and 1: 49 + 1 = 50."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "58 + 29",
+      "answer": 87,
+      "solution": "Combine 58 and 29: 58 + 29 = 87."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "76 + 14",
+      "answer": 90,
+      "solution": "Combine 76 and 14: 76 + 14 = 90."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "52 + 40",
+      "answer": 92,
+      "solution": "Combine 52 and 40: 52 + 40 = 92."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "93 + 7",
+      "answer": 100,
+      "solution": "Combine 93 and 7: 93 + 7 = 100."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Aina has 28 beads and receives 16 more. How many?",
+      "answer": 44,
+      "solution": "28 + 16 = 44."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "There are 47 books on one shelf and 32 on another. Total?",
+      "answer": 79,
+      "solution": "47 + 32 = 79."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "text",
+      "question": "Which sign means combine groups?",
+      "answer": "+",
+      "solution": "The plus sign means addition."
     }
   ],
   "summary": "Addition combines quantities to find their total. The numbers added are called addends; the result is the sum.",
@@ -94,5 +206,10 @@
       ],
       "alt": "Combine the two groups to make thirteen."
     }
+  ],
+  "rules": [
+    "Use + to add and = to state equality.",
+    "Start with basic facts up to 18, then sums to 50 and 100.",
+    "Regroup ten ones as one ten when necessary."
   ]
 }

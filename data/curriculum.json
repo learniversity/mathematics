@@ -210,7 +210,7 @@
     {
       "id": "primary-1-whole-numbers",
       "level": "primary-1",
-      "title": "Whole Numbers",
+      "title": "Whole Numbers to 100",
       "path": "data/primary/year-1/whole-numbers.json"
     },
     {
@@ -228,13 +228,13 @@
     {
       "id": "primary-1-addition",
       "level": "primary-1",
-      "title": "Addition",
+      "title": "Addition within 100",
       "path": "data/primary/year-1/addition.json"
     },
     {
       "id": "primary-1-subtraction",
       "level": "primary-1",
-      "title": "Subtraction",
+      "title": "Subtraction within 100",
       "path": "data/primary/year-1/subtraction.json"
     },
     {
@@ -246,13 +246,13 @@
     {
       "id": "primary-1-multiplication",
       "level": "primary-1",
-      "title": "Introduction to Multiplication",
+      "title": "Repeated Addition and Multiplication",
       "path": "data/primary/year-1/multiplication.json"
     },
     {
       "id": "primary-1-division",
       "level": "primary-1",
-      "title": "Introduction to Division",
+      "title": "Repeated Subtraction and Equal Sharing",
       "path": "data/primary/year-1/division.json"
     },
     {
