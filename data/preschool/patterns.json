@@ -98,11 +98,42 @@
       "question": "2, 4, 2, 4, ?",
       "answer": 2,
       "solution": "Answer: 2"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "text",
+      "question": "A, A, B, A, A, B, ?",
+      "answer": "A",
+      "solution": "Repeat the AAB group."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "text",
+      "question": "Red, blue, green, red, blue, ?",
+      "answer": "green",
+      "solution": "Repeat the three colours."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "text",
+      "question": "Circle, circle, square, circle, circle, ?",
+      "answer": "square",
+      "solution": "Repeat two circles and a square."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "text",
+      "question": "Clap, tap, tap, clap, tap, ?",
+      "answer": "tap",
+      "solution": "Repeat clap, tap, tap."
     }
   ],
   "summary": "Find the repeating part to continue a pattern.",
   "relatedTopics": [
     "preschool-solid-shapes",
     "preschool-sorting"
+  ],
+  "rules": [
+    "Create your own repeating pattern using colours, shapes, sounds or movements."
   ]
 }

@@ -100,10 +100,57 @@
       "question": "Which holds more water: a full 3-cup jug or a full 1-cup jug?",
       "answer": 3,
       "solution": "Answer: 3"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "text",
+      "question": "Which is heavier: a full water bottle or the same empty bottle?",
+      "answer": "full water bottle",
+      "solution": "The water adds mass."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "text",
+      "question": "A pencil is 6 equal blocks long and a crayon is 4 blocks long. Which is longer?",
+      "answer": "pencil",
+      "solution": "Six blocks is longer than four."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "text",
+      "question": "A balance has the left pan lower than the right. Which side is heavier?",
+      "answer": "left",
+      "solution": "The heavier side moves down."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "text",
+      "question": "A jug holds 5 equal cups and a bowl holds 3. Which holds more?",
+      "answer": "jug",
+      "solution": "Five cups is more than three."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "numeric",
+      "question": "A ribbon measures 8 equal paper clips. How many clips long?",
+      "answer": 8,
+      "solution": "Count the equal units."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "numeric",
+      "question": "A bag balances with 4 identical blocks. How many blocks balance it?",
+      "answer": 4,
+      "solution": "Count the blocks on the other side."
     }
   ],
   "summary": "Compare and measure using the same kind of unit.",
   "relatedTopics": [
     "preschool-sorting"
+  ],
+  "rules": [
+    "Compare mass using a balance.",
+    "Compare capacity using equal cups.",
+    "Measure length using identical blocks without gaps or overlaps."
   ]
 }

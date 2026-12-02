@@ -239,11 +239,49 @@
       "question": "90 + 10",
       "answer": 100,
       "solution": "Answer: 100"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "100, 90, ?",
+      "answer": 80,
+      "solution": "Count back ten."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "numeric",
+      "question": "70, 60, ?",
+      "answer": 50,
+      "solution": "Count back ten."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "numeric",
+      "question": "30, 20, ?",
+      "answer": 10,
+      "solution": "Count back ten."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "numeric",
+      "question": "20, 10, ?",
+      "answer": 0,
+      "solution": "Count back ten."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "numeric",
+      "question": "60, 70, ?",
+      "answer": 80,
+      "solution": "Count forward ten."
     }
   ],
   "summary": "Counting in tens is an introduction to larger numbers.",
   "relatedTopics": [
     "preschool-tens-and-ones",
     "preschool-number-order"
+  ],
+  "rules": [
+    "Count in tens forwards to 100 and backwards to zero."
   ]
 }

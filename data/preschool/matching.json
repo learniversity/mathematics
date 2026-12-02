@@ -1,0 +1,75 @@
+{
+  "id": "preschool-matching",
+  "title": "Matching Objects and Pairs",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Match one object to one other object to make pairs.",
+  "definition": "Match one object to one other object to make pairs.",
+  "rules": [
+    "Match one at a time.",
+    "Look for objects left without a partner."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "Three cups and three saucers. How many pairs?",
+      "steps": [
+        "Each cup has one saucer."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Four shoes make how many pairs?",
+      "steps": [
+        "Two shoes make one pair."
+      ],
+      "answer": "2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "Five children and four hats. How many children have no hat?",
+      "answer": 1,
+      "solution": "Match four hats to four children."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "Two socks and two feet. How many pairs of objects?",
+      "answer": 2,
+      "solution": "Match each sock to one foot."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Six plates and six spoons. Are there enough spoons? (yes/no)",
+      "answer": "yes",
+      "solution": "Each plate can have one spoon."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "Three pencils and five cases. How many cases are empty?",
+      "answer": 2,
+      "solution": "Match three pencils to three cases."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "Four rabbits and four carrots. How many rabbits get one carrot?",
+      "answer": 4,
+      "solution": "Give one carrot to each rabbit."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "Two cups and one saucer. How many cups have no saucer?",
+      "answer": 1,
+      "solution": "One cup has no match."
+    }
+  ],
+  "summary": "Match one object to one other object to make pairs.",
+  "relatedTopics": []
+}

@@ -1,0 +1,241 @@
+{
+  "id": "preschool-numbers-41-50",
+  "title": "Numbers 41–50",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Recognise, name and count numbers 41 to 50.",
+  "definition": "Recognise, name and count numbers 41 to 50.",
+  "rules": [
+    "Count each object once.",
+    "Group ten objects together, then count the remaining ones."
+  ],
+  "visuals": [
+    {
+      "label": "41",
+      "description": "forty-one",
+      "alt": "41 objects: forty-one",
+      "count": 41
+    },
+    {
+      "label": "42",
+      "description": "forty-two",
+      "alt": "42 objects: forty-two",
+      "count": 42
+    },
+    {
+      "label": "43",
+      "description": "forty-three",
+      "alt": "43 objects: forty-three",
+      "count": 43
+    },
+    {
+      "label": "44",
+      "description": "forty-four",
+      "alt": "44 objects: forty-four",
+      "count": 44
+    },
+    {
+      "label": "45",
+      "description": "forty-five",
+      "alt": "45 objects: forty-five",
+      "count": 45
+    },
+    {
+      "label": "46",
+      "description": "forty-six",
+      "alt": "46 objects: forty-six",
+      "count": 46
+    },
+    {
+      "label": "47",
+      "description": "forty-seven",
+      "alt": "47 objects: forty-seven",
+      "count": 47
+    },
+    {
+      "label": "48",
+      "description": "forty-eight",
+      "alt": "48 objects: forty-eight",
+      "count": 48
+    },
+    {
+      "label": "49",
+      "description": "forty-nine",
+      "alt": "49 objects: forty-nine",
+      "count": 49
+    },
+    {
+      "label": "50",
+      "description": "fifty",
+      "alt": "50 objects: fifty",
+      "count": 50
+    }
+  ],
+  "examples": [
+    {
+      "question": "What number comes after 40?",
+      "steps": [
+        "Count one more than 40."
+      ],
+      "answer": "41"
+    },
+    {
+      "question": "How many objects are in 5 groups of ten?",
+      "steps": [
+        "5 groups of ten make 50."
+      ],
+      "answer": "50"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "number-41",
+      "type": "numeric",
+      "question": "Write the number for forty-one.",
+      "answer": 41,
+      "solution": "4 tens and 1 ones make 41."
+    },
+    {
+      "id": "word-41",
+      "type": "text",
+      "question": "Write 41 in words.",
+      "answer": "forty-one",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-42",
+      "type": "numeric",
+      "question": "Write the number for forty-two.",
+      "answer": 42,
+      "solution": "4 tens and 2 ones make 42."
+    },
+    {
+      "id": "word-42",
+      "type": "text",
+      "question": "Write 42 in words.",
+      "answer": "forty-two",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-43",
+      "type": "numeric",
+      "question": "Write the number for forty-three.",
+      "answer": 43,
+      "solution": "4 tens and 3 ones make 43."
+    },
+    {
+      "id": "word-43",
+      "type": "text",
+      "question": "Write 43 in words.",
+      "answer": "forty-three",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-44",
+      "type": "numeric",
+      "question": "Write the number for forty-four.",
+      "answer": 44,
+      "solution": "4 tens and 4 ones make 44."
+    },
+    {
+      "id": "word-44",
+      "type": "text",
+      "question": "Write 44 in words.",
+      "answer": "forty-four",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-45",
+      "type": "numeric",
+      "question": "Write the number for forty-five.",
+      "answer": 45,
+      "solution": "4 tens and 5 ones make 45."
+    },
+    {
+      "id": "word-45",
+      "type": "text",
+      "question": "Write 45 in words.",
+      "answer": "forty-five",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-46",
+      "type": "numeric",
+      "question": "Write the number for forty-six.",
+      "answer": 46,
+      "solution": "4 tens and 6 ones make 46."
+    },
+    {
+      "id": "word-46",
+      "type": "text",
+      "question": "Write 46 in words.",
+      "answer": "forty-six",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-47",
+      "type": "numeric",
+      "question": "Write the number for forty-seven.",
+      "answer": 47,
+      "solution": "4 tens and 7 ones make 47."
+    },
+    {
+      "id": "word-47",
+      "type": "text",
+      "question": "Write 47 in words.",
+      "answer": "forty-seven",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-48",
+      "type": "numeric",
+      "question": "Write the number for forty-eight.",
+      "answer": 48,
+      "solution": "4 tens and 8 ones make 48."
+    },
+    {
+      "id": "word-48",
+      "type": "text",
+      "question": "Write 48 in words.",
+      "answer": "forty-eight",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-49",
+      "type": "numeric",
+      "question": "Write the number for forty-nine.",
+      "answer": 49,
+      "solution": "4 tens and 9 ones make 49."
+    },
+    {
+      "id": "word-49",
+      "type": "text",
+      "question": "Write 49 in words.",
+      "answer": "forty-nine",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-50",
+      "type": "numeric",
+      "question": "Write the number for fifty.",
+      "answer": 50,
+      "solution": "5 tens and 0 ones make 50."
+    },
+    {
+      "id": "word-50",
+      "type": "text",
+      "question": "Write 50 in words.",
+      "answer": "fifty",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "count-groups",
+      "type": "numeric",
+      "question": "Count 4 full groups of ten and 5 more objects.",
+      "answer": 45,
+      "solution": "Add 5 to 40."
+    }
+  ],
+  "summary": "Recognise, name and count numbers 41 to 50.",
+  "relatedTopics": []
+}

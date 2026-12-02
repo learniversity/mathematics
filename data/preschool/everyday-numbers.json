@@ -1,0 +1,75 @@
+{
+  "id": "preschool-everyday-numbers",
+  "title": "Numbers in Everyday Life",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Numbers help us identify, count and order things around us.",
+  "definition": "Numbers help us identify, count and order things around us.",
+  "rules": [
+    "A number can tell how many or identify something.",
+    "Look for numbers on signs, clocks, tickets and doors."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "A bus has number 12. What number identifies the bus?",
+      "steps": [
+        "Read the bus number."
+      ],
+      "answer": "12"
+    },
+    {
+      "question": "Your ticket says seat 8. Which seat should you find?",
+      "steps": [
+        "The number identifies your seat."
+      ],
+      "answer": "8"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "A door says 23. What is its number?",
+      "answer": 23,
+      "solution": "Read the door label."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "A calendar shows day 15. What day number is it?",
+      "answer": 15,
+      "solution": "Read the date number."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "A shirt has number 9. What number is on it?",
+      "answer": 9,
+      "solution": "Read the numeral."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "A lift shows floor 4. What floor is it on?",
+      "answer": 4,
+      "solution": "The display identifies the floor."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "A packet has 6 pencils. How many pencils?",
+      "answer": 6,
+      "solution": "Here the number tells quantity."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "A queue ticket says 31. What is the ticket number?",
+      "answer": 31,
+      "solution": "Read the ticket."
+    }
+  ],
+  "summary": "Numbers help us identify, count and order things around us.",
+  "relatedTopics": []
+}

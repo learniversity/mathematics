@@ -1,0 +1,121 @@
+{
+  "id": "preschool-number-bonds",
+  "title": "Number Bonds within 10",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Two groups can combine to make a whole number up to ten.",
+  "definition": "Two groups can combine to make a whole number up to ten.",
+  "rules": [
+    "Split a group into two smaller groups.",
+    "Zero can be one part."
+  ],
+  "visuals": [
+    {
+      "label": "5 = 2 + 3",
+      "description": "Two objects and three objects make five.",
+      "count": 5
+    },
+    {
+      "label": "10 = 6 + 4",
+      "description": "Six objects and four objects make ten.",
+      "count": 10
+    }
+  ],
+  "examples": [
+    {
+      "question": "5 is 2 and how many more?",
+      "steps": [
+        "Count from 2 to 5."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "10 is 6 and how many more?",
+      "steps": [
+        "Six and four make ten."
+      ],
+      "answer": "4"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "10 is 1 and what other number?",
+      "answer": 9,
+      "solution": "Count 9 more to reach ten."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "10 is 2 and what other number?",
+      "answer": 8,
+      "solution": "Count 8 more to reach ten."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "10 is 3 and what other number?",
+      "answer": 7,
+      "solution": "Count 7 more to reach ten."
+    },
+    {
+      "id": "q4",
+      "type": "numeric",
+      "question": "10 is 4 and what other number?",
+      "answer": 6,
+      "solution": "Count 6 more to reach ten."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "10 is 5 and what other number?",
+      "answer": 5,
+      "solution": "Count 5 more to reach ten."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "10 is 6 and what other number?",
+      "answer": 4,
+      "solution": "Count 4 more to reach ten."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "10 is 7 and what other number?",
+      "answer": 3,
+      "solution": "Count 3 more to reach ten."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "10 is 8 and what other number?",
+      "answer": 2,
+      "solution": "Count 2 more to reach ten."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "10 is 9 and what other number?",
+      "answer": 1,
+      "solution": "Count 1 more to reach ten."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "7 is 3 and how many more?",
+      "answer": 4,
+      "solution": "Three and four make seven."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "8 is 8 and how many more?",
+      "answer": 0,
+      "solution": "No extra objects are needed."
+    }
+  ],
+  "summary": "Two groups can combine to make a whole number up to ten.",
+  "relatedTopics": []
+}

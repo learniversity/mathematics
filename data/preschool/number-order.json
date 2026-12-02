@@ -202,11 +202,63 @@
       "question": "What comes after 19?",
       "answer": 20,
       "solution": "Answer: 20"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "What comes after 30?",
+      "answer": 31,
+      "solution": "Count one more."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "numeric",
+      "question": "What comes before 40?",
+      "answer": 39,
+      "solution": "Count one less."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "numeric",
+      "question": "48, 49, ?",
+      "answer": 50,
+      "solution": "Count forward one."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "numeric",
+      "question": "50, 49, ?",
+      "answer": 48,
+      "solution": "Count backward one."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "numeric",
+      "question": "34, 33, ?",
+      "answer": 32,
+      "solution": "Count backward one."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "numeric",
+      "question": "What comes between 44 and 46?",
+      "answer": 45,
+      "solution": "Count from 44 to 46."
+    },
+    {
+      "id": "kp2026-7",
+      "type": "numeric",
+      "question": "Which comes first when counting up: 41 or 39?",
+      "answer": 39,
+      "solution": "Start with the smaller number."
     }
   ],
   "summary": "Numbers can be ordered from smaller to larger or larger to smaller.",
   "relatedTopics": [
     "preschool-counting-tens",
     "preschool-comparison"
+  ],
+  "rules": [
+    "Practise counting forwards from 1 to 50 and backwards from 50 to 1."
   ]
 }

@@ -85,11 +85,56 @@
       "question": "Which is smaller: 0 or 1?",
       "answer": 0,
       "solution": "Answer: 0"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "Which is greater: 31 or 29?",
+      "answer": 31,
+      "solution": "31 is two more than 29."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "numeric",
+      "question": "Which is smaller: 45 or 50?",
+      "answer": 45,
+      "solution": "45 comes before 50."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "text",
+      "question": "Are 40 and 40 equal? (yes/no)",
+      "answer": "yes",
+      "solution": "Both numbers are the same."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "numeric",
+      "question": "Which is greater: 42 or 24?",
+      "answer": 42,
+      "solution": "Four tens are more than two tens."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "text",
+      "question": "A has 12 objects and B has 15. Which has more? (A/B)",
+      "answer": "B",
+      "solution": "15 is greater than 12."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "numeric",
+      "question": "Which is smaller: 33 or 30?",
+      "answer": 30,
+      "solution": "30 comes before 33."
     }
   ],
   "summary": "Compare quantities by counting or matching objects.",
   "relatedTopics": [
     "preschool-number-order",
     "preschool-combining"
+  ],
+  "rules": [
+    "Compare groups by pairing objects or counting them."
   ]
 }

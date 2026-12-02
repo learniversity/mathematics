@@ -1,0 +1,241 @@
+{
+  "id": "preschool-numbers-31-40",
+  "title": "Numbers 31–40",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Recognise, name and count numbers 31 to 40.",
+  "definition": "Recognise, name and count numbers 31 to 40.",
+  "rules": [
+    "Count each object once.",
+    "Group ten objects together, then count the remaining ones."
+  ],
+  "visuals": [
+    {
+      "label": "31",
+      "description": "thirty-one",
+      "alt": "31 objects: thirty-one",
+      "count": 31
+    },
+    {
+      "label": "32",
+      "description": "thirty-two",
+      "alt": "32 objects: thirty-two",
+      "count": 32
+    },
+    {
+      "label": "33",
+      "description": "thirty-three",
+      "alt": "33 objects: thirty-three",
+      "count": 33
+    },
+    {
+      "label": "34",
+      "description": "thirty-four",
+      "alt": "34 objects: thirty-four",
+      "count": 34
+    },
+    {
+      "label": "35",
+      "description": "thirty-five",
+      "alt": "35 objects: thirty-five",
+      "count": 35
+    },
+    {
+      "label": "36",
+      "description": "thirty-six",
+      "alt": "36 objects: thirty-six",
+      "count": 36
+    },
+    {
+      "label": "37",
+      "description": "thirty-seven",
+      "alt": "37 objects: thirty-seven",
+      "count": 37
+    },
+    {
+      "label": "38",
+      "description": "thirty-eight",
+      "alt": "38 objects: thirty-eight",
+      "count": 38
+    },
+    {
+      "label": "39",
+      "description": "thirty-nine",
+      "alt": "39 objects: thirty-nine",
+      "count": 39
+    },
+    {
+      "label": "40",
+      "description": "forty",
+      "alt": "40 objects: forty",
+      "count": 40
+    }
+  ],
+  "examples": [
+    {
+      "question": "What number comes after 30?",
+      "steps": [
+        "Count one more than 30."
+      ],
+      "answer": "31"
+    },
+    {
+      "question": "How many objects are in 4 groups of ten?",
+      "steps": [
+        "4 groups of ten make 40."
+      ],
+      "answer": "40"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "number-31",
+      "type": "numeric",
+      "question": "Write the number for thirty-one.",
+      "answer": 31,
+      "solution": "3 tens and 1 ones make 31."
+    },
+    {
+      "id": "word-31",
+      "type": "text",
+      "question": "Write 31 in words.",
+      "answer": "thirty-one",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-32",
+      "type": "numeric",
+      "question": "Write the number for thirty-two.",
+      "answer": 32,
+      "solution": "3 tens and 2 ones make 32."
+    },
+    {
+      "id": "word-32",
+      "type": "text",
+      "question": "Write 32 in words.",
+      "answer": "thirty-two",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-33",
+      "type": "numeric",
+      "question": "Write the number for thirty-three.",
+      "answer": 33,
+      "solution": "3 tens and 3 ones make 33."
+    },
+    {
+      "id": "word-33",
+      "type": "text",
+      "question": "Write 33 in words.",
+      "answer": "thirty-three",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-34",
+      "type": "numeric",
+      "question": "Write the number for thirty-four.",
+      "answer": 34,
+      "solution": "3 tens and 4 ones make 34."
+    },
+    {
+      "id": "word-34",
+      "type": "text",
+      "question": "Write 34 in words.",
+      "answer": "thirty-four",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-35",
+      "type": "numeric",
+      "question": "Write the number for thirty-five.",
+      "answer": 35,
+      "solution": "3 tens and 5 ones make 35."
+    },
+    {
+      "id": "word-35",
+      "type": "text",
+      "question": "Write 35 in words.",
+      "answer": "thirty-five",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-36",
+      "type": "numeric",
+      "question": "Write the number for thirty-six.",
+      "answer": 36,
+      "solution": "3 tens and 6 ones make 36."
+    },
+    {
+      "id": "word-36",
+      "type": "text",
+      "question": "Write 36 in words.",
+      "answer": "thirty-six",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-37",
+      "type": "numeric",
+      "question": "Write the number for thirty-seven.",
+      "answer": 37,
+      "solution": "3 tens and 7 ones make 37."
+    },
+    {
+      "id": "word-37",
+      "type": "text",
+      "question": "Write 37 in words.",
+      "answer": "thirty-seven",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-38",
+      "type": "numeric",
+      "question": "Write the number for thirty-eight.",
+      "answer": 38,
+      "solution": "3 tens and 8 ones make 38."
+    },
+    {
+      "id": "word-38",
+      "type": "text",
+      "question": "Write 38 in words.",
+      "answer": "thirty-eight",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-39",
+      "type": "numeric",
+      "question": "Write the number for thirty-nine.",
+      "answer": 39,
+      "solution": "3 tens and 9 ones make 39."
+    },
+    {
+      "id": "word-39",
+      "type": "text",
+      "question": "Write 39 in words.",
+      "answer": "thirty-nine",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "number-40",
+      "type": "numeric",
+      "question": "Write the number for forty.",
+      "answer": 40,
+      "solution": "4 tens and 0 ones make 40."
+    },
+    {
+      "id": "word-40",
+      "type": "text",
+      "question": "Write 40 in words.",
+      "answer": "forty",
+      "solution": "Read the tens and ones together."
+    },
+    {
+      "id": "count-groups",
+      "type": "numeric",
+      "question": "Count 3 full groups of ten and 5 more objects.",
+      "answer": 35,
+      "solution": "Add 5 to 30."
+    }
+  ],
+  "summary": "Recognise, name and count numbers 31 to 40.",
+  "relatedTopics": []
+}

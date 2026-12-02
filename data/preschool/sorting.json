@@ -91,11 +91,58 @@
       "question": "How many circles are in circle, square, circle?",
       "answer": 2,
       "solution": "Answer: 2"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "Red, blue, red, blue, red: how many red objects?",
+      "answer": 3,
+      "solution": "Count the red objects."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "text",
+      "question": "Order 2, 5 and 3 from smallest to largest. Write with commas.",
+      "answer": "2, 3, 5",
+      "solution": "Two is smallest, then three, then five."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "numeric",
+      "question": "Picture chart: cats ●●●, dogs ●●. Each dot means one animal. How many cats?",
+      "answer": 3,
+      "solution": "Count the three cat dots."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "text",
+      "question": "Picture chart: apples ●●, bananas ●●●●. Which fruit has more?",
+      "answer": "bananas",
+      "solution": "Four dots are more than two."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "text",
+      "question": "Picture chart: red ●●●, blue ●●●. Are the groups equal? (yes/no)",
+      "answer": "yes",
+      "solution": "Each group has three dots."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "text",
+      "question": "Sort a red ball and red cup by colour. What colour group?",
+      "answer": "red",
+      "solution": "Both objects are red."
     }
   ],
   "summary": "Sort objects by a shared feature.",
   "relatedTopics": [
     "preschool-patterns",
     "preschool-measurement"
+  ],
+  "rules": [
+    "Sort by colour, shape, size or other shared features.",
+    "Arrange objects from shortest to longest or smallest to largest.",
+    "Use a simple picture chart with one picture per object."
   ]
 }

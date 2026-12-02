@@ -1,6 +1,6 @@
 {
   "id": "preschool-taking-away",
-  "title": "Taking Away",
+  "title": "Subtraction within 18",
   "level": "preschool",
   "category": "Arithmetic",
   "introduction": "Explore taking away with pictures and practice.",
@@ -66,11 +66,84 @@
       "question": "10 − 5",
       "answer": 5,
       "solution": "Answer: 5"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "11 − 4",
+      "answer": 7,
+      "solution": "Start with 11 objects and remove 4."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "numeric",
+      "question": "12 − 5",
+      "answer": 7,
+      "solution": "Start with 12 objects and remove 5."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "numeric",
+      "question": "13 − 6",
+      "answer": 7,
+      "solution": "Start with 13 objects and remove 6."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "numeric",
+      "question": "14 − 7",
+      "answer": 7,
+      "solution": "Start with 14 objects and remove 7."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "numeric",
+      "question": "15 − 8",
+      "answer": 7,
+      "solution": "Start with 15 objects and remove 8."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "numeric",
+      "question": "16 − 8",
+      "answer": 8,
+      "solution": "Start with 16 objects and remove 8."
+    },
+    {
+      "id": "kp2026-7",
+      "type": "numeric",
+      "question": "17 − 9",
+      "answer": 8,
+      "solution": "Start with 17 objects and remove 9."
+    },
+    {
+      "id": "kp2026-8",
+      "type": "numeric",
+      "question": "18 − 9",
+      "answer": 9,
+      "solution": "Start with 18 objects and remove 9."
+    },
+    {
+      "id": "kp2026-9",
+      "type": "numeric",
+      "question": "18 − 10",
+      "answer": 8,
+      "solution": "Start with 18 objects and remove 10."
+    },
+    {
+      "id": "kp2026-10",
+      "type": "numeric",
+      "question": "15 − 0",
+      "answer": 15,
+      "solution": "Start with 15 objects and remove 0."
     }
   ],
-  "summary": "Taking away is subtraction.",
+  "summary": "Take away objects from a group of up to 18.",
   "relatedTopics": [
     "preschool-combining",
     "preschool-shapes"
+  ],
+  "rules": [
+    "Use counters or familiar objects. Keep the total or starting quantity within 18."
   ]
 }

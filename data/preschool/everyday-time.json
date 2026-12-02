@@ -1,0 +1,97 @@
+{
+  "id": "preschool-everyday-time",
+  "title": "Everyday Time, Days and Months",
+  "level": "preschool",
+  "category": "Measurement",
+  "introduction": "Describe daily events, order days and months and read simple clock times.",
+  "definition": "Describe daily events, order days and months and read simple clock times.",
+  "rules": [
+    "Morning comes before afternoon and evening.",
+    "A week has seven days and a year has twelve months.",
+    "On an analogue clock, the short hand shows the hour; when the long hand points to 12 it is an exact hour."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "Which comes first: morning or evening?",
+      "steps": [
+        "Morning starts the day."
+      ],
+      "answer": "morning"
+    },
+    {
+      "question": "The short hand points to 3 and long hand to 12. What hour is it?",
+      "steps": [
+        "The short hand shows three o'clock."
+      ],
+      "answer": "3"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What day comes after Monday?",
+      "answer": "Tuesday",
+      "solution": "Tuesday follows Monday."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What day comes before Friday?",
+      "answer": "Thursday",
+      "solution": "Thursday comes before Friday."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "How many days are in a week?",
+      "answer": 7,
+      "solution": "Count Monday through Sunday."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What month comes after January?",
+      "answer": "February",
+      "solution": "February is the second month."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What month comes before December?",
+      "answer": "November",
+      "solution": "November is the eleventh month."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "How many months are in a year?",
+      "answer": 12,
+      "solution": "January through December."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "The hour hand points to 8 and minute hand to 12. What hour?",
+      "answer": 8,
+      "solution": "It is eight o'clock."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which comes later: afternoon or morning?",
+      "answer": "afternoon",
+      "solution": "Afternoon follows morning."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What day comes after Sunday?",
+      "answer": "Monday",
+      "solution": "The week repeats."
+    }
+  ],
+  "summary": "Describe daily events, order days and months and read simple clock times.",
+  "relatedTopics": []
+}

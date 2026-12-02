@@ -193,10 +193,27 @@
       "question": "A dog stands behind a chair. Where is the dog?",
       "answer": "behind",
       "solution": "The chair is in front of the dog."
+    },
+    {
+      "id": "kp2026-1",
+      "type": "text",
+      "question": "You face forward. A friend stands on your left. Which side?",
+      "answer": "left",
+      "solution": "The friend is on your left."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "text",
+      "question": "A cup stands next to a plate. Is it beside or inside the plate?",
+      "answer": "beside",
+      "solution": "Next to means beside."
     }
   ],
   "summary": "Describe positions using above, below, in front of, behind, inside and outside.",
   "relatedTopics": [
     "preschool-shapes"
+  ],
+  "rules": [
+    "Use left, right and beside in familiar situations."
   ]
 }

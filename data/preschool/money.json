@@ -1,0 +1,76 @@
+{
+  "id": "preschool-money",
+  "title": "Malaysian Money",
+  "level": "preschool",
+  "category": "Money",
+  "introduction": "Recognise Malaysian ringgit notes and sen coins and use money in simple play-shopping.",
+  "definition": "Recognise Malaysian ringgit notes and sen coins and use money in simple play-shopping.",
+  "rules": [
+    "100 sen make RM1.",
+    "Common coins include 5, 10, 20 and 50 sen.",
+    "Banknotes include RM1, RM5, RM10, RM20, RM50 and RM100."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "What is the value in sen of a 20-sen coin?",
+      "steps": [
+        "Read the value on the coin."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "Which is worth more: RM5 or RM1?",
+      "steps": [
+        "Five ringgit is more than one ringgit."
+      ],
+      "answer": "RM5"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "Two 10-sen coins make how many sen?",
+      "answer": 20,
+      "solution": "Add ten and ten."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "A toy costs RM2. You have two RM1 notes. Is that enough? (yes/no)",
+      "answer": "yes",
+      "solution": "One ringgit plus one ringgit makes two."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "How many sen make RM1?",
+      "answer": 100,
+      "solution": "One ringgit equals 100 sen."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which coin is worth more: 5 sen or 50 sen?",
+      "answer": "50 sen",
+      "solution": "Fifty is greater than five."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "A note says RM10. How many ringgit is it worth?",
+      "answer": 10,
+      "solution": "Read the value on the note."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "A pencil costs RM1 and you pay RM1. How many ringgit remain?",
+      "answer": 0,
+      "solution": "You paid the exact amount."
+    }
+  ],
+  "summary": "Recognise Malaysian ringgit notes and sen coins and use money in simple play-shopping.",
+  "relatedTopics": []
+}

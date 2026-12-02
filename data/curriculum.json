@@ -64,6 +64,12 @@
   ],
   "topics": [
     {
+      "id": "preschool-matching",
+      "level": "preschool",
+      "title": "Matching Objects and Pairs",
+      "path": "data/preschool/matching.json"
+    },
+    {
       "id": "preschool-numbers",
       "level": "preschool",
       "title": "Numbers 0–10",
@@ -80,6 +86,18 @@
       "level": "preschool",
       "title": "Numbers 21–30",
       "path": "data/preschool/number-names.json"
+    },
+    {
+      "id": "preschool-numbers-31-40",
+      "level": "preschool",
+      "title": "Numbers 31–40",
+      "path": "data/preschool/numbers-31-40.json"
+    },
+    {
+      "id": "preschool-numbers-41-50",
+      "level": "preschool",
+      "title": "Numbers 41–50",
+      "path": "data/preschool/numbers-41-50.json"
     },
     {
       "id": "preschool-number-order",
@@ -106,15 +124,27 @@
       "path": "data/preschool/counting-tens.json"
     },
     {
+      "id": "preschool-everyday-numbers",
+      "level": "preschool",
+      "title": "Numbers in Everyday Life",
+      "path": "data/preschool/everyday-numbers.json"
+    },
+    {
+      "id": "preschool-number-bonds",
+      "level": "preschool",
+      "title": "Number Bonds within 10",
+      "path": "data/preschool/number-bonds.json"
+    },
+    {
       "id": "preschool-combining",
       "level": "preschool",
-      "title": "Combining Groups",
+      "title": "Addition within 18",
       "path": "data/preschool/combining.json"
     },
     {
       "id": "preschool-taking-away",
       "level": "preschool",
-      "title": "Taking Away",
+      "title": "Subtraction within 18",
       "path": "data/preschool/taking-away.json"
     },
     {
@@ -128,6 +158,12 @@
       "level": "preschool",
       "title": "Basic 3D Shapes",
       "path": "data/preschool/solid-shapes.json"
+    },
+    {
+      "id": "preschool-shape-designs",
+      "level": "preschool",
+      "title": "Creating Pictures and Models with Shapes",
+      "path": "data/preschool/shape-designs.json"
     },
     {
       "id": "preschool-sorting",
@@ -148,10 +184,28 @@
       "path": "data/preschool/measurement.json"
     },
     {
+      "id": "preschool-conservation",
+      "level": "preschool",
+      "title": "Understanding Equal Quantities",
+      "path": "data/preschool/conservation.json"
+    },
+    {
       "id": "preschool-position",
       "title": "Position of Objects",
       "level": "preschool",
       "path": "data/preschool/position.json"
+    },
+    {
+      "id": "preschool-everyday-time",
+      "level": "preschool",
+      "title": "Everyday Time, Days and Months",
+      "path": "data/preschool/everyday-time.json"
+    },
+    {
+      "id": "preschool-money",
+      "level": "preschool",
+      "title": "Malaysian Money",
+      "path": "data/preschool/money.json"
     },
     {
       "id": "primary-1-whole-numbers",

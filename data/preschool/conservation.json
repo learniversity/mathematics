@@ -1,0 +1,76 @@
+{
+  "id": "preschool-conservation",
+  "title": "Understanding Equal Quantities",
+  "level": "preschool",
+  "category": "Numbers",
+  "introduction": "Moving objects or changing their arrangement does not change how many there are. Changing a container or shape does not by itself change the amount.",
+  "definition": "Moving objects or changing their arrangement does not change how many there are. Changing a container or shape does not by itself change the amount.",
+  "rules": [
+    "Count before and after moving objects.",
+    "If nothing is added or removed, the amount stays the same.",
+    "Compare equal water amounts and equal lumps of modelling clay with an adult."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "Five beads are spread apart. How many beads remain?",
+      "steps": [
+        "No beads were added or removed."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Equal water is poured into a taller glass with none spilled. Is the amount the same? (yes/no)",
+      "steps": [
+        "Only the container changed."
+      ],
+      "answer": "yes"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "Six counters are rearranged into a circle. How many remain?",
+      "answer": 6,
+      "solution": "Rearranging does not change the count."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "A lump of clay is flattened. Is its mass unchanged? (yes/no)",
+      "answer": "yes",
+      "solution": "No clay was added or removed."
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "question": "Four blocks are moved into a longer row. How many blocks?",
+      "answer": 4,
+      "solution": "The spacing changed, not the number."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Water moves to a wider bowl without spilling. Is there less water? (yes/no)",
+      "answer": "no",
+      "solution": "The amount stays the same."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Two equal clay balls: one becomes a roll. Do they still have equal mass? (yes/no)",
+      "answer": "yes",
+      "solution": "Changing shape does not change mass."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "Three apples are moved onto a plate. How many apples?",
+      "answer": 3,
+      "solution": "The location changed, not the count."
+    }
+  ],
+  "summary": "Moving objects or changing their arrangement does not change how many there are. Changing a container or shape does not by itself change the amount.",
+  "relatedTopics": []
+}

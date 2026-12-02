@@ -213,6 +213,33 @@
           }
         }
       ]
+    },
+    {
+      "label": "Pyramid",
+      "description": "Square base and triangular faces.",
+      "alt": "Square-based pyramid",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "25,88 79,15 135,88 80,110",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 79,
+            "y1": 15,
+            "x2": 80,
+            "y2": 110,
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -253,11 +280,21 @@
       "type": "text",
       "solution": "A shoe box usually has six rectangular faces.",
       "id": "q4"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "text",
+      "question": "Which solid has a square base and triangular faces meeting at a point?",
+      "answer": "pyramid",
+      "solution": "A square-based pyramid has these features."
     }
   ],
   "summary": "Three-dimensional objects have length, width and height. They take up space.",
   "relatedTopics": [
     "preschool-shapes",
     "preschool-patterns"
+  ],
+  "rules": [
+    "Recognise pyramids as well as cubes, cuboids, spheres, cones and cylinders."
   ]
 }

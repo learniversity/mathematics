@@ -1,6 +1,6 @@
 {
   "id": "preschool-combining",
-  "title": "Combining Groups",
+  "title": "Addition within 18",
   "level": "preschool",
   "category": "Arithmetic",
   "introduction": "Explore combining groups with pictures and practice.",
@@ -66,11 +66,84 @@
       "question": "5 + 5",
       "answer": 10,
       "solution": "Answer: 10"
+    },
+    {
+      "id": "kp2026-1",
+      "type": "numeric",
+      "question": "6 + 5",
+      "answer": 11,
+      "solution": "Start with 6 objects and count 5 more."
+    },
+    {
+      "id": "kp2026-2",
+      "type": "numeric",
+      "question": "7 + 6",
+      "answer": 13,
+      "solution": "Start with 7 objects and count 6 more."
+    },
+    {
+      "id": "kp2026-3",
+      "type": "numeric",
+      "question": "8 + 5",
+      "answer": 13,
+      "solution": "Start with 8 objects and count 5 more."
+    },
+    {
+      "id": "kp2026-4",
+      "type": "numeric",
+      "question": "9 + 4",
+      "answer": 13,
+      "solution": "Start with 9 objects and count 4 more."
+    },
+    {
+      "id": "kp2026-5",
+      "type": "numeric",
+      "question": "8 + 8",
+      "answer": 16,
+      "solution": "Start with 8 objects and count 8 more."
+    },
+    {
+      "id": "kp2026-6",
+      "type": "numeric",
+      "question": "9 + 7",
+      "answer": 16,
+      "solution": "Start with 9 objects and count 7 more."
+    },
+    {
+      "id": "kp2026-7",
+      "type": "numeric",
+      "question": "9 + 9",
+      "answer": 18,
+      "solution": "Start with 9 objects and count 9 more."
+    },
+    {
+      "id": "kp2026-8",
+      "type": "numeric",
+      "question": "10 + 8",
+      "answer": 18,
+      "solution": "Start with 10 objects and count 8 more."
+    },
+    {
+      "id": "kp2026-9",
+      "type": "numeric",
+      "question": "12 + 3",
+      "answer": 15,
+      "solution": "Start with 12 objects and count 3 more."
+    },
+    {
+      "id": "kp2026-10",
+      "type": "numeric",
+      "question": "14 + 4",
+      "answer": 18,
+      "solution": "Start with 14 objects and count 4 more."
     }
   ],
-  "summary": "Putting groups together is addition.",
+  "summary": "Combine groups with a total no greater than 18.",
   "relatedTopics": [
     "preschool-comparison",
     "preschool-taking-away"
+  ],
+  "rules": [
+    "Use counters or familiar objects. Keep the total or starting quantity within 18."
   ]
 }

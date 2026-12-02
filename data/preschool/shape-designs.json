@@ -1,0 +1,75 @@
+{
+  "id": "preschool-shape-designs",
+  "title": "Creating Pictures and Models with Shapes",
+  "level": "preschool",
+  "category": "Geometry",
+  "introduction": "Combine flat and solid shapes to make pictures and models.",
+  "definition": "Combine flat and solid shapes to make pictures and models.",
+  "rules": [
+    "Try arranging shapes in different ways.",
+    "Use a triangle and square to make a simple house picture."
+  ],
+  "visuals": [],
+  "examples": [
+    {
+      "question": "What shape can make a round sun?",
+      "steps": [
+        "A circle is round."
+      ],
+      "answer": "circle"
+    },
+    {
+      "question": "What shape has three sides and can make a roof?",
+      "steps": [
+        "A triangle has three straight sides."
+      ],
+      "answer": "triangle"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "numeric",
+      "question": "A house picture has a square wall and triangle roof. How many shapes?",
+      "answer": 2,
+      "solution": "Count one wall and one roof."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What solid shape looks like a ball?",
+      "answer": "sphere",
+      "solution": "A sphere is round in all directions."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What flat shape has four equal sides and four square corners?",
+      "answer": "square",
+      "solution": "A square has these features."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What solid shape looks like a tin can?",
+      "answer": "cylinder",
+      "solution": "A cylinder has two circular ends."
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "A train picture uses 3 rectangles and 2 circles. How many shapes?",
+      "answer": 5,
+      "solution": "Combine three and two."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "Two cubes are stacked. How many cubes?",
+      "answer": 2,
+      "solution": "Count each cube."
+    }
+  ],
+  "summary": "Combine flat and solid shapes to make pictures and models.",
+  "relatedTopics": []
+}
