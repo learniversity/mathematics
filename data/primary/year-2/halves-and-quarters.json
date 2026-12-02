@@ -99,6 +99,329 @@
           }
         }
       ]
+    },
+    {
+      "label": "1/2",
+      "description": "1 of 2 equal parts",
+      "alt": "1 shaded parts out of 2",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 35,
+            "width": 70,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 70,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "1/4",
+      "description": "1 of 4 equal parts",
+      "alt": "1 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 115,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "2/4",
+      "description": "2 of 4 equal parts",
+      "alt": "2 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 115,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "3/4",
+      "description": "3 of 4 equal parts",
+      "alt": "3 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 115,
+            "y": 35,
+            "width": 35,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "7/10",
+      "description": "7 of 10 equal parts",
+      "alt": "7 shaded parts out of 10",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 24,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 38,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 66,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 94,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 108,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 136,
+            "y": 35,
+            "width": 14,
+            "height": 40,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
     }
   ],
   "formulas": [
@@ -126,6 +449,34 @@
         "Each piece is one of two equal parts."
       ],
       "answer": "1/2"
+    },
+    {
+      "question": "A cake is split into four equal pieces. Three are coloured. Write the fraction.",
+      "steps": [
+        "Three out of four equal parts are coloured."
+      ],
+      "answer": "3/4"
+    },
+    {
+      "question": "Two of four equal parts are shaded. Write the fraction in quarters.",
+      "steps": [
+        "Two out of four equal parts are shaded."
+      ],
+      "answer": "2/4"
+    },
+    {
+      "question": "Are two unequal pieces necessarily halves? (yes/no)",
+      "steps": [
+        "Halves must be equal."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "How many quarters cover the same amount as a half?",
+      "steps": [
+        "Two quarters equal one half."
+      ],
+      "answer": "2"
     }
   ],
   "exercises": [
@@ -163,8 +514,95 @@
       "question": "How many quarters are in one half?",
       "answer": 2,
       "solution": "1/2 = 2/4, so two quarters make a half."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "text",
+      "question": "A paper strip is divided into 2 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/2",
+      "solution": "1 selected parts out of 2 equal parts."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "text",
+      "question": "A cake is divided into 4 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/4",
+      "solution": "1 selected parts out of 4 equal parts."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "text",
+      "question": "A rectangle is divided into 2 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/2",
+      "solution": "1 selected parts out of 2 equal parts."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "A sandwich is divided into 4 equal parts. 2 are selected. Write the fraction.",
+      "answer": "2/4",
+      "solution": "2 selected parts out of 4 equal parts."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "A ribbon is divided into 2 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/2",
+      "solution": "1 selected parts out of 2 equal parts."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "A pizza is divided into 4 equal parts. 3 are selected. Write the fraction.",
+      "answer": "3/4",
+      "solution": "3 selected parts out of 4 equal parts."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "A sheet is divided into 2 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/2",
+      "solution": "1 selected parts out of 2 equal parts."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "A orange is divided into 4 equal parts. 1 are selected. Write the fraction.",
+      "answer": "1/4",
+      "solution": "1 selected parts out of 4 equal parts."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "Which is greater: 1/4 or 3/4?",
+      "answer": "3/4",
+      "solution": "Three quarters cover more than one quarter."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "Which is smaller: 1/2 or 1/4?",
+      "answer": "1/4",
+      "solution": "One quarter covers less than one half."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "How many quarters are not shaded if three quarters are shaded?",
+      "answer": 1,
+      "solution": "4 − 3 = 1."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "A square is folded into four equal parts. What is one part called?",
+      "answer": "quarter",
+      "solution": "Each of four equal parts is a quarter."
     }
   ],
   "summary": "A fraction describes equal parts of a whole. One half means one of two equal parts; one quarter means one of four equal parts. The denominator tells how many equal parts the whole is divided into.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Fold paper into equal parts and shade one half, one quarter, two quarters and three quarters."
+  ]
 }

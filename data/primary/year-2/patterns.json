@@ -23,6 +23,34 @@
         "80 − 10 = 70."
       ],
       "answer": "70"
+    },
+    {
+      "question": "100, 101, 102, ?",
+      "steps": [
+        "Add 1 each time."
+      ],
+      "answer": "103"
+    },
+    {
+      "question": "900, 899, 898, ?",
+      "steps": [
+        "Subtract 1 each time."
+      ],
+      "answer": "897"
+    },
+    {
+      "question": "110, 112, 114, ?",
+      "steps": [
+        "Add 2 each time."
+      ],
+      "answer": "116"
+    },
+    {
+      "question": "890, 888, 886, ?",
+      "steps": [
+        "Subtract 2 each time."
+      ],
+      "answer": "884"
     }
   ],
   "exercises": [
@@ -67,11 +95,98 @@
       "question": "7, 14, 21, ?",
       "answer": 28,
       "solution": "Add 7 each time: 21 + 7 = 28."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "120, 125, 130, ?",
+      "answer": 135,
+      "solution": "Add 5 each time."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "880, 875, 870, ?",
+      "answer": 865,
+      "solution": "Subtract 5 each time."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "130, 140, 150, ?",
+      "answer": 160,
+      "solution": "Add 10 each time."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "870, 860, 850, ?",
+      "answer": 840,
+      "solution": "Subtract 10 each time."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "140, 240, 340, ?",
+      "answer": 440,
+      "solution": "Add 100 each time."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "860, 760, 660, ?",
+      "answer": 560,
+      "solution": "Subtract 100 each time."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "350, ?, 360, 365",
+      "answer": 355,
+      "solution": "Each term changes by 5."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "600, ?, 580, 570",
+      "answer": 590,
+      "solution": "Each term changes by -10."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "290, ?, 294, 296",
+      "answer": 292,
+      "solution": "Each term changes by 2."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "301, ?, 303, 304",
+      "answer": 302,
+      "solution": "Each term changes by 1."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "700, ?, 500, 400",
+      "answer": 600,
+      "solution": "Each term changes by -100."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "888, ?, 884, 882",
+      "answer": 886,
+      "solution": "Each term changes by -2."
     }
   ],
   "summary": "A number sequence is an ordered list of numbers. Many simple sequences follow a rule such as adding or subtracting the same amount. Identify the rule and apply it consistently.",
   "relatedTopics": [
     "primary-2-data-handling",
     "primary-2-word-problems"
+  ],
+  "rules": [
+    "Count in ones, twos, fives, tens and hundreds in ascending and descending order through 1,000."
   ]
 }

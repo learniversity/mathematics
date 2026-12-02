@@ -30,6 +30,34 @@
         "Count 10, 11, 12, 13 and 14."
       ],
       "answer": "5 days"
+    },
+    {
+      "question": "Which month follows January?",
+      "steps": [
+        "The months follow in order."
+      ],
+      "answer": "February"
+    },
+    {
+      "question": "Which month follows February?",
+      "steps": [
+        "The months follow in order."
+      ],
+      "answer": "March"
+    },
+    {
+      "question": "Which month follows March?",
+      "steps": [
+        "The months follow in order."
+      ],
+      "answer": "April"
+    },
+    {
+      "question": "Which month follows April?",
+      "steps": [
+        "The months follow in order."
+      ],
+      "answer": "May"
     }
   ],
   "exercises": [
@@ -74,11 +102,98 @@
       "question": "If today is Monday, what day is two days later?",
       "answer": "Wednesday",
       "solution": "Monday → Tuesday (1 day) → Wednesday (2 days)."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "text",
+      "question": "Which month follows May?",
+      "answer": "June",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "text",
+      "question": "Which month follows June?",
+      "answer": "July",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "text",
+      "question": "Which month follows July?",
+      "answer": "August",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "Which month follows August?",
+      "answer": "September",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "Which month follows September?",
+      "answer": "October",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "Which month follows October?",
+      "answer": "November",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Which month follows November?",
+      "answer": "December",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "Which month follows December?",
+      "answer": "January",
+      "solution": "The months follow in order."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "How many days in two weeks?",
+      "answer": 14,
+      "solution": "7 + 7 = 14."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "What day comes before Wednesday?",
+      "answer": "Tuesday",
+      "solution": "Tuesday precedes Wednesday."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "What day comes after Sunday?",
+      "answer": "Monday",
+      "solution": "A new week begins."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "A holiday runs from 12 July to 15 July inclusive. How many days?",
+      "answer": 4,
+      "solution": "Count 12, 13, 14 and 15."
     }
   ],
   "summary": "A calendar organises days into weeks, months and years. A week has seven days. Months have 28, 29, 30 or 31 days, depending on the month and whether it is a leap year.",
   "relatedTopics": [
     "primary-2-time",
     "primary-2-length"
+  ],
+  "rules": [
+    "Retain calendar skills as reinforcement from earlier learning; the Year 2 Edition 3 emphasis is on reading and recording hours and minutes."
   ]
 }

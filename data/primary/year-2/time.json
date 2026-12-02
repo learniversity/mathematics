@@ -587,6 +587,34 @@
         "60 + 15 = 75."
       ],
       "answer": "75"
+    },
+    {
+      "question": "The minute hand shows 10 minutes past 7. Write H:MM.",
+      "steps": [
+        "Write the hour 7, followed by 10 minutes."
+      ],
+      "answer": "7:10"
+    },
+    {
+      "question": "The minute hand shows 25 minutes past 8. Write H:MM.",
+      "steps": [
+        "Write the hour 8, followed by 25 minutes."
+      ],
+      "answer": "8:25"
+    },
+    {
+      "question": "The minute hand shows 40 minutes past 9. Write H:MM.",
+      "steps": [
+        "Write the hour 9, followed by 40 minutes."
+      ],
+      "answer": "9:40"
+    },
+    {
+      "question": "The minute hand shows 55 minutes past 10. Write H:MM.",
+      "steps": [
+        "Write the hour 10, followed by 55 minutes."
+      ],
+      "answer": "10:55"
     }
   ],
   "exercises": [
@@ -631,11 +659,99 @@
       "question": "How many minutes are in a quarter of an hour?",
       "answer": 15,
       "solution": "60 ÷ 4 = 15 minutes."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "text",
+      "question": "The minute hand shows 5 minutes past 11. Write H:MM.",
+      "answer": "11:05",
+      "solution": "Write the hour 11, followed by 05 minutes."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "text",
+      "question": "The minute hand shows 20 minutes past 12. Write H:MM.",
+      "answer": "12:20",
+      "solution": "Write the hour 12, followed by 20 minutes."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "text",
+      "question": "The minute hand shows 35 minutes past 1. Write H:MM.",
+      "answer": "1:35",
+      "solution": "Write the hour 1, followed by 35 minutes."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "The minute hand shows 45 minutes past 2. Write H:MM.",
+      "answer": "2:45",
+      "solution": "Write the hour 2, followed by 45 minutes."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "The minute hand shows 50 minutes past 3. Write H:MM.",
+      "answer": "3:50",
+      "solution": "Write the hour 3, followed by 50 minutes."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "The minute hand shows 15 minutes past 4. Write H:MM.",
+      "answer": "4:15",
+      "solution": "Write the hour 4, followed by 15 minutes."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "The minute hand shows 30 minutes past 5. Write H:MM.",
+      "answer": "5:30",
+      "solution": "Write the hour 5, followed by 30 minutes."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "The minute hand shows 0 minutes past 6. Write H:MM.",
+      "answer": "6:00",
+      "solution": "Write the hour 6, followed by 00 minutes."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "How many hours are in one day?",
+      "answer": 24,
+      "solution": "A full day has 24 hours."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "School begins at 7:30 in the morning. Write H:MM.",
+      "answer": "7:30",
+      "solution": "Record the hour and minutes."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "Lunch is at twelve ten. Write H:MM.",
+      "answer": "12:10",
+      "solution": "Twelve hours and ten minutes."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "A clock has the minute hand at 4. How many minutes past?",
+      "answer": 20,
+      "solution": "Each numbered interval is five minutes."
     }
   ],
   "summary": "An analogue clock has 12 numbered hour positions. Each interval between numbers represents five minutes. The minute hand makes one full turn in 60 minutes; the hour hand moves gradually between hours.",
   "relatedTopics": [
     "primary-2-money",
     "primary-2-calendar"
+  ],
+  "rules": [
+    "Read and record daily activities in hours and minutes, including morning and afternoon.",
+    "One day is 24 hours; one hour is 60 minutes. More complex time conversions are enrichment."
   ]
 }

@@ -31,6 +31,34 @@
         "1,000 − 680 = 320 sen."
       ],
       "answer": "RM3.20"
+    },
+    {
+      "question": "Three items cost RM12, RM18 and RM25. Total in ringgit?",
+      "steps": [
+        "12 + 18 + 25 = 55."
+      ],
+      "answer": "55"
+    },
+    {
+      "question": "Three items cost RM30, RM15 and RM22. Total in ringgit?",
+      "steps": [
+        "30 + 15 + 22 = 67."
+      ],
+      "answer": "67"
+    },
+    {
+      "question": "Three items cost RM5, RM20 and RM40. Total in ringgit?",
+      "steps": [
+        "5 + 20 + 40 = 65."
+      ],
+      "answer": "65"
+    },
+    {
+      "question": "Three items cost RM18, RM12 and RM9. Total in ringgit?",
+      "steps": [
+        "18 + 12 + 9 = 39."
+      ],
+      "answer": "39"
     }
   ],
   "exercises": [
@@ -89,11 +117,98 @@
       "question": "Save RM3 each day for 5 days. How many ringgit?",
       "answer": 15,
       "solution": "3 × 5 = RM15."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "Three items cost RM25, RM25 and RM50. Total in ringgit?",
+      "answer": 100,
+      "solution": "25 + 25 + 50 = 100."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "Three items cost RM13, RM16 and RM11. Total in ringgit?",
+      "answer": 40,
+      "solution": "13 + 16 + 11 = 40."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "Three items cost RM40, RM30 and RM15. Total in ringgit?",
+      "answer": 85,
+      "solution": "40 + 30 + 15 = 85."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "Three items cost RM10, RM20 and RM5. Total in ringgit?",
+      "answer": 35,
+      "solution": "10 + 20 + 5 = 35."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "You have RM100 and spend RM35 then RM20. Remaining in ringgit?",
+      "answer": 45,
+      "solution": "100 − 35 − 20 = 45."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "You have RM80 and spend RM15 then RM25. Remaining in ringgit?",
+      "answer": 40,
+      "solution": "80 − 15 − 25 = 40."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "You have RM75 and spend RM22 then RM13. Remaining in ringgit?",
+      "answer": 40,
+      "solution": "75 − 22 − 13 = 40."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "You have RM60 and spend RM8 then RM19. Remaining in ringgit?",
+      "answer": 33,
+      "solution": "60 − 8 − 19 = 33."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "You have RM50 and spend RM15 then RM10. Remaining in ringgit?",
+      "answer": 25,
+      "solution": "50 − 15 − 10 = 25."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "You have RM90 and spend RM30 then RM40. Remaining in ringgit?",
+      "answer": 20,
+      "solution": "90 − 30 − 40 = 20."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "You have RM40 and spend RM11 then RM9. Remaining in ringgit?",
+      "answer": 20,
+      "solution": "40 − 11 − 9 = 20."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "You have RM100 and spend RM60 then RM15. Remaining in ringgit?",
+      "answer": 25,
+      "solution": "100 − 60 − 15 = 25."
     }
   ],
   "summary": "Ringgit and sen measure money in Malaysia. Write amounts with two decimal places, where RM1 = 100 sen. Add and subtract matching place values, or convert all amounts into sen first.",
   "relatedTopics": [
     "primary-2-decimals",
     "primary-2-time"
+  ],
+  "rules": [
+    "Add and subtract up to three money values within RM100; use actual shopping and savings situations."
   ]
 }

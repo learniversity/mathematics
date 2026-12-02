@@ -21,6 +21,34 @@
         "Divide 84 by 7."
       ],
       "answer": "RM12"
+    },
+    {
+      "question": "How many RM5 notes equal RM20?",
+      "steps": [
+        "20 ÷ 5 = 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "How many RM10 notes equal RM50?",
+      "steps": [
+        "50 ÷ 10 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "How many RM20 notes equal RM100?",
+      "steps": [
+        "100 ÷ 20 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "How many RM1 notes equal RM10?",
+      "steps": [
+        "10 ÷ 1 = 10."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -93,8 +121,96 @@
       "type": "numeric",
       "solution": "42 ÷ 6 = RM7 per notebook.",
       "id": "q10"
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "6 items cost RM8 each. Total in ringgit?",
+      "answer": 48,
+      "solution": "8 × 6 = 48."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "7 items cost RM9 each. Total in ringgit?",
+      "answer": 63,
+      "solution": "9 × 7 = 63."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "5 items cost RM12 each. Total in ringgit?",
+      "answer": 60,
+      "solution": "12 × 5 = 60."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "4 items cost RM15 each. Total in ringgit?",
+      "answer": 60,
+      "solution": "15 × 4 = 60."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "3 items cost RM20 each. Total in ringgit?",
+      "answer": 60,
+      "solution": "20 × 3 = 60."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "4 items cost RM25 each. Total in ringgit?",
+      "answer": 100,
+      "solution": "25 × 4 = 100."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "Share RM72 equally among 8 people. Ringgit each?",
+      "answer": 9,
+      "solution": "72 ÷ 8 = 9."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "Share RM90 equally among 10 people. Ringgit each?",
+      "answer": 9,
+      "solution": "90 ÷ 10 = 9."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "Share RM64 equally among 8 people. Ringgit each?",
+      "answer": 8,
+      "solution": "64 ÷ 8 = 8."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "Share RM45 equally among 5 people. Ringgit each?",
+      "answer": 9,
+      "solution": "45 ÷ 5 = 9."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "Share RM56 equally among 7 people. Ringgit each?",
+      "answer": 8,
+      "solution": "56 ÷ 7 = 8."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "Share RM100 equally among 10 people. Ringgit each?",
+      "answer": 10,
+      "solution": "100 ÷ 10 = 10."
     }
   ],
   "summary": "Recognise Malaysian notes and coins and combine their values. Write ringgit amounts with two decimal places; convert sen to ringgit by dividing by 100. Add, subtract, multiply and divide money amounts within RM100. Use multiplication for equal prices and division for equal sharing.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise RM1, RM5, RM10, RM20, RM50 and RM100 notes and common sen coins; exchange equal values.",
+    "Multiply and divide money amounts within RM100."
+  ]
 }
