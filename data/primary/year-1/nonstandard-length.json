@@ -106,6 +106,41 @@
         "Count the six blocks."
       ],
       "answer": "6"
+    },
+    {
+      "question": "A ribbon measures 9 blocks and a pencil measures 5. Difference in units?",
+      "steps": [
+        "9 − 5 = 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Two measurements use different-sized blocks. Is this a fair comparison? (yes/no)",
+      "steps": [
+        "Use equal-sized units."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "A ribbon measures 7 blocks and a pencil measures 7. Are the measurements equal? (yes/no)",
+      "steps": [
+        "Both use seven equal units."
+      ],
+      "answer": "yes"
+    },
+    {
+      "question": "A ribbon measures 3 blocks and a pencil measures 8. Which has the larger measurement?",
+      "steps": [
+        "8 is greater than 3."
+      ],
+      "answer": "pencil"
+    },
+    {
+      "question": "A ribbon measures 10 blocks. What is its measurement in those units?",
+      "steps": [
+        "Count ten equal units."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -150,8 +185,88 @@
       "question": "A book is 3 hand spans long. Another is 2 hand spans using the same hand. Total spans?",
       "answer": 5,
       "solution": "3 + 2 = 5 hand spans."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "A ribbon measures 4 blocks and a pencil measures 6. Enter the larger measurement.",
+      "answer": 6,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "A ribbon measures 4 blocks and a pencil measures 6. Enter the difference.",
+      "answer": 2,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "A ribbon measures 8 blocks and a pencil measures 3. Enter the larger measurement.",
+      "answer": 8,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "A ribbon measures 8 blocks and a pencil measures 3. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "A ribbon measures 9 blocks and a pencil measures 9. Enter the larger measurement.",
+      "answer": 9,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "A ribbon measures 9 blocks and a pencil measures 9. Enter the difference.",
+      "answer": 0,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "A ribbon measures 2 blocks and a pencil measures 7. Enter the larger measurement.",
+      "answer": 7,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "A ribbon measures 2 blocks and a pencil measures 7. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "A ribbon measures 10 blocks and a pencil measures 4. Enter the larger measurement.",
+      "answer": 10,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "A ribbon measures 10 blocks and a pencil measures 4. Enter the difference.",
+      "answer": 6,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "A ribbon measures 6 blocks. Another measures 1 unit less. What is the second measurement?",
+      "answer": 5,
+      "solution": "6 − 1 = 5."
     }
   ],
   "summary": "Measure length by placing equal-sized objects end to end without gaps or overlaps. Use the same unit when comparing lengths.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Use identical clips, blocks or hand spans without gaps or overlaps."
+  ]
 }

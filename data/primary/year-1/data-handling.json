@@ -73,6 +73,41 @@
         "Count the four symbols."
       ],
       "answer": "4"
+    },
+    {
+      "question": "Picture chart: mango ●●●●, apple ●●. Each dot is one vote. Mango votes?",
+      "steps": [
+        "Count the four dots."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Picture chart: cat ●●●, dog ●●●●●. How many more dog votes?",
+      "steps": [
+        "5 − 3 = 2."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "Survey: red, blue, red, green, red. How many red votes?",
+      "steps": [
+        "Count the three red responses."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Picture chart: bus ●●, car ●●●. Total vehicles?",
+      "steps": [
+        "2 + 3 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Picture chart: A ●●●, B ●●●. Equal counts? (yes/no)",
+      "steps": [
+        "Both have three."
+      ],
+      "answer": "yes"
     }
   ],
   "exercises": [
@@ -110,8 +145,89 @@
       "question": "How many tally marks represent five objects?",
       "answer": 5,
       "solution": "A group of five tally marks has four upright marks and one crossing mark: 4 + 1 = 5."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●, Music ●●●●●. Total pupils?",
+      "answer": 7,
+      "solution": "2 + 5 = 7."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●, Music ●●●●●. Difference in votes?",
+      "answer": 3,
+      "solution": "Subtract the smaller count from the larger."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●●●, Music ●●●. Total pupils?",
+      "answer": 9,
+      "solution": "6 + 3 = 9."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●●●, Music ●●●. Difference in votes?",
+      "answer": 3,
+      "solution": "Subtract the smaller count from the larger."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●, Music ●●●●. Total pupils?",
+      "answer": 8,
+      "solution": "4 + 4 = 8."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●, Music ●●●●. Difference in votes?",
+      "answer": 0,
+      "solution": "Subtract the smaller count from the larger."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●●●●●, Music ●●. Total pupils?",
+      "answer": 10,
+      "solution": "8 + 2 = 10."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●●●●●●●●, Music ●●. Difference in votes?",
+      "answer": 6,
+      "solution": "Subtract the smaller count from the larger."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●, Music ●●●●●●●. Total pupils?",
+      "answer": 8,
+      "solution": "1 + 7 = 8."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Each dot represents one pupil. Art ●, Music ●●●●●●●. Difference in votes?",
+      "answer": 6,
+      "solution": "Subtract the smaller count from the larger."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Sort apple, banana, apple, orange. How many apples?",
+      "answer": 2,
+      "solution": "Two items belong to the apple group."
     }
   ],
   "summary": "Collect simple data by sorting and counting objects. A tally records each object with a mark. A pictograph uses pictures to show data; in this lesson each picture represents one item.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Collect responses to a simple question, classify them and record counts.",
+    "Use a pictograph key of one picture for one item; compare and total the counts."
+  ]
 }

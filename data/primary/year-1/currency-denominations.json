@@ -121,6 +121,41 @@
         "50 + 20 + 20."
       ],
       "answer": "90"
+    },
+    {
+      "question": "How many 20-sen coins equal 100 sen?",
+      "steps": [
+        "Five groups of twenty make 100."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "How many RM1 notes equal one RM5 note?",
+      "steps": [
+        "Five RM1 notes equal RM5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "How many RM5 notes equal RM10?",
+      "steps": [
+        "5 + 5 = 10."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "One 50-sen coin and one 20-sen coin total how many sen?",
+      "steps": [
+        "50 + 20 = 70."
+      ],
+      "answer": "70"
+    },
+    {
+      "question": "Two 10-sen coins equal one coin of how many sen?",
+      "steps": [
+        "10 + 10 = 20."
+      ],
+      "answer": "20"
     }
   ],
   "exercises": [
@@ -165,8 +200,89 @@
       "question": "Four 5 sen coins total how many sen?",
       "answer": 20,
       "solution": "4 × 5 = 20 sen."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "4 coins of 5 sen. Total in sen?",
+      "answer": 20,
+      "solution": "Count 4 equal coins."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "3 coins of 10 sen. Total in sen?",
+      "answer": 30,
+      "solution": "Count 3 equal coins."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "4 coins of 20 sen. Total in sen?",
+      "answer": 80,
+      "solution": "Count 4 equal coins."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "2 coins of 50 sen. Total in sen?",
+      "answer": 100,
+      "solution": "Count 2 equal coins."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "10 coins of 5 sen. Total in sen?",
+      "answer": 50,
+      "solution": "Count 10 equal coins."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "4 notes of RM1. Total in ringgit?",
+      "answer": 4,
+      "solution": "Count the value of each note."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "1 notes of RM5. Total in ringgit?",
+      "answer": 5,
+      "solution": "Count the value of each note."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "9 notes of RM1. Total in ringgit?",
+      "answer": 9,
+      "solution": "Count the value of each note."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "2 notes of RM5. Total in ringgit?",
+      "answer": 10,
+      "solution": "Count the value of each note."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Exchange RM10 for RM1 notes. How many notes?",
+      "answer": 10,
+      "solution": "Ten RM1 notes equal RM10."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Exchange 50 sen for 10-sen coins. How many coins?",
+      "answer": 5,
+      "solution": "Five tens make fifty."
     }
   ],
   "summary": "Common Malaysian circulation coins are 5, 10, 20 and 50 sen. Current ordinary banknote denominations include RM1, RM5, RM10, RM20, RM50 and RM100. One ringgit equals 100 sen. In Year 1 practise combinations within RM10 and coins within RM1.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise Malaysian coins of 5, 10, 20 and 50 sen and notes of RM1, RM5 and RM10.",
+    "Exchange coins up to 100 sen and notes up to RM10 separately."
+  ]
 }

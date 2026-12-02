@@ -381,6 +381,41 @@
         "7 + 7 = 14."
       ],
       "answer": "14"
+    },
+    {
+      "question": "Which comes first in a normal day: breakfast or dinner?",
+      "steps": [
+        "Breakfast usually comes in the morning."
+      ],
+      "answer": "breakfast"
+    },
+    {
+      "question": "The hour hand points to 5 and minute hand to 12. What hour?",
+      "steps": [
+        "It is five o'clock."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Today is Saturday. What day was yesterday?",
+      "steps": [
+        "Friday precedes Saturday."
+      ],
+      "answer": "Friday"
+    },
+    {
+      "question": "Which clock hand is shorter?",
+      "steps": [
+        "The shorter hand indicates the hour."
+      ],
+      "answer": "hour hand"
+    },
+    {
+      "question": "Which comes later: morning or afternoon?",
+      "steps": [
+        "Afternoon follows morning."
+      ],
+      "answer": "afternoon"
     }
   ],
   "exercises": [
@@ -418,8 +453,146 @@
       "question": "How many days are in three weeks?",
       "answer": 21,
       "solution": "3 × 7 = 21 days."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "text",
+      "question": "What day comes after Monday?",
+      "answer": "Tuesday",
+      "solution": "Tuesday is the next day."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "text",
+      "question": "What day comes after Tuesday?",
+      "answer": "Wednesday",
+      "solution": "Wednesday is the next day."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "text",
+      "question": "What day comes after Wednesday?",
+      "answer": "Thursday",
+      "solution": "Thursday is the next day."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "text",
+      "question": "What day comes after Thursday?",
+      "answer": "Friday",
+      "solution": "Friday is the next day."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "text",
+      "question": "What day comes after Friday?",
+      "answer": "Saturday",
+      "solution": "Saturday is the next day."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "text",
+      "question": "What day comes after Saturday?",
+      "answer": "Sunday",
+      "solution": "Sunday is the next day."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "text",
+      "question": "What day comes after Sunday?",
+      "answer": "Monday",
+      "solution": "Monday is the next day."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "text",
+      "question": "What month comes after January?",
+      "answer": "February",
+      "solution": "February follows January."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "text",
+      "question": "What month comes after February?",
+      "answer": "March",
+      "solution": "March follows February."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "text",
+      "question": "What month comes after March?",
+      "answer": "April",
+      "solution": "April follows March."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "text",
+      "question": "What month comes after April?",
+      "answer": "May",
+      "solution": "May follows April."
+    },
+    {
+      "id": "audit-p1-12",
+      "type": "text",
+      "question": "What month comes after May?",
+      "answer": "June",
+      "solution": "June follows May."
+    },
+    {
+      "id": "audit-p1-13",
+      "type": "text",
+      "question": "What month comes after June?",
+      "answer": "July",
+      "solution": "July follows June."
+    },
+    {
+      "id": "audit-p1-14",
+      "type": "text",
+      "question": "What month comes after July?",
+      "answer": "August",
+      "solution": "August follows July."
+    },
+    {
+      "id": "audit-p1-15",
+      "type": "text",
+      "question": "What month comes after August?",
+      "answer": "September",
+      "solution": "September follows August."
+    },
+    {
+      "id": "audit-p1-16",
+      "type": "text",
+      "question": "What month comes after September?",
+      "answer": "October",
+      "solution": "October follows September."
+    },
+    {
+      "id": "audit-p1-17",
+      "type": "text",
+      "question": "What month comes after October?",
+      "answer": "November",
+      "solution": "November follows October."
+    },
+    {
+      "id": "audit-p1-18",
+      "type": "text",
+      "question": "What month comes after November?",
+      "answer": "December",
+      "solution": "December follows November."
+    },
+    {
+      "id": "audit-p1-19",
+      "type": "text",
+      "question": "What month comes after December?",
+      "answer": "January",
+      "solution": "January follows December."
     }
   ],
   "summary": "A clock measures time. On an analogue clock, the short hand shows the hour and the long hand shows the minutes. When the long hand points to 12, the time is an exact hour. A calendar organises days into weeks and months.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Days in order: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+    "Months in order: January, February, March, April, May, June, July, August, September, October, November, December.",
+    "Describe morning, afternoon, evening and night using daily activities."
+  ]
 }

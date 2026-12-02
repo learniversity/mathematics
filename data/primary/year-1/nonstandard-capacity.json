@@ -49,6 +49,41 @@
         "Count five cups of water."
       ],
       "answer": "5"
+    },
+    {
+      "question": "A jug measures 9 cups and a bottle measures 5. Difference in units?",
+      "steps": [
+        "9 − 5 = 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Two measurements use different-sized cups. Is this a fair comparison? (yes/no)",
+      "steps": [
+        "Use equal-sized units."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "A jug measures 7 cups and a bottle measures 7. Are the measurements equal? (yes/no)",
+      "steps": [
+        "Both use seven equal units."
+      ],
+      "answer": "yes"
+    },
+    {
+      "question": "A jug measures 3 cups and a bottle measures 8. Which has the larger measurement?",
+      "steps": [
+        "8 is greater than 3."
+      ],
+      "answer": "bottle"
+    },
+    {
+      "question": "A jug measures 10 cups. What is its measurement in those units?",
+      "steps": [
+        "Count ten equal units."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -93,8 +128,88 @@
       "question": "A cup holds less than a jug of 5 such cups. How many cups fill the jug?",
       "answer": 5,
       "solution": "The jug holds five cupfuls, so 5 × 1 = 5 cups."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "A jug measures 4 cups and a bottle measures 6. Enter the larger measurement.",
+      "answer": 6,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "A jug measures 4 cups and a bottle measures 6. Enter the difference.",
+      "answer": 2,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "A jug measures 8 cups and a bottle measures 3. Enter the larger measurement.",
+      "answer": 8,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "A jug measures 8 cups and a bottle measures 3. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "A jug measures 9 cups and a bottle measures 9. Enter the larger measurement.",
+      "answer": 9,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "A jug measures 9 cups and a bottle measures 9. Enter the difference.",
+      "answer": 0,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "A jug measures 2 cups and a bottle measures 7. Enter the larger measurement.",
+      "answer": 7,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "A jug measures 2 cups and a bottle measures 7. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "A jug measures 10 cups and a bottle measures 4. Enter the larger measurement.",
+      "answer": 10,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "A jug measures 10 cups and a bottle measures 4. Enter the difference.",
+      "answer": 6,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "A jug measures 6 cups. Another measures 1 unit less. What is the second measurement?",
+      "answer": 5,
+      "solution": "6 − 1 = 5."
     }
   ],
   "summary": "Capacity describes how much a container can hold. Fill containers with the same sized cup to compare their capacities. Count complete cups and avoid spilling.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Use the same cup for every container; compare full, empty, more and less."
+  ]
 }

@@ -90,6 +90,41 @@
         "Its mass equals four block masses."
       ],
       "answer": "4"
+    },
+    {
+      "question": "A bag measures 9 equal weights and a toy measures 5. Difference in units?",
+      "steps": [
+        "9 − 5 = 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Two measurements use different-sized equal weights. Is this a fair comparison? (yes/no)",
+      "steps": [
+        "Use equal-sized units."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "A bag measures 7 equal weights and a toy measures 7. Are the measurements equal? (yes/no)",
+      "steps": [
+        "Both use seven equal units."
+      ],
+      "answer": "yes"
+    },
+    {
+      "question": "A bag measures 3 equal weights and a toy measures 8. Which has the larger measurement?",
+      "steps": [
+        "8 is greater than 3."
+      ],
+      "answer": "toy"
+    },
+    {
+      "question": "A bag measures 10 equal weights. What is its measurement in those units?",
+      "steps": [
+        "Count ten equal units."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -134,8 +169,88 @@
       "question": "A bag balances 6 blocks; remove an amount equal to 2 blocks. Remaining?",
       "answer": 4,
       "solution": "6 − 2 = 4 blocks."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "A bag measures 4 equal weights and a toy measures 6. Enter the larger measurement.",
+      "answer": 6,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "A bag measures 4 equal weights and a toy measures 6. Enter the difference.",
+      "answer": 2,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "A bag measures 8 equal weights and a toy measures 3. Enter the larger measurement.",
+      "answer": 8,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "A bag measures 8 equal weights and a toy measures 3. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "A bag measures 9 equal weights and a toy measures 9. Enter the larger measurement.",
+      "answer": 9,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "A bag measures 9 equal weights and a toy measures 9. Enter the difference.",
+      "answer": 0,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "A bag measures 2 equal weights and a toy measures 7. Enter the larger measurement.",
+      "answer": 7,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "A bag measures 2 equal weights and a toy measures 7. Enter the difference.",
+      "answer": 5,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "A bag measures 10 equal weights and a toy measures 4. Enter the larger measurement.",
+      "answer": 10,
+      "solution": "Compare the numbers using equal units."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "A bag measures 10 equal weights and a toy measures 4. Enter the difference.",
+      "answer": 6,
+      "solution": "Subtract the smaller measurement from the larger."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "A bag measures 6 equal weights. Another measures 1 unit less. What is the second measurement?",
+      "answer": 5,
+      "solution": "6 − 1 = 5."
     }
   ],
   "summary": "A balance compares masses. When an object balances three identical weights, its mass equals three of those units. Use equal reference weights for comparison.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Use a balance and equal reference weights; compare heavier, lighter and equal."
+  ]
 }

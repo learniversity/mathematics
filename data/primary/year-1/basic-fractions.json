@@ -5,7 +5,204 @@
   "category": "Arithmetic",
   "introduction": "Divide a whole into equal parts.",
   "definition": "Divide a whole into equal parts.",
-  "visuals": [],
+  "visuals": [
+    {
+      "label": "1/2",
+      "description": "1 of 2 equal parts",
+      "alt": "1 shaded parts out of 2",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 30,
+            "width": 64,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 30,
+            "width": 64,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "1/4",
+      "description": "1 of 4 equal parts",
+      "alt": "1 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 48,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 112,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "2/4",
+      "description": "2 of 4 equal parts",
+      "alt": "2 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 48,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 112,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "3/4",
+      "description": "3 of 4 equal parts",
+      "alt": "3 shaded parts out of 4",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 48,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 80,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "#60a5fa",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 112,
+            "y": 30,
+            "width": 32,
+            "height": 48,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1
+          }
+        }
+      ]
+    }
+  ],
   "formulas": [],
   "examples": [
     {
@@ -21,6 +218,41 @@
         "Four equal quarters make one whole."
       ],
       "answer": "4"
+    },
+    {
+      "question": "Cut a sandwich into two equal pieces. What is each piece called?",
+      "steps": [
+        "Two equal parts make a whole."
+      ],
+      "answer": "half"
+    },
+    {
+      "question": "Divide a square into four equal parts. What is one part called?",
+      "steps": [
+        "Four equal parts make a whole."
+      ],
+      "answer": "quarter"
+    },
+    {
+      "question": "A cake has two unequal pieces. Is each a half? (yes/no)",
+      "steps": [
+        "Halves must be equal."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "Shade two of four equal squares. Write the fraction as fourths.",
+      "steps": [
+        "Two selected parts out of four."
+      ],
+      "answer": "2/4"
+    },
+    {
+      "question": "Shade three of four equal squares. Write the fraction.",
+      "steps": [
+        "Three selected parts out of four."
+      ],
+      "answer": "3/4"
     }
   ],
   "exercises": [
@@ -51,8 +283,88 @@
       "question": "Write one of four equal parts as a fraction.",
       "answer": "1/4",
       "solution": "The numerator is 1 selected part and the denominator is 4 equal parts, giving 1/4."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "text",
+      "question": "A pizza has four equal slices. One slice is what fraction?",
+      "answer": "1/4",
+      "solution": "One of four equal parts."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "text",
+      "question": "A ribbon is cut into two equal lengths. One length is what fraction?",
+      "answer": "1/2",
+      "solution": "One of two equal parts."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "How many quarters make one half?",
+      "answer": 2,
+      "solution": "Two quarters cover one half."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "A rectangle is divided into four equal parts. Two are coloured. How many are uncoloured?",
+      "answer": 2,
+      "solution": "4 − 2 = 2."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "A square is divided into four equal parts. Three are coloured. How many remain?",
+      "answer": 1,
+      "solution": "4 − 3 = 1."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "text",
+      "question": "Which is larger: one half or one quarter of the same whole?",
+      "answer": "one half",
+      "solution": "Half covers two quarters."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "text",
+      "question": "A circle has four unequal sections. Are all quarters? (yes/no)",
+      "answer": "no",
+      "solution": "Quarters must have equal size."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "How many equal pieces make quarters of a whole?",
+      "answer": 4,
+      "solution": "A whole has four quarters."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Two halves together make how many wholes?",
+      "answer": 1,
+      "solution": "Two halves make one whole."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "text",
+      "question": "Write three quarters using digits and slash.",
+      "answer": "3/4",
+      "solution": "Three of four equal parts."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "If no part is shaded, how many parts are shaded?",
+      "answer": 0,
+      "solution": "None means zero."
     }
   ],
   "summary": "Divide a whole into equal parts.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise halves, one quarter, two quarters and three quarters as equal parts of a whole."
+  ]
 }

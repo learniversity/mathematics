@@ -57,6 +57,41 @@
         "Subtract 3 from 5."
       ],
       "answer": "RM2"
+    },
+    {
+      "question": "A shop sells two items costing RM2 and RM4. Total in ringgit?",
+      "steps": [
+        "2 + 4 = 6."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "A shop sells two items costing RM5 and RM3. Total in ringgit?",
+      "steps": [
+        "5 + 3 = 8."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "A shop sells two items costing RM1 and RM9. Total in ringgit?",
+      "steps": [
+        "1 + 9 = 10."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "A shop sells two items costing RM7 and RM2. Total in ringgit?",
+      "steps": [
+        "7 + 2 = 9."
+      ],
+      "answer": "9"
+    },
+    {
+      "question": "A shop sells two items costing RM6 and RM4. Total in ringgit?",
+      "steps": [
+        "6 + 4 = 10."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -66,13 +101,6 @@
       "question": "How many sen make RM1?",
       "answer": 100,
       "solution": "RM1 = 100 sen."
-    },
-    {
-      "id": "q2",
-      "type": "numeric",
-      "question": "How many sen make RM2?",
-      "answer": 200,
-      "solution": "2 × 100 = 200 sen."
     },
     {
       "id": "q3",
@@ -94,8 +122,89 @@
       "question": "50 sen + 20 sen = how many sen?",
       "answer": 70,
       "solution": "50 + 20 = 70 sen."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "A shop sells two items costing RM3 and RM4. Total in ringgit?",
+      "answer": 7,
+      "solution": "3 + 4 = 7."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "A shop sells two items costing RM0 and RM8. Total in ringgit?",
+      "answer": 8,
+      "solution": "0 + 8 = 8."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "A shop sells two items costing RM10 and RM0. Total in ringgit?",
+      "answer": 10,
+      "solution": "10 + 0 = 10."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "Pay RM10 for an item costing RM3. Change in ringgit?",
+      "answer": 7,
+      "solution": "10 − 3 = 7."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "Pay RM9 for an item costing RM5. Change in ringgit?",
+      "answer": 4,
+      "solution": "9 − 5 = 4."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "Pay RM8 for an item costing RM6. Change in ringgit?",
+      "answer": 2,
+      "solution": "8 − 6 = 2."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "Pay RM7 for an item costing RM7. Change in ringgit?",
+      "answer": 0,
+      "solution": "7 − 7 = 0."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "numeric",
+      "question": "Pay RM6 for an item costing RM1. Change in ringgit?",
+      "answer": 5,
+      "solution": "6 − 1 = 5."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "numeric",
+      "question": "Pay RM10 for an item costing RM9. Change in ringgit?",
+      "answer": 1,
+      "solution": "10 − 9 = 1."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "Combine 20 sen and 30 sen. Total in sen?",
+      "answer": 50,
+      "solution": "20 + 30 = 50."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "You have 80 sen and spend 35 sen. Remaining in sen?",
+      "answer": 45,
+      "solution": "80 − 35 = 45."
     }
   ],
   "summary": "Money has a value. In Malaysia, one ringgit equals 100 sen. Add or subtract amounts in the same unit, or convert them first.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Practise ringgit amounts within RM10 and sen amounts within 100 sen separately.",
+    "Find total costs using addition and change using subtraction."
+  ]
 }

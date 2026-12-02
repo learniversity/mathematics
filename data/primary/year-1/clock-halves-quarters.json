@@ -537,6 +537,41 @@
         "It is half past two."
       ],
       "answer": "2:30"
+    },
+    {
+      "question": "Minute hand at 3, hour hand just after 8. Write H:MM.",
+      "steps": [
+        "It is quarter past eight."
+      ],
+      "answer": "8:15"
+    },
+    {
+      "question": "Minute hand at 6, hour hand between 9 and 10. Write H:MM.",
+      "steps": [
+        "It is half past nine."
+      ],
+      "answer": "9:30"
+    },
+    {
+      "question": "Minute hand at 9, hour hand nearly at 5. Write H:MM.",
+      "steps": [
+        "It is quarter to five."
+      ],
+      "answer": "4:45"
+    },
+    {
+      "question": "What fraction of an hour is 30 minutes?",
+      "steps": [
+        "Thirty is half of sixty."
+      ],
+      "answer": "half"
+    },
+    {
+      "question": "What fraction of an hour is 15 minutes?",
+      "steps": [
+        "Four quarters make an hour."
+      ],
+      "answer": "quarter"
     }
   ],
   "exercises": [
@@ -581,8 +616,88 @@
       "question": "Quarter to nine in H:MM?",
       "answer": "8:45",
       "solution": "A quarter of an hour is 15 minutes; 9:00 minus 15 minutes is 8:45."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "text",
+      "question": "Write quarter past 1 in H:MM.",
+      "answer": "1:15",
+      "solution": "The minute hand points to 3, giving 1:15."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "text",
+      "question": "Write half past 2 in H:MM.",
+      "answer": "2:30",
+      "solution": "The minute hand points to 6, giving 2:30."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "text",
+      "question": "Write quarter to 4 in H:MM.",
+      "answer": "3:45",
+      "solution": "The minute hand points to 9, giving 3:45."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "text",
+      "question": "Write quarter past 5 in H:MM.",
+      "answer": "5:15",
+      "solution": "The minute hand points to 3, giving 5:15."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "text",
+      "question": "Write half past 6 in H:MM.",
+      "answer": "6:30",
+      "solution": "The minute hand points to 6, giving 6:30."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "text",
+      "question": "Write quarter to 8 in H:MM.",
+      "answer": "7:45",
+      "solution": "The minute hand points to 9, giving 7:45."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "text",
+      "question": "Write quarter past 10 in H:MM.",
+      "answer": "10:15",
+      "solution": "The minute hand points to 3, giving 10:15."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "text",
+      "question": "Write half past 11 in H:MM.",
+      "answer": "11:30",
+      "solution": "The minute hand points to 6, giving 11:30."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "text",
+      "question": "Write quarter to 1 in H:MM.",
+      "answer": "12:45",
+      "solution": "The minute hand points to 9, giving 12:45."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "text",
+      "question": "Which is longer: half an hour or quarter of an hour?",
+      "answer": "half an hour",
+      "solution": "Thirty minutes exceeds fifteen."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "How many quarter hours make one hour?",
+      "answer": 4,
+      "solution": "Four quarters make one hour."
     }
   ],
   "summary": "The hour hand is shorter and the minute hand is longer. When the minute hand points to 12 it is an exact hour; at 3 it is quarter past; at 6 it is half past; at 9 it is quarter to the next hour.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Practise o'clock, quarter past, half past and quarter to with an analogue clock."
+  ]
 }

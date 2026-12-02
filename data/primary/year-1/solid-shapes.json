@@ -170,6 +170,61 @@
           }
         }
       ]
+    },
+    {
+      "label": "Cone",
+      "description": "Circular base and pointed top",
+      "alt": "Cone",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 25 85 L 80 15 L 135 85",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "ellipse",
+          "attrs": {
+            "cx": 80,
+            "cy": 85,
+            "rx": 55,
+            "ry": 13,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "Square Pyramid",
+      "description": "Square base and triangular faces",
+      "alt": "Square pyramid",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "25,88 80,15 135,88 80,110",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 15,
+            "x2": 80,
+            "y2": 110,
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -187,6 +242,41 @@
         "Its faces are rectangles."
       ],
       "answer": "cuboid"
+    },
+    {
+      "question": "What solid looks like an ice-cream cone?",
+      "steps": [
+        "It has a circular base and pointed tip."
+      ],
+      "answer": "cone"
+    },
+    {
+      "question": "What solid has a square base and four triangular faces?",
+      "steps": [
+        "Four triangles meet at the top."
+      ],
+      "answer": "square pyramid"
+    },
+    {
+      "question": "How many flat faces does a cuboid have?",
+      "steps": [
+        "A cuboid has three pairs of faces."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "How many vertices does a square pyramid have?",
+      "steps": [
+        "Four base corners and one tip."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Cube, sphere, cube, sphere. What follows?",
+      "steps": [
+        "Repeat the two shapes."
+      ],
+      "answer": "cube"
     }
   ],
   "exercises": [
@@ -224,8 +314,90 @@
       "question": "Name the solid shaped like a can.",
       "answer": "cylinder",
       "solution": "A cylinder has two circular flat faces and one curved surface, like a can."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "How many edges does a cuboid have?",
+      "answer": 12,
+      "solution": "Four top, four bottom and four joining edges."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "How many vertices in a cuboid?",
+      "answer": 8,
+      "solution": "Four top and four bottom corners."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "How many flat faces in a square pyramid?",
+      "answer": 5,
+      "solution": "Four triangular faces and one square base."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "How many edges in a square pyramid?",
+      "answer": 8,
+      "solution": "Four base edges and four sloping edges."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "numeric",
+      "question": "How many flat circular faces in a cylinder?",
+      "answer": 2,
+      "solution": "One at each end."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "numeric",
+      "question": "How many flat faces in a sphere?",
+      "answer": 0,
+      "solution": "A sphere has a curved surface."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "numeric",
+      "question": "How many flat circular faces in a cone?",
+      "answer": 1,
+      "solution": "The cone has one flat circular base."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "text",
+      "question": "Which solid resembles a tissue box?",
+      "answer": "cuboid",
+      "solution": "A typical tissue box is a cuboid."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "text",
+      "question": "Which solid resembles a football?",
+      "answer": "sphere",
+      "solution": "A sphere is round in every direction."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "text",
+      "question": "Cone, cube, cylinder, cone, cube. What follows?",
+      "answer": "cylinder",
+      "solution": "Repeat the three solids."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "A robot model uses 2 cubes and 3 cuboids. How many solids?",
+      "answer": 5,
+      "solution": "2 + 3 = 5."
     }
   ],
   "summary": "Solid shapes occupy space. A face is a flat surface, an edge is where two faces meet on a polyhedron, and a vertex is a corner. Some solids have curved surfaces.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise cubes, cuboids, spheres, cylinders, cones and square-based pyramids.",
+    "Distinguish flat faces and curved surfaces; count edges and vertices of cubes, cuboids and pyramids.",
+    "Arrange solid blocks in patterns and build a model house or robot."
+  ]
 }

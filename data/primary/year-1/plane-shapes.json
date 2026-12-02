@@ -96,6 +96,41 @@
         "A square also has four equal sides."
       ],
       "answer": "A square is a special rectangle."
+    },
+    {
+      "question": "How many straight sides does a rectangle have?",
+      "steps": [
+        "Count the four sides."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "What shape has a curved boundary and no corners?",
+      "steps": [
+        "A circle is round."
+      ],
+      "answer": "circle"
+    },
+    {
+      "question": "Triangle, square, triangle, square. What follows?",
+      "steps": [
+        "The two shapes repeat."
+      ],
+      "answer": "triangle"
+    },
+    {
+      "question": "A house picture uses a square and triangle. How many shapes?",
+      "steps": [
+        "Count the two shapes."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "What flat shape resembles a typical door?",
+      "steps": [
+        "A door usually has four straight sides and four square corners."
+      ],
+      "answer": "rectangle"
     }
   ],
   "exercises": [
@@ -133,8 +168,90 @@
       "question": "How many straight sides does a circle have?",
       "answer": 0,
       "solution": "A circle has a curved boundary, not a straight side."
+    },
+    {
+      "id": "audit-p1-1",
+      "type": "numeric",
+      "question": "How many corners in a square?",
+      "answer": 4,
+      "solution": "A square has four corners."
+    },
+    {
+      "id": "audit-p1-2",
+      "type": "numeric",
+      "question": "How many corners in a rectangle?",
+      "answer": 4,
+      "solution": "A rectangle has four corners."
+    },
+    {
+      "id": "audit-p1-3",
+      "type": "numeric",
+      "question": "How many straight sides in a triangle?",
+      "answer": 3,
+      "solution": "A triangle has three straight sides."
+    },
+    {
+      "id": "audit-p1-4",
+      "type": "numeric",
+      "question": "How many corners in a circle?",
+      "answer": 0,
+      "solution": "The boundary has no corners."
+    },
+    {
+      "id": "audit-p1-5",
+      "type": "text",
+      "question": "Square, circle, circle, square, circle. What follows?",
+      "answer": "circle",
+      "solution": "Repeat square, circle, circle."
+    },
+    {
+      "id": "audit-p1-6",
+      "type": "text",
+      "question": "Triangle, rectangle, circle, triangle, rectangle. What follows?",
+      "answer": "circle",
+      "solution": "Repeat the three shapes."
+    },
+    {
+      "id": "audit-p1-7",
+      "type": "text",
+      "question": "What shape is a typical coin face?",
+      "answer": "circle",
+      "solution": "A coin face is round."
+    },
+    {
+      "id": "audit-p1-8",
+      "type": "text",
+      "question": "What shape has exactly three corners?",
+      "answer": "triangle",
+      "solution": "A triangle has three corners."
+    },
+    {
+      "id": "audit-p1-9",
+      "type": "text",
+      "question": "Does a square have four equal sides? (yes/no)",
+      "answer": "yes",
+      "solution": "All four sides are equal."
+    },
+    {
+      "id": "audit-p1-10",
+      "type": "numeric",
+      "question": "How many straight sides in two separate squares?",
+      "answer": 8,
+      "solution": "4 + 4 = 8."
+    },
+    {
+      "id": "audit-p1-11",
+      "type": "numeric",
+      "question": "Two triangles and a circle make how many flat shapes?",
+      "answer": 3,
+      "solution": "2 + 1 = 3."
     }
   ],
   "summary": "A two-dimensional shape is flat. Polygons have straight sides; circles have curved boundaries. A vertex is a corner where two sides meet.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "rules": [
+    "Recognise circles, squares, rectangles and triangles in everyday objects.",
+    "Count straight sides and corners and recognise curved boundaries.",
+    "Arrange paper shapes into repeating patterns; create a picture by combining shapes."
+  ]
 }
