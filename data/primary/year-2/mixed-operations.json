@@ -23,6 +23,34 @@
         "400 − 200 = 200."
       ],
       "answer": "200"
+    },
+    {
+      "question": "200 + 80 − 45",
+      "steps": [
+        "First 200+80=280; then 280−45=235."
+      ],
+      "answer": "235"
+    },
+    {
+      "question": "450 + 50 − 100",
+      "steps": [
+        "First 450+50=500; then 500−100=400."
+      ],
+      "answer": "400"
+    },
+    {
+      "question": "125 + 75 − 32",
+      "steps": [
+        "First 125+75=200; then 200−32=168."
+      ],
+      "answer": "168"
+    },
+    {
+      "question": "560 + 90 − 210",
+      "steps": [
+        "First 560+90=650; then 650−210=440."
+      ],
+      "answer": "440"
     }
   ],
   "exercises": [
@@ -67,11 +95,98 @@
       "question": "A tank contains 200 L, gains 40 L and loses 75 L. Remaining litres?",
       "answer": 165,
       "solution": "200 + 40 = 240 L; 240 − 75 = 165 L."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "320 + 180 − 95",
+      "answer": 405,
+      "solution": "First 320+180=500; then 500−95=405."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "750 + 50 − 500",
+      "answer": 300,
+      "solution": "First 750+50=800; then 800−500=300."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "380 + 20 − 75",
+      "answer": 325,
+      "solution": "First 380+20=400; then 400−75=325."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "70 + 230 − 100",
+      "answer": 200,
+      "solution": "First 70+230=300; then 300−100=200."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "91 + 9 − 25",
+      "answer": 75,
+      "solution": "First 91+9=100; then 100−25=75."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "615 + 85 − 400",
+      "answer": 300,
+      "solution": "First 615+85=700; then 700−400=300."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "125 + 225 − 250",
+      "answer": 100,
+      "solution": "First 125+225=350; then 350−250=100."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "780 + 20 − 200",
+      "answer": 600,
+      "solution": "First 780+20=800; then 800−200=600."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "300 + 150 − 75",
+      "answer": 375,
+      "solution": "First 300+150=450; then 450−75=375."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "500 + 200 − 150",
+      "answer": 550,
+      "solution": "First 500+200=700; then 700−150=550."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "600 + 100 − 50",
+      "answer": 650,
+      "solution": "First 600+100=700; then 700−50=650."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "990 + 10 − 500",
+      "answer": 500,
+      "solution": "First 990+10=1000; then 1000−500=500."
     }
   ],
   "summary": "Addition and subtraction have equal priority. Without brackets, calculate from left to right. If brackets are present, calculate the expression inside first.",
   "relatedTopics": [
     "primary-2-subtraction",
     "primary-2-multiplication"
+  ],
+  "rules": [
+    "Practise simple mixed operations as enrichment after single-operation mastery."
   ]
 }

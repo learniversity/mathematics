@@ -33,6 +33,34 @@
         "Ones: 10 − 7 = 3; tens: 9 − 4 = 5; hundreds: 5 − 2 = 3."
       ],
       "answer": "353"
+    },
+    {
+      "question": "387 − 1 − 4",
+      "steps": [
+        "First 387 − 1 = 386; then 386 − 4 = 382."
+      ],
+      "answer": "382"
+    },
+    {
+      "question": "900 − 300 − 200",
+      "steps": [
+        "First 900 − 300 = 600; then 600 − 200 = 400."
+      ],
+      "answer": "400"
+    },
+    {
+      "question": "650 − 125 − 75",
+      "steps": [
+        "First 650 − 125 = 525; then 525 − 75 = 450."
+      ],
+      "answer": "450"
+    },
+    {
+      "question": "1000 − 450 − 150",
+      "steps": [
+        "First 1000 − 450 = 550; then 550 − 150 = 400."
+      ],
+      "answer": "400"
     }
   ],
   "exercises": [
@@ -77,11 +105,99 @@
       "question": "A shop has 725 notebooks and sells 289. How many remain?",
       "answer": 436,
       "solution": "725 − 200 = 525; 525 − 80 = 445; 445 − 9 = 436 notebooks."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "725 − 200 − 89",
+      "answer": 436,
+      "solution": "First 725 − 200 = 525; then 525 − 89 = 436."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "840 − 40 − 300",
+      "answer": 500,
+      "solution": "First 840 − 40 = 800; then 800 − 300 = 500."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "501 − 1 − 200",
+      "answer": 300,
+      "solution": "First 501 − 1 = 500; then 500 − 200 = 300."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "750 − 250 − 125",
+      "answer": 375,
+      "solution": "First 750 − 250 = 500; then 500 − 125 = 375."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "465 − 35 − 30",
+      "answer": 400,
+      "solution": "First 465 − 35 = 430; then 430 − 30 = 400."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "300 − 99 − 1",
+      "answer": 200,
+      "solution": "First 300 − 99 = 201; then 201 − 1 = 200."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "1000 − 999 − 1",
+      "answer": 0,
+      "solution": "First 1000 − 999 = 1; then 1 − 1 = 0."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "820 − 120 − 8",
+      "answer": 692,
+      "solution": "First 820 − 120 = 700; then 700 − 8 = 692."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "440 − 40 − 40",
+      "answer": 360,
+      "solution": "First 440 − 40 = 400; then 400 − 40 = 360."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "932 − 32 − 200",
+      "answer": 700,
+      "solution": "First 932 − 32 = 900; then 900 − 200 = 700."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "805 − 5 − 100",
+      "answer": 700,
+      "solution": "First 805 − 5 = 800; then 800 − 100 = 700."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "600 − 50 − 25",
+      "answer": 525,
+      "solution": "First 600 − 50 = 550; then 550 − 25 = 525."
     }
   ],
   "summary": "Subtraction finds a difference or the quantity remaining. Align place values. If a digit is too small to subtract, regroup from the next place; check by adding the difference back to the subtracted number.",
   "relatedTopics": [
     "primary-2-addition",
     "primary-2-mixed-operations"
+  ],
+  "rules": [
+    "Calculate with two and three numbers, keeping quantities within 1,000.",
+    "Use place-value columns and regroup where necessary."
   ]
 }

@@ -299,6 +299,34 @@
         "376 lies between 300 and 400; the tens digit is 7, so round to 400."
       ],
       "answer": "400"
+    },
+    {
+      "question": "Round 134 to the nearest ten.",
+      "steps": [
+        "Choose the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "130"
+    },
+    {
+      "question": "Round 485 to the nearest ten.",
+      "steps": [
+        "Choose the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "490"
+    },
+    {
+      "question": "Round 705 to the nearest ten.",
+      "steps": [
+        "Choose the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "710"
+    },
+    {
+      "question": "Round 999 to the nearest ten.",
+      "steps": [
+        "Choose the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "1000"
     }
   ],
   "exercises": [
@@ -399,11 +427,98 @@
       "question": "Round 701 to the nearest hundred.",
       "answer": 700,
       "solution": "701 lies between 700 and 800; the tens digit is 0, so round to 700."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "Round 950 to the nearest ten.",
+      "answer": 950,
+      "solution": "Choose the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "Round 49 to the nearest ten.",
+      "answer": 50,
+      "solution": "Choose the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "Round 650 to the nearest ten.",
+      "answer": 650,
+      "solution": "Choose the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "Round 275 to the nearest ten.",
+      "answer": 280,
+      "solution": "Choose the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "Round 149 to the nearest hundred.",
+      "answer": 100,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "Round 351 to the nearest hundred.",
+      "answer": 400,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "Round 449 to the nearest hundred.",
+      "answer": 400,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "Round 550 to the nearest hundred.",
+      "answer": 600,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "Round 849 to the nearest hundred.",
+      "answer": 800,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "Round 951 to the nearest hundred.",
+      "answer": 1000,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "Round 50 to the nearest hundred.",
+      "answer": 100,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "Round 101 to the nearest hundred.",
+      "answer": 100,
+      "solution": "Choose the nearest multiple of one hundred; halfway rounds up."
     }
   ],
   "summary": "Rounding replaces a number with a nearby multiple of ten. If the ones digit is 0–4, round down; if it is 5–9, round up. A number already ending in zero stays unchanged. To round to the nearest hundred, inspect the tens digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "relatedTopics": [
     "primary-2-comparison",
     "primary-2-addition"
+  ],
+  "rules": [
+    "Use a number line to identify the two neighbouring multiples."
   ]
 }

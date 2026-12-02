@@ -109,6 +109,34 @@
         "Hundreds: 3."
       ],
       "answer": "393"
+    },
+    {
+      "question": "125 + 40 + 300",
+      "steps": [
+        "First 125 + 40 = 165; then 165 + 300 = 465."
+      ],
+      "answer": "465"
+    },
+    {
+      "question": "387 + 2 + 4",
+      "steps": [
+        "First 387 + 2 = 389; then 389 + 4 = 393."
+      ],
+      "answer": "393"
+    },
+    {
+      "question": "248 + 175 + 77",
+      "steps": [
+        "First 248 + 175 = 423; then 423 + 77 = 500."
+      ],
+      "answer": "500"
+    },
+    {
+      "question": "90 + 210 + 400",
+      "steps": [
+        "First 90 + 210 = 300; then 300 + 400 = 700."
+      ],
+      "answer": "700"
     }
   ],
   "exercises": [
@@ -153,11 +181,99 @@
       "question": "A library has 248 books and receives 136 more. Total?",
       "answer": 384,
       "solution": "248 + 100 + 30 + 6 = 384 books."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "350 + 250 + 400",
+      "answer": 1000,
+      "solution": "First 350 + 250 = 600; then 600 + 400 = 1000."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "105 + 96 + 209",
+      "answer": 410,
+      "solution": "First 105 + 96 = 201; then 201 + 209 = 410."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "45 + 55 + 600",
+      "answer": 700,
+      "solution": "First 45 + 55 = 100; then 100 + 600 = 700."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "250 + 125 + 375",
+      "answer": 750,
+      "solution": "First 250 + 125 = 375; then 375 + 375 = 750."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "37 + 28 + 19",
+      "answer": 84,
+      "solution": "First 37 + 28 = 65; then 65 + 19 = 84."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "640 + 120 + 85",
+      "answer": 845,
+      "solution": "First 640 + 120 = 760; then 760 + 85 = 845."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "508 + 90 + 2",
+      "answer": 600,
+      "solution": "First 508 + 90 = 598; then 598 + 2 = 600."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "99 + 101 + 200",
+      "answer": 400,
+      "solution": "First 99 + 101 = 200; then 200 + 200 = 400."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "700 + 30 + 8",
+      "answer": 738,
+      "solution": "First 700 + 30 = 730; then 730 + 8 = 738."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "45 + 45 + 45",
+      "answer": 135,
+      "solution": "First 45 + 45 = 90; then 90 + 45 = 135."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "81 + 219 + 300",
+      "answer": 600,
+      "solution": "First 81 + 219 = 300; then 300 + 300 = 600."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "0 + 500 + 500",
+      "answer": 1000,
+      "solution": "First 0 + 500 = 500; then 500 + 500 = 1000."
     }
   ],
   "summary": "Addition combines quantities. Align hundreds, tens and ones in columns. Regroup ten ones as one ten and ten tens as one hundred whenever necessary.",
   "relatedTopics": [
     "primary-2-rounding",
     "primary-2-subtraction"
+  ],
+  "rules": [
+    "Calculate with two and three numbers, keeping quantities within 1,000.",
+    "Use place-value columns and regroup where necessary."
   ]
 }

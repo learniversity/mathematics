@@ -31,6 +31,34 @@
         "Compare hundreds first, then tens."
       ],
       "answer": "304, 340, 430"
+    },
+    {
+      "question": "Write >, < or = : 302 __ 320",
+      "steps": [
+        "Compare 302 and 320 from their highest place value."
+      ],
+      "answer": "<"
+    },
+    {
+      "question": "Write >, < or = : 999 __ 1000",
+      "steps": [
+        "Compare 999 and 1000 from their highest place value."
+      ],
+      "answer": "<"
+    },
+    {
+      "question": "Write >, < or = : 810 __ 801",
+      "steps": [
+        "Compare 810 and 801 from their highest place value."
+      ],
+      "answer": ">"
+    },
+    {
+      "question": "Write >, < or = : 450 __ 450",
+      "steps": [
+        "Compare 450 and 450 from their highest place value."
+      ],
+      "answer": "="
     }
   ],
   "exercises": [
@@ -75,11 +103,98 @@
       "question": "Which is the smallest of 509, 590 and 905?",
       "answer": 509,
       "solution": "509 and 590 have 5 hundreds; 509 has fewer tens. 509 < 590 < 905."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "text",
+      "question": "Write >, < or = : 105 __ 150",
+      "answer": "<",
+      "solution": "Compare 105 and 150 from their highest place value."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "text",
+      "question": "Write >, < or = : 765 __ 756",
+      "answer": ">",
+      "solution": "Compare 765 and 756 from their highest place value."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "text",
+      "question": "Write >, < or = : 680 __ 608",
+      "answer": ">",
+      "solution": "Compare 680 and 608 from their highest place value."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "Write >, < or = : 920 __ 902",
+      "answer": ">",
+      "solution": "Compare 920 and 902 from their highest place value."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "text",
+      "question": "Write >, < or = : 399 __ 400",
+      "answer": "<",
+      "solution": "Compare 399 and 400 from their highest place value."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "Write >, < or = : 0 __ 100",
+      "answer": "<",
+      "solution": "Compare 0 and 100 from their highest place value."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "text",
+      "question": "Write >, < or = : 777 __ 777",
+      "answer": "=",
+      "solution": "Compare 777 and 777 from their highest place value."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "Write >, < or = : 640 __ 604",
+      "answer": ">",
+      "solution": "Compare 640 and 604 from their highest place value."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "text",
+      "question": "Write >, < or = : 289 __ 298",
+      "answer": "<",
+      "solution": "Compare 289 and 298 from their highest place value."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "Write >, < or = : 500 __ 499",
+      "answer": ">",
+      "solution": "Compare 500 and 499 from their highest place value."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "text",
+      "question": "Write >, < or = : 812 __ 821",
+      "answer": "<",
+      "solution": "Compare 812 and 821 from their highest place value."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "text",
+      "question": "Write >, < or = : 993 __ 939",
+      "answer": ">",
+      "solution": "Compare 993 and 939 from their highest place value."
     }
   ],
   "summary": "Compare hundreds first. If they are equal, compare tens; if those are equal, compare ones. Ascending order goes from smallest to largest, and descending order reverses it.",
   "relatedTopics": [
     "primary-2-place-value",
     "primary-2-rounding"
+  ],
+  "rules": [
+    "Order numbers ascending and descending using a number line."
   ]
 }

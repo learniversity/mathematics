@@ -142,6 +142,34 @@
         "700 + 0 + 3 = 703."
       ],
       "answer": "703"
+    },
+    {
+      "question": "What is the value of the hundreds digit in 205?",
+      "steps": [
+        "The hundreds digit counts groups of 100."
+      ],
+      "answer": "200"
+    },
+    {
+      "question": "What is the value of the tens digit in 205?",
+      "steps": [
+        "The tens digit counts groups of ten."
+      ],
+      "answer": "0"
+    },
+    {
+      "question": "What is the value of the hundreds digit in 349?",
+      "steps": [
+        "The hundreds digit counts groups of 100."
+      ],
+      "answer": "300"
+    },
+    {
+      "question": "What is the value of the tens digit in 349?",
+      "steps": [
+        "The tens digit counts groups of ten."
+      ],
+      "answer": "40"
     }
   ],
   "exercises": [
@@ -186,11 +214,113 @@
       "question": "How many tens are represented by the tens digit in 572?",
       "answer": 7,
       "solution": "572 = 500 + 70 + 2; 70 ÷ 10 = 7 tens."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 780?",
+      "answer": 700,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 780?",
+      "answer": 80,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 906?",
+      "answer": 900,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 906?",
+      "answer": 0,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 128?",
+      "answer": 100,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 128?",
+      "answer": 20,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 473?",
+      "answer": 400,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 473?",
+      "answer": 70,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 590?",
+      "answer": 500,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 590?",
+      "answer": 90,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 861?",
+      "answer": 800,
+      "solution": "The hundreds digit counts groups of 100."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "What is the value of the tens digit in 861?",
+      "answer": 60,
+      "solution": "The tens digit counts groups of ten."
+    },
+    {
+      "id": "audit-p2-13",
+      "type": "numeric",
+      "question": "How many hundreds make 1,000?",
+      "answer": 10,
+      "solution": "10 × 100 = 1000."
+    },
+    {
+      "id": "audit-p2-14",
+      "type": "numeric",
+      "question": "Write 700 + 0 + 8 as a numeral.",
+      "answer": 708,
+      "solution": "Combine the place values."
     }
   ],
   "summary": "Place value is the value of a digit determined by its position. In a three-digit number, the positions from left to right are hundreds, tens and ones. A zero holds an empty place.",
   "relatedTopics": [
     "primary-2-numbers",
     "primary-2-comparison"
+  ],
+  "rules": [
+    "Distinguish the place of a digit from its value.",
+    "Expand and regroup numbers; 1,000 is one thousand or ten hundreds."
   ]
 }

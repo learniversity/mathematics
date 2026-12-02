@@ -45,6 +45,34 @@
         "8 groups of 5 = 8 × 5."
       ],
       "answer": "40"
+    },
+    {
+      "question": "1 × 10",
+      "steps": [
+        "1 groups of ten make 10."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "2 × 10",
+      "steps": [
+        "2 groups of ten make 20."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "3 × 10",
+      "steps": [
+        "3 groups of ten make 30."
+      ],
+      "answer": "30"
+    },
+    {
+      "question": "4 × 10",
+      "steps": [
+        "4 groups of ten make 40."
+      ],
+      "answer": "40"
     }
   ],
   "exercises": [
@@ -110,11 +138,127 @@
       "question": "1 × 7",
       "answer": 7,
       "solution": "One group of seven contains 7 objects: 1 × 7 = 7."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "5 × 10",
+      "answer": 50,
+      "solution": "5 groups of ten make 50."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "6 × 10",
+      "answer": 60,
+      "solution": "6 groups of ten make 60."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "7 × 10",
+      "answer": 70,
+      "solution": "7 groups of ten make 70."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "8 × 10",
+      "answer": 80,
+      "solution": "8 groups of ten make 80."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "3 × 7",
+      "answer": 21,
+      "solution": "3 groups of 7 make 21."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "4 × 8",
+      "answer": 32,
+      "solution": "4 groups of 8 make 32."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "6 × 9",
+      "answer": 54,
+      "solution": "6 groups of 9 make 54."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "7 × 8",
+      "answer": 56,
+      "solution": "7 groups of 8 make 56."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "9 × 9",
+      "answer": 81,
+      "solution": "9 groups of 9 make 81."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "5 × 7",
+      "answer": 35,
+      "solution": "5 groups of 7 make 35."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "2 × 6",
+      "answer": 12,
+      "solution": "2 groups of 6 make 12."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "8 × 3",
+      "answer": 24,
+      "solution": "8 groups of 3 make 24."
+    },
+    {
+      "id": "audit-p2-13",
+      "type": "numeric",
+      "question": "9 × 4",
+      "answer": 36,
+      "solution": "9 groups of 4 make 36."
+    },
+    {
+      "id": "audit-p2-14",
+      "type": "numeric",
+      "question": "6 × 7",
+      "answer": 42,
+      "solution": "6 groups of 7 make 42."
+    },
+    {
+      "id": "audit-p2-15",
+      "type": "numeric",
+      "question": "10 × 8",
+      "answer": 80,
+      "solution": "10 groups of 8 make 80."
+    },
+    {
+      "id": "audit-p2-16",
+      "type": "numeric",
+      "question": "6 × ? = 60",
+      "answer": 10,
+      "solution": "Six groups of ten make sixty."
     }
   ],
   "summary": "Multiplication combines equal groups. The factors are the numbers being multiplied, and the product is the result. Tables help us calculate quickly; multiplication can be checked using repeated addition.",
   "relatedTopics": [
     "primary-2-mixed-operations",
     "primary-2-division"
+  ],
+  "rules": [
+    "Practise one-digit multiplication facts and multiplication by ten.",
+    "Changing the order of the factors does not change the product."
   ]
 }

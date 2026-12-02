@@ -38,6 +38,34 @@
         "32 ÷ 8 = 4."
       ],
       "answer": "4"
+    },
+    {
+      "question": "20 ÷ 10",
+      "steps": [
+        "There are 2 groups of ten."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "30 ÷ 10",
+      "steps": [
+        "There are 3 groups of ten."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "40 ÷ 10",
+      "steps": [
+        "There are 4 groups of ten."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "50 ÷ 10",
+      "steps": [
+        "There are 5 groups of ten."
+      ],
+      "answer": "5"
     }
   ],
   "exercises": [
@@ -82,11 +110,134 @@
       "question": "0 ÷ 6",
       "answer": 0,
       "solution": "Sharing zero objects among six groups gives zero in each: 0 ÷ 6 = 0."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "60 ÷ 10",
+      "answer": 6,
+      "solution": "There are 6 groups of ten."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "numeric",
+      "question": "70 ÷ 10",
+      "answer": 7,
+      "solution": "There are 7 groups of ten."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "80 ÷ 10",
+      "answer": 8,
+      "solution": "There are 8 groups of ten."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "numeric",
+      "question": "90 ÷ 10",
+      "answer": 9,
+      "solution": "There are 9 groups of ten."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "42 ÷ 7",
+      "answer": 6,
+      "solution": "6 × 7 = 42."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "numeric",
+      "question": "63 ÷ 9",
+      "answer": 7,
+      "solution": "7 × 9 = 63."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "64 ÷ 8",
+      "answer": 8,
+      "solution": "8 × 8 = 64."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "numeric",
+      "question": "45 ÷ 5",
+      "answer": 9,
+      "solution": "9 × 5 = 45."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "36 ÷ 4",
+      "answer": 9,
+      "solution": "9 × 4 = 36."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "numeric",
+      "question": "81 ÷ 9",
+      "answer": 9,
+      "solution": "9 × 9 = 81."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "24 ÷ 6",
+      "answer": 4,
+      "solution": "4 × 6 = 24."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "54 ÷ 6",
+      "answer": 9,
+      "solution": "9 × 6 = 54."
+    },
+    {
+      "id": "audit-p2-13",
+      "type": "numeric",
+      "question": "35 ÷ 7",
+      "answer": 5,
+      "solution": "5 × 7 = 35."
+    },
+    {
+      "id": "audit-p2-14",
+      "type": "numeric",
+      "question": "28 ÷ 4",
+      "answer": 7,
+      "solution": "7 × 4 = 28."
+    },
+    {
+      "id": "audit-p2-15",
+      "type": "numeric",
+      "question": "18 ÷ 3",
+      "answer": 6,
+      "solution": "6 × 3 = 18."
+    },
+    {
+      "id": "audit-p2-16",
+      "type": "numeric",
+      "question": "49 ÷ 7",
+      "answer": 7,
+      "solution": "7 × 7 = 49."
+    },
+    {
+      "id": "audit-p2-17",
+      "type": "numeric",
+      "question": "? ÷ 10 = 7",
+      "answer": 70,
+      "solution": "7 × 10 = 70."
     }
   ],
   "summary": "Division shares a quantity equally or finds how many groups of a given size can be made. The dividend is divided by the divisor to obtain the quotient. A divisor cannot be zero.",
   "relatedTopics": [
     "primary-2-multiplication",
     "primary-2-remainders"
+  ],
+  "rules": [
+    "Division is the inverse of multiplication; check by multiplying.",
+    "Practise dividing two-digit multiples of ten by ten."
   ]
 }

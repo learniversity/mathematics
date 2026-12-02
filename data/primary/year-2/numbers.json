@@ -137,6 +137,34 @@
         "Subtract one."
       ],
       "answer": "999"
+    },
+    {
+      "question": "Write one hundred and eight in digits.",
+      "steps": [
+        "The numeral is 108."
+      ],
+      "answer": "108"
+    },
+    {
+      "question": "Write 108 in words.",
+      "steps": [
+        "Read hundreds, tens and ones in order."
+      ],
+      "answer": "one hundred and eight"
+    },
+    {
+      "question": "Write two hundred and forty in digits.",
+      "steps": [
+        "The numeral is 240."
+      ],
+      "answer": "240"
+    },
+    {
+      "question": "Write 240 in words.",
+      "steps": [
+        "Read hundreds, tens and ones in order."
+      ],
+      "answer": "two hundred and forty"
     }
   ],
   "exercises": [
@@ -181,10 +209,98 @@
       "question": "How many hundreds make 1,000?",
       "answer": 10,
       "solution": "1,000 ÷ 100 = 10 hundreds."
+    },
+    {
+      "id": "audit-p2-1",
+      "type": "numeric",
+      "question": "Write three hundred and nineteen in digits.",
+      "answer": 319,
+      "solution": "The numeral is 319."
+    },
+    {
+      "id": "audit-p2-2",
+      "type": "text",
+      "question": "Write 319 in words.",
+      "answer": "three hundred and nineteen",
+      "solution": "Read hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p2-3",
+      "type": "numeric",
+      "question": "Write five hundred and seven in digits.",
+      "answer": 507,
+      "solution": "The numeral is 507."
+    },
+    {
+      "id": "audit-p2-4",
+      "type": "text",
+      "question": "Write 507 in words.",
+      "answer": "five hundred and seven",
+      "solution": "Read hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p2-5",
+      "type": "numeric",
+      "question": "Write six hundred and eighty in digits.",
+      "answer": 680,
+      "solution": "The numeral is 680."
+    },
+    {
+      "id": "audit-p2-6",
+      "type": "text",
+      "question": "Write 680 in words.",
+      "answer": "six hundred and eighty",
+      "solution": "Read hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p2-7",
+      "type": "numeric",
+      "question": "Write nine hundred and ninety-nine in digits.",
+      "answer": 999,
+      "solution": "The numeral is 999."
+    },
+    {
+      "id": "audit-p2-8",
+      "type": "text",
+      "question": "Write 999 in words.",
+      "answer": "nine hundred and ninety-nine",
+      "solution": "Read hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p2-9",
+      "type": "numeric",
+      "question": "Write one thousand in digits.",
+      "answer": 1000,
+      "solution": "The numeral is 1000."
+    },
+    {
+      "id": "audit-p2-10",
+      "type": "text",
+      "question": "Write 1000 in words.",
+      "answer": "one thousand",
+      "solution": "Read hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p2-11",
+      "type": "numeric",
+      "question": "What comes after 999?",
+      "answer": 1000,
+      "solution": "999 + 1 = 1000."
+    },
+    {
+      "id": "audit-p2-12",
+      "type": "numeric",
+      "question": "A jar contains about 100 beads. Estimate the number in three similar jars.",
+      "answer": 300,
+      "solution": "Three groups of about 100 make about 300."
     }
   ],
   "summary": "Whole numbers can be represented using digits, words and groups of hundreds, tens and ones. The numbers from 0 to 1,000 include 1,001 different whole numbers.",
   "relatedTopics": [
     "primary-2-place-value"
+  ],
+  "rules": [
+    "Read and write numbers 0 to 1,000 in words and numerals.",
+    "Estimate quantities using a familiar reference group; an estimate is not necessarily exact."
   ]
 }
