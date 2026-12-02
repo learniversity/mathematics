@@ -27,6 +27,34 @@
         "Subtract by columns with regrouping."
       ],
       "answer": "6075"
+    },
+    {
+      "question": "A warehouse has 3870 cartons and sends out 10 then 40. Cartons left?",
+      "steps": [
+        "First 3870 − 10 = 3860. Then 3860 − 40 = 3820."
+      ],
+      "answer": "3820"
+    },
+    {
+      "question": "9000 − 3000 − 2000",
+      "steps": [
+        "First 9000 − 3000 = 6000. Then 6000 − 2000 = 4000."
+      ],
+      "answer": "4000"
+    },
+    {
+      "question": "6500 − 1250 − 750",
+      "steps": [
+        "First 6500 − 1250 = 5250. Then 5250 − 750 = 4500."
+      ],
+      "answer": "4500"
+    },
+    {
+      "question": "A warehouse has 10000 cartons and sends out 4500 then 1500. Cartons left?",
+      "steps": [
+        "First 10000 − 4500 = 5500. Then 5500 − 1500 = 4000."
+      ],
+      "answer": "4000"
     }
   ],
   "exercises": [
@@ -71,11 +99,98 @@
       "question": "A shop has 5,120 items and sells 1,875. Remaining?",
       "answer": 3245,
       "solution": "5,120 − 1,000 − 800 − 70 − 5 = 3,245 items."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "7250 − 2000 − 890",
+      "answer": 4360,
+      "solution": "First 7250 − 2000 = 5250. Then 5250 − 890 = 4360."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "8400 − 400 − 3000",
+      "answer": 5000,
+      "solution": "First 8400 − 400 = 8000. Then 8000 − 3000 = 5000."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "A warehouse has 5010 cartons and sends out 10 then 2000. Cartons left?",
+      "answer": 3000,
+      "solution": "First 5010 − 10 = 5000. Then 5000 − 2000 = 3000."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "7500 − 2500 − 1250",
+      "answer": 3750,
+      "solution": "First 7500 − 2500 = 5000. Then 5000 − 1250 = 3750."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "4650 − 350 − 300",
+      "answer": 4000,
+      "solution": "First 4650 − 350 = 4300. Then 4300 − 300 = 4000."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "A warehouse has 3000 cartons and sends out 990 then 10. Cartons left?",
+      "answer": 2000,
+      "solution": "First 3000 − 990 = 2010. Then 2010 − 10 = 2000."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "10000 − 9990 − 10",
+      "answer": 0,
+      "solution": "First 10000 − 9990 = 10. Then 10 − 10 = 0."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "8200 − 1200 − 80",
+      "answer": 6920,
+      "solution": "First 8200 − 1200 = 7000. Then 7000 − 80 = 6920."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "A warehouse has 4400 cartons and sends out 400 then 400. Cartons left?",
+      "answer": 3600,
+      "solution": "First 4400 − 400 = 4000. Then 4000 − 400 = 3600."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "9320 − 320 − 2000",
+      "answer": 7000,
+      "solution": "First 9320 − 320 = 9000. Then 9000 − 2000 = 7000."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "8050 − 50 − 1000",
+      "answer": 7000,
+      "solution": "First 8050 − 50 = 8000. Then 8000 − 1000 = 7000."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "A warehouse has 6000 cartons and sends out 500 then 250. Cartons left?",
+      "answer": 5250,
+      "solution": "First 6000 − 500 = 5500. Then 5500 − 250 = 5250."
     }
   ],
   "summary": "Subtract corresponding digits from right to left, regrouping from a higher place when necessary. If a place contains zero, regroup across it. Verify by adding the difference to the subtrahend.",
   "relatedTopics": [
     "primary-3-addition",
     "primary-3-multiplication"
+  ],
+  "rules": [
+    "Solve calculations and everyday problems with up to three numbers within 10,000; regroup by place value."
   ]
 }

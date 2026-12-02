@@ -1,6 +1,6 @@
 {
   "id": "primary-3-multiplication",
-  "title": "Multiplying Two- and Three-Digit Numbers",
+  "title": "Multiplication within 10,000",
   "level": "primary-3",
   "category": "Arithmetic",
   "introduction": "Develop Primary 3 skills in multiplying two- and three-digit numbers.",
@@ -105,6 +105,34 @@
         "800 + 120 + 32 = 952."
       ],
       "answer": "952"
+    },
+    {
+      "question": "4 boxes hold 1234 items each. How many items?",
+      "steps": [
+        "1234 × 4 = 4936; multiply the place values and combine."
+      ],
+      "answer": "4936"
+    },
+    {
+      "question": "2005 × 3",
+      "steps": [
+        "2005 × 3 = 6015; multiply the place values and combine."
+      ],
+      "answer": "6015"
+    },
+    {
+      "question": "1450 × 6",
+      "steps": [
+        "1450 × 6 = 8700; multiply the place values and combine."
+      ],
+      "answer": "8700"
+    },
+    {
+      "question": "999 × 10",
+      "steps": [
+        "999 × 10 = 9990; multiply the place values and combine."
+      ],
+      "answer": "9990"
     }
   ],
   "exercises": [
@@ -149,11 +177,127 @@
       "question": "8 boxes each contain 125 pencils. Total?",
       "answer": 1000,
       "solution": "8 × 125 = (8 × 100) + (8 × 20) + (8 × 5) = 800 + 160 + 40 = 1,000 pencils."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "100 boxes hold 74 items each. How many items?",
+      "answer": 7400,
+      "solution": "74 × 100 = 7400; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "8 × 1000",
+      "answer": 8000,
+      "solution": "8 × 1000 = 8000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "10 × 1000",
+      "answer": 10000,
+      "solution": "10 × 1000 = 10000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "2500 × 4",
+      "answer": 10000,
+      "solution": "2500 × 4 = 10000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "9 boxes hold 407 items each. How many items?",
+      "answer": 3663,
+      "solution": "407 × 9 = 3663; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "560 × 7",
+      "answer": 3920,
+      "solution": "560 × 7 = 3920; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "980 × 10",
+      "answer": 9800,
+      "solution": "980 × 10 = 9800; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "95 × 100",
+      "answer": 9500,
+      "solution": "95 × 100 = 9500; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "1000 boxes hold 3 items each. How many items?",
+      "answer": 3000,
+      "solution": "3 × 1000 = 3000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "1250 × 8",
+      "answer": 10000,
+      "solution": "1250 × 8 = 10000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "2222 × 3",
+      "answer": 6666,
+      "solution": "2222 × 3 = 6666; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "9999 × 1",
+      "answer": 9999,
+      "solution": "9999 × 1 = 9999; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "0 boxes hold 1000 items each. How many items?",
+      "answer": 0,
+      "solution": "1000 × 0 = 0; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "405 × 6",
+      "answer": 2430,
+      "solution": "405 × 6 = 2430; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-15",
+      "type": "numeric",
+      "question": "70 × 100",
+      "answer": 7000,
+      "solution": "70 × 100 = 7000; multiply the place values and combine."
+    },
+    {
+      "id": "audit-p3-16",
+      "type": "numeric",
+      "question": "6 × 1000",
+      "answer": 6000,
+      "solution": "6 × 1000 = 6000; multiply the place values and combine."
     }
   ],
   "summary": "Multiply each place value by the one-digit factor, starting with ones. Regroup as needed. The distributive property explains why multiplying expanded parts and adding the products gives the same result.",
   "relatedTopics": [
     "primary-3-subtraction",
     "primary-3-division"
+  ],
+  "rules": [
+    "Multiply numbers with up to four digits by a one-digit number, 10, 100 or 1000, with products up to 10,000.",
+    "Multiplying by 10, 100 or 1000 moves each digit one, two or three places to the left."
   ]
 }

@@ -190,6 +190,34 @@
         "6789 lies between 6000 and 7000; the hundreds digit is 7, so round to 7000."
       ],
       "answer": "7000"
+    },
+    {
+      "question": "Round 1354 to the nearest ten.",
+      "steps": [
+        "Find the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "1350"
+    },
+    {
+      "question": "Round 4855 to the nearest ten.",
+      "steps": [
+        "Find the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "4860"
+    },
+    {
+      "question": "Round 7005 to the nearest ten.",
+      "steps": [
+        "Find the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "7010"
+    },
+    {
+      "question": "Round 9999 to the nearest ten.",
+      "steps": [
+        "Find the nearest multiple of ten; halfway rounds up."
+      ],
+      "answer": "10000"
     }
   ],
   "exercises": [
@@ -290,11 +318,98 @@
       "question": "Round 8,001 to the nearest thousand.",
       "answer": 8000,
       "solution": "8001 lies between 8000 and 9000; the hundreds digit is 0, so round to 8000."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Round 9500 to the nearest ten.",
+      "answer": 9500,
+      "solution": "Find the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "Round 649 to the nearest ten.",
+      "answer": 650,
+      "solution": "Find the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Round 6500 to the nearest ten.",
+      "answer": 6500,
+      "solution": "Find the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "Round 2750 to the nearest ten.",
+      "answer": 2750,
+      "solution": "Find the nearest multiple of ten; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "Round 1499 to the nearest thousand.",
+      "answer": 1000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "Round 3510 to the nearest thousand.",
+      "answer": 4000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "Round 4499 to the nearest thousand.",
+      "answer": 4000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "Round 5500 to the nearest thousand.",
+      "answer": 6000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "Round 8490 to the nearest thousand.",
+      "answer": 8000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "Round 9510 to the nearest thousand.",
+      "answer": 10000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "Round 500 to the nearest thousand.",
+      "answer": 1000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "Round 1010 to the nearest thousand.",
+      "answer": 1000,
+      "solution": "Find the nearest multiple of 1000; halfway rounds up."
     }
   ],
   "summary": "To round to the nearest ten, inspect the ones digit. To round to the nearest hundred, inspect the tens digit. Digits 0–4 round down and 5–9 round up; replace lower places with zeros. To round to the nearest thousand, inspect the hundreds digit. If it is 0–4, round down; if it is 5–9, round up. Replace all lower digits with zeros. Exact multiples stay unchanged.",
   "relatedTopics": [
     "primary-3-comparison",
     "primary-3-addition"
+  ],
+  "rules": [
+    "Use a number line and the two neighbouring multiples to justify rounding."
   ]
 }

@@ -564,13 +564,13 @@
     {
       "id": "primary-3-multiplication",
       "level": "primary-3",
-      "title": "Multiplying Two- and Three-Digit Numbers",
+      "title": "Multiplication within 10,000",
       "path": "data/primary/year-3/multiplication.json"
     },
     {
       "id": "primary-3-division",
       "level": "primary-3",
-      "title": "Long Division by One Digit",
+      "title": "Division within 10,000",
       "path": "data/primary/year-3/division.json"
     },
     {

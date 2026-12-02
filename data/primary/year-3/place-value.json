@@ -170,6 +170,34 @@
         "9,000 + 60 + 2."
       ],
       "answer": "9062"
+    },
+    {
+      "question": "What is the value of the thousands digit in 2057?",
+      "steps": [
+        "Multiply the thousands digit by 1000."
+      ],
+      "answer": "2000"
+    },
+    {
+      "question": "What is the value of the hundreds digit in 2057?",
+      "steps": [
+        "Multiply the hundreds digit by 100."
+      ],
+      "answer": "0"
+    },
+    {
+      "question": "What is the value of the thousands digit in 3490?",
+      "steps": [
+        "Multiply the thousands digit by 1000."
+      ],
+      "answer": "3000"
+    },
+    {
+      "question": "What is the value of the hundreds digit in 3490?",
+      "steps": [
+        "Multiply the hundreds digit by 100."
+      ],
+      "answer": "400"
     }
   ],
   "exercises": [
@@ -214,11 +242,112 @@
       "question": "What is the value of the 2 in 9,024?",
       "answer": 20,
       "solution": "2 × 10 = 20."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 7806?",
+      "answer": 7000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 7806?",
+      "answer": 800,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 9061?",
+      "answer": 9000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 9061?",
+      "answer": 0,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 1284?",
+      "answer": 1000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 1284?",
+      "answer": 200,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 4739?",
+      "answer": 4000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 4739?",
+      "answer": 700,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 5902?",
+      "answer": 5000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 5902?",
+      "answer": 900,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "What is the value of the thousands digit in 8613?",
+      "answer": 8000,
+      "solution": "Multiply the thousands digit by 1000."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "What is the value of the hundreds digit in 8613?",
+      "answer": 600,
+      "solution": "Multiply the hundreds digit by 100."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "text",
+      "question": "What is the place value of 1 in 10000?",
+      "answer": "ten thousands",
+      "solution": "The digit represents one group of ten thousand."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "Write 7000 + 400 + 8 as a numeral.",
+      "answer": 7408,
+      "solution": "Add the place values."
     }
   ],
   "summary": "The value of each digit is its digit multiplied by its place. In 7,254 the places are thousands, hundreds, tens and ones. A zero holds a place without adding value.",
   "relatedTopics": [
     "primary-3-numbers",
     "primary-3-comparison"
+  ],
+  "rules": [
+    "Distinguish digit value from place value; partition numbers including zero placeholders."
   ]
 }

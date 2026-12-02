@@ -1,6 +1,6 @@
 {
   "id": "primary-3-division",
-  "title": "Long Division by One Digit",
+  "title": "Division within 10,000",
   "level": "primary-3",
   "category": "Arithmetic",
   "introduction": "Develop Primary 3 skills in long division by one digit.",
@@ -135,6 +135,34 @@
         "5 ÷ 4 = 1 remainder 1."
       ],
       "answer": "211 remainder 1"
+    },
+    {
+      "question": "8640 items are packed into 8 equal groups. How many per group?",
+      "steps": [
+        "1080 × 8 = 8640, so the quotient is 1080."
+      ],
+      "answer": "1080"
+    },
+    {
+      "question": "7350 ÷ 7",
+      "steps": [
+        "1050 × 7 = 7350, so the quotient is 1050."
+      ],
+      "answer": "1050"
+    },
+    {
+      "question": "9990 ÷ 10",
+      "steps": [
+        "999 × 10 = 9990, so the quotient is 999."
+      ],
+      "answer": "999"
+    },
+    {
+      "question": "8400 ÷ 100",
+      "steps": [
+        "84 × 100 = 8400, so the quotient is 84."
+      ],
+      "answer": "84"
     }
   ],
   "exercises": [
@@ -179,11 +207,141 @@
       "question": "Remainder of 763 ÷ 5?",
       "answer": 3,
       "solution": "5 × 152 = 760; 763 − 760 = 3."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "9000 items are packed into 1000 equal groups. How many per group?",
+      "answer": 9,
+      "solution": "9 × 1000 = 9000, so the quotient is 9."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "10000 ÷ 1000",
+      "answer": 10,
+      "solution": "10 × 1000 = 10000, so the quotient is 10."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "4500 ÷ 5",
+      "answer": 900,
+      "solution": "900 × 5 = 4500, so the quotient is 900."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "7200 ÷ 9",
+      "answer": 800,
+      "solution": "800 × 9 = 7200, so the quotient is 800."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "6300 items are packed into 7 equal groups. How many per group?",
+      "answer": 900,
+      "solution": "900 × 7 = 6300, so the quotient is 900."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "8000 ÷ 100",
+      "answer": 80,
+      "solution": "80 × 100 = 8000, so the quotient is 80."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "4500 ÷ 10",
+      "answer": 450,
+      "solution": "450 × 10 = 4500, so the quotient is 450."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "6000 ÷ 1000",
+      "answer": 6,
+      "solution": "6 × 1000 = 6000, so the quotient is 6."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "2340 items are packed into 3 equal groups. How many per group?",
+      "answer": 780,
+      "solution": "780 × 3 = 2340, so the quotient is 780."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "10000 ÷ 10",
+      "answer": 1000,
+      "solution": "1000 × 10 = 10000, so the quotient is 1000."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "10000 ÷ 100",
+      "answer": 100,
+      "solution": "100 × 100 = 10000, so the quotient is 100."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "9600 ÷ 8",
+      "answer": 1200,
+      "solution": "1200 × 8 = 9600, so the quotient is 1200."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "9400 items are packed into 4 equal groups. How many per group?",
+      "answer": 2350,
+      "solution": "2350 × 4 = 9400, so the quotient is 2350."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "5555 ÷ 5",
+      "answer": 1111,
+      "solution": "1111 × 5 = 5555, so the quotient is 1111."
+    },
+    {
+      "id": "audit-p3-15",
+      "type": "numeric",
+      "question": "9999 ÷ 9",
+      "answer": 1111,
+      "solution": "1111 × 9 = 9999, so the quotient is 1111."
+    },
+    {
+      "id": "audit-p3-16",
+      "type": "numeric",
+      "question": "4320 ÷ 6",
+      "answer": 720,
+      "solution": "720 × 6 = 4320, so the quotient is 720."
+    },
+    {
+      "id": "audit-p3-17",
+      "type": "numeric",
+      "question": "What is the remainder of 9876 ÷ 100?",
+      "answer": 76,
+      "solution": "9876 = 98 × 100 + 76."
+    },
+    {
+      "id": "audit-p3-18",
+      "type": "numeric",
+      "question": "What is the remainder of 8765 ÷ 1000?",
+      "answer": 765,
+      "solution": "8765 = 8 × 1000 + 765."
     }
   ],
   "summary": "Long division divides place values from left to right. Divide, multiply, subtract, then bring down the next digit. The final remainder is smaller than the positive divisor.",
   "relatedTopics": [
     "primary-3-multiplication",
     "primary-4-order-of-operations"
+  ],
+  "rules": [
+    "Divide numbers up to four digits by a one-digit number, 10, 100 and 1000; identify quotient and remainder.",
+    "Check that divisor × quotient + remainder equals the dividend."
   ]
 }

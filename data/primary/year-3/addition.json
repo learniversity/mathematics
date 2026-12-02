@@ -108,6 +108,34 @@
         "4,009 + 900 + 80 + 6."
       ],
       "answer": "4995"
+    },
+    {
+      "question": "Three warehouses store 1250, 400 and 3000 cartons. Total cartons?",
+      "steps": [
+        "First 1250 + 400 = 1650. Then 1650 + 3000 = 4650."
+      ],
+      "answer": "4650"
+    },
+    {
+      "question": "3870 + 20 + 40",
+      "steps": [
+        "First 3870 + 20 = 3890. Then 3890 + 40 = 3930."
+      ],
+      "answer": "3930"
+    },
+    {
+      "question": "2480 + 1750 + 770",
+      "steps": [
+        "First 2480 + 1750 = 4230. Then 4230 + 770 = 5000."
+      ],
+      "answer": "5000"
+    },
+    {
+      "question": "Three warehouses store 900, 2100 and 4000 cartons. Total cartons?",
+      "steps": [
+        "First 900 + 2100 = 3000. Then 3000 + 4000 = 7000."
+      ],
+      "answer": "7000"
     }
   ],
   "exercises": [
@@ -152,11 +180,98 @@
       "question": "A library has 3,258 books and receives 1,467. Total?",
       "answer": 4725,
       "solution": "3,258 + 1,000 + 400 + 60 + 7 = 4,725 books."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "3500 + 2500 + 4000",
+      "answer": 10000,
+      "solution": "First 3500 + 2500 = 6000. Then 6000 + 4000 = 10000."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "1050 + 960 + 2090",
+      "answer": 4100,
+      "solution": "First 1050 + 960 = 2010. Then 2010 + 2090 = 4100."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Three warehouses store 450, 550 and 6000 cartons. Total cartons?",
+      "answer": 7000,
+      "solution": "First 450 + 550 = 1000. Then 1000 + 6000 = 7000."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "2500 + 1250 + 3750",
+      "answer": 7500,
+      "solution": "First 2500 + 1250 = 3750. Then 3750 + 3750 = 7500."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "370 + 280 + 190",
+      "answer": 840,
+      "solution": "First 370 + 280 = 650. Then 650 + 190 = 840."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "Three warehouses store 6400, 1200 and 850 cartons. Total cartons?",
+      "answer": 8450,
+      "solution": "First 6400 + 1200 = 7600. Then 7600 + 850 = 8450."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "5080 + 900 + 20",
+      "answer": 6000,
+      "solution": "First 5080 + 900 = 5980. Then 5980 + 20 = 6000."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "990 + 1010 + 2000",
+      "answer": 4000,
+      "solution": "First 990 + 1010 = 2000. Then 2000 + 2000 = 4000."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "Three warehouses store 7000, 300 and 80 cartons. Total cartons?",
+      "answer": 7380,
+      "solution": "First 7000 + 300 = 7300. Then 7300 + 80 = 7380."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "450 + 450 + 450",
+      "answer": 1350,
+      "solution": "First 450 + 450 = 900. Then 900 + 450 = 1350."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "810 + 2190 + 3000",
+      "answer": 6000,
+      "solution": "First 810 + 2190 = 3000. Then 3000 + 3000 = 6000."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "Three warehouses store 0, 5000 and 5000 cartons. Total cartons?",
+      "answer": 10000,
+      "solution": "First 0 + 5000 = 5000. Then 5000 + 5000 = 10000."
     }
   ],
   "summary": "Add corresponding place values from right to left. Regroup whenever a column total reaches ten. Use estimation to check whether an answer is reasonable.",
   "relatedTopics": [
     "primary-3-rounding",
     "primary-3-subtraction"
+  ],
+  "rules": [
+    "Solve calculations and everyday problems with up to three numbers within 10,000; regroup by place value."
   ]
 }

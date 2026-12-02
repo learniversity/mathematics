@@ -22,6 +22,34 @@
         "Compare hundreds and then tens."
       ],
       "answer": "4,012, 4,120, 4,201"
+    },
+    {
+      "question": "Insert >, < or = : 3020 __ 3200",
+      "steps": [
+        "Compare from the highest place value."
+      ],
+      "answer": "<"
+    },
+    {
+      "question": "Insert >, < or = : 9999 __ 10000",
+      "steps": [
+        "Compare from the highest place value."
+      ],
+      "answer": "<"
+    },
+    {
+      "question": "Insert >, < or = : 8100 __ 8010",
+      "steps": [
+        "Compare from the highest place value."
+      ],
+      "answer": ">"
+    },
+    {
+      "question": "Insert >, < or = : 4500 __ 4500",
+      "steps": [
+        "Compare from the highest place value."
+      ],
+      "answer": "="
     }
   ],
   "exercises": [
@@ -66,11 +94,98 @@
       "question": "Smallest of 7,502, 7,205, 7,520?",
       "answer": 7205,
       "solution": "All have 7 thousands; 7,205 has only 2 hundreds while the others have 5. 7,205 < 7,502 < 7,520."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "text",
+      "question": "Insert >, < or = : 1050 __ 1500",
+      "answer": "<",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "text",
+      "question": "Insert >, < or = : 7650 __ 7560",
+      "answer": ">",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "text",
+      "question": "Insert >, < or = : 6800 __ 6080",
+      "answer": ">",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "text",
+      "question": "Insert >, < or = : 9200 __ 9020",
+      "answer": ">",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "text",
+      "question": "Insert >, < or = : 3999 __ 4000",
+      "answer": "<",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "text",
+      "question": "Insert >, < or = : 0 __ 1000",
+      "answer": "<",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "text",
+      "question": "Insert >, < or = : 7777 __ 7777",
+      "answer": "=",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Insert >, < or = : 6400 __ 6040",
+      "answer": ">",
+      "solution": "Compare from the highest place value."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "text",
+      "question": "Arrange 7002, 7200, 7020 in ascending order. Separate numbers with commas.",
+      "answer": "7002, 7020, 7200",
+      "solution": "Compare place values from left to right."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "text",
+      "question": "Arrange 4100, 4010, 4001 in ascending order. Separate numbers with commas.",
+      "answer": "4001, 4010, 4100",
+      "solution": "Compare place values from left to right."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "text",
+      "question": "Arrange 9999, 9909, 9099 in ascending order. Separate numbers with commas.",
+      "answer": "9099, 9909, 9999",
+      "solution": "Compare place values from left to right."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "text",
+      "question": "Arrange 1010, 1001, 1100 in ascending order. Separate numbers with commas.",
+      "answer": "1001, 1010, 1100",
+      "solution": "Compare place values from left to right."
     }
   ],
   "summary": "Compare digits starting from the highest place value. At the first different digit, the larger digit identifies the larger number. Ascending means smallest to largest; descending means largest to smallest.",
   "relatedTopics": [
     "primary-3-place-value",
     "primary-3-rounding"
+  ],
+  "rules": [
+    "Order up to six numbers, both ascending and descending."
   ]
 }

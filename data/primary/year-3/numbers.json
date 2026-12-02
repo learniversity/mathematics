@@ -170,6 +170,34 @@
         "Add one to reach the next ten-thousand."
       ],
       "answer": "10000"
+    },
+    {
+      "question": "Write one thousand and eight in digits.",
+      "steps": [
+        "The numeral is 1008."
+      ],
+      "answer": "1008"
+    },
+    {
+      "question": "Write 1008 in words.",
+      "steps": [
+        "Read the thousands, hundreds, tens and ones in order."
+      ],
+      "answer": "one thousand and eight"
+    },
+    {
+      "question": "Write two thousand four hundred in digits.",
+      "steps": [
+        "The numeral is 2400."
+      ],
+      "answer": "2400"
+    },
+    {
+      "question": "Write 2400 in words.",
+      "steps": [
+        "Read the thousands, hundreds, tens and ones in order."
+      ],
+      "answer": "two thousand four hundred"
     }
   ],
   "exercises": [
@@ -214,10 +242,98 @@
       "question": "Write four thousand two hundred and nine in digits.",
       "answer": 4209,
       "solution": "4,000 + 200 + 0 + 9 = 4,209."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "Write three thousand nine hundred and seventeen in digits.",
+      "answer": 3917,
+      "solution": "The numeral is 3917."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "text",
+      "question": "Write 3917 in words.",
+      "answer": "three thousand nine hundred and seventeen",
+      "solution": "Read the thousands, hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "Write five thousand and seventy in digits.",
+      "answer": 5070,
+      "solution": "The numeral is 5070."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "text",
+      "question": "Write 5070 in words.",
+      "answer": "five thousand and seventy",
+      "solution": "Read the thousands, hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "Write six thousand eight hundred and one in digits.",
+      "answer": 6801,
+      "solution": "The numeral is 6801."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "text",
+      "question": "Write 6801 in words.",
+      "answer": "six thousand eight hundred and one",
+      "solution": "Read the thousands, hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "Write nine thousand nine hundred and ninety-nine in digits.",
+      "answer": 9999,
+      "solution": "The numeral is 9999."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "text",
+      "question": "Write 9999 in words.",
+      "answer": "nine thousand nine hundred and ninety-nine",
+      "solution": "Read the thousands, hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "Write ten thousand in digits.",
+      "answer": 10000,
+      "solution": "The numeral is 10000."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "text",
+      "question": "Write 10000 in words.",
+      "answer": "ten thousand",
+      "solution": "Read the thousands, hundreds, tens and ones in order."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "One box contains about 1000 beads. Estimate the number in four similar boxes.",
+      "answer": 4000,
+      "solution": "Four groups of about 1000 make about 4000."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "A shelf holds about 200 books. Estimate the number on five similar shelves.",
+      "answer": 1000,
+      "solution": "Five groups of about 200 make about 1000."
     }
   ],
   "summary": "Four-digit numbers have thousands, hundreds, tens and ones. The digit 1 in 10,000 represents one ten-thousand. Read numbers from their largest place value to their smallest.",
   "relatedTopics": [
     "primary-3-place-value"
+  ],
+  "rules": [
+    "Read, write and represent whole numbers through 10,000.",
+    "Estimate using a known reference quantity."
   ]
 }

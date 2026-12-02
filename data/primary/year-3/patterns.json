@@ -21,6 +21,34 @@
         "92 − 8."
       ],
       "answer": "84"
+    },
+    {
+      "question": "1000, 1001, 1002, ?",
+      "steps": [
+        "Add 1 each time."
+      ],
+      "answer": "1003"
+    },
+    {
+      "question": "9000, 8999, 8998, ?",
+      "steps": [
+        "Subtract 1 each time."
+      ],
+      "answer": "8997"
+    },
+    {
+      "question": "1100, 1102, 1104, ?",
+      "steps": [
+        "Add 2 each time."
+      ],
+      "answer": "1106"
+    },
+    {
+      "question": "8900, 8898, 8896, ?",
+      "steps": [
+        "Subtract 2 each time."
+      ],
+      "answer": "8894"
     }
   ],
   "exercises": [
@@ -65,11 +93,112 @@
       "question": "? + 35 = 100",
       "answer": 65,
       "solution": "100 − 35 = 65; check: 65 + 35 = 100."
+    },
+    {
+      "id": "audit-p3-1",
+      "type": "numeric",
+      "question": "1200, 1205, 1210, ?",
+      "answer": 1215,
+      "solution": "Add 5 each time."
+    },
+    {
+      "id": "audit-p3-2",
+      "type": "numeric",
+      "question": "8800, 8795, 8790, ?",
+      "answer": 8785,
+      "solution": "Subtract 5 each time."
+    },
+    {
+      "id": "audit-p3-3",
+      "type": "numeric",
+      "question": "1300, 1310, 1320, ?",
+      "answer": 1330,
+      "solution": "Add 10 each time."
+    },
+    {
+      "id": "audit-p3-4",
+      "type": "numeric",
+      "question": "8700, 8690, 8680, ?",
+      "answer": 8670,
+      "solution": "Subtract 10 each time."
+    },
+    {
+      "id": "audit-p3-5",
+      "type": "numeric",
+      "question": "1400, 1500, 1600, ?",
+      "answer": 1700,
+      "solution": "Add 100 each time."
+    },
+    {
+      "id": "audit-p3-6",
+      "type": "numeric",
+      "question": "8600, 8500, 8400, ?",
+      "answer": 8300,
+      "solution": "Subtract 100 each time."
+    },
+    {
+      "id": "audit-p3-7",
+      "type": "numeric",
+      "question": "1500, 2500, 3500, ?",
+      "answer": 4500,
+      "solution": "Add 1000 each time."
+    },
+    {
+      "id": "audit-p3-8",
+      "type": "numeric",
+      "question": "8500, 7500, 6500, ?",
+      "answer": 5500,
+      "solution": "Subtract 1000 each time."
+    },
+    {
+      "id": "audit-p3-9",
+      "type": "numeric",
+      "question": "3500, ?, 3510, 3515",
+      "answer": 3505,
+      "solution": "Each term changes by 5."
+    },
+    {
+      "id": "audit-p3-10",
+      "type": "numeric",
+      "question": "6000, ?, 5980, 5970",
+      "answer": 5990,
+      "solution": "Each term changes by -10."
+    },
+    {
+      "id": "audit-p3-11",
+      "type": "numeric",
+      "question": "2900, ?, 2904, 2906",
+      "answer": 2902,
+      "solution": "Each term changes by 2."
+    },
+    {
+      "id": "audit-p3-12",
+      "type": "numeric",
+      "question": "3001, ?, 3003, 3004",
+      "answer": 3002,
+      "solution": "Each term changes by 1."
+    },
+    {
+      "id": "audit-p3-13",
+      "type": "numeric",
+      "question": "7000, ?, 6800, 6700",
+      "answer": 6900,
+      "solution": "Each term changes by -100."
+    },
+    {
+      "id": "audit-p3-14",
+      "type": "numeric",
+      "question": "8888, ?, 8884, 8882",
+      "answer": 8886,
+      "solution": "Each term changes by -2."
     }
   ],
   "summary": "A sequence follows an ordering rule. Rules may involve repeated addition, subtraction, multiplication or alternating steps. Use the stated rule or a simple consistent rule to find missing terms.",
   "relatedTopics": [
     "primary-3-data-handling",
     "primary-3-word-problems"
+  ],
+  "rules": [
+    "Complete ascending and descending number sequences up to 10,000, including steps of 1, 2, 5, 10, 100 and 1000."
   ]
 }
