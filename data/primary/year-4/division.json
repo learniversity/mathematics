@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through long division by two-digit numbers.",
-  "definition": "Estimate how many times the divisor fits into the leading digits. Multiply, subtract and bring down the next digit. Continue until all digits have been used. The remainder must be smaller than the divisor.",
+  "definition": "Estimate how many times the divisor fits into the leading digits. Multiply, subtract and bring down the next digit. Continue until all digits have been used. The remainder must be smaller than the divisor. Divide whole numbers within 100,000 by one- or two-digit divisors, 100 or 1,000. Check using divisor × quotient + remainder = dividend.",
   "visuals": [],
   "formulas": [
     {
@@ -29,6 +29,27 @@
         "1,250 − 1,224 = 26."
       ],
       "answer": "34 remainder 26"
+    },
+    {
+      "question": "98,760 ÷ 8",
+      "steps": [
+        "12,345 × 8 = 98,760."
+      ],
+      "answer": "12345"
+    },
+    {
+      "question": "87,600 ÷ 100",
+      "steps": [
+        "876 × 100 = 87,600."
+      ],
+      "answer": "876"
+    },
+    {
+      "question": "73,000 ÷ 1,000",
+      "steps": [
+        "73 × 1,000 = 73,000."
+      ],
+      "answer": "73"
     }
   ],
   "exercises": [
@@ -73,9 +94,51 @@
       "question": "Remainder of 765 ÷ 22?",
       "answer": 17,
       "solution": "22 × 34 = 748; 765 − 748 = 17."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "98,760 ÷ 8",
+      "answer": 12345,
+      "solution": "12,345 × 8 = 98,760."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "87,600 ÷ 100",
+      "answer": 876,
+      "solution": "876 × 100 = 87,600."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "73,000 ÷ 1,000",
+      "answer": 73,
+      "solution": "73 × 1,000 = 73,000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "96,000 ÷ 24",
+      "answer": 4000,
+      "solution": "24 × 4,000 = 96,000."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Quotient of 45,678 ÷ 100?",
+      "answer": 456,
+      "solution": "100 × 456 = 45,600."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Remainder of 45,678 ÷ 100?",
+      "answer": 78,
+      "solution": "45,678 − 45,600 = 78."
     }
   ],
-  "summary": "Estimate how many times the divisor fits into the leading digits. Multiply, subtract and bring down the next digit. Continue until all digits have been used. The remainder must be smaller than the divisor.",
+  "summary": "Estimate how many times the divisor fits into the leading digits. Multiply, subtract and bring down the next digit. Continue until all digits have been used. The remainder must be smaller than the divisor. Divide whole numbers within 100,000 by one- or two-digit divisors, 100 or 1,000. Check using divisor × quotient + remainder = dividend.",
   "relatedTopics": [
     "primary-4-multiplication",
     "primary-4-operations-estimation"
