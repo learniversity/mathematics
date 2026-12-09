@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through comparing, ordering and rounding.",
-  "definition": "Compare whole numbers from the highest place down. To round to a given place, inspect the digit immediately to its right: 0–4 stays at the lower multiple, 5–9 goes to the next multiple. Replace lower digits with zero.",
+  "definition": "Compare whole numbers from the highest place down. To round to a given place, inspect the digit immediately to its right: 0–4 stays at the lower multiple, 5–9 goes to the next multiple. Replace lower digits with zero. Order numbers by comparing their digits from the largest place. A number rounded to the nearest ten thousand represents a range; for example, 65,000 through 74,999 round to 70,000.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -23,6 +23,27 @@
         "The tens digits are 0 and 5."
       ],
       "answer": "63,805 < 63,850"
+    },
+    {
+      "question": "Round 64,999 to the nearest ten thousand.",
+      "steps": [
+        "The thousands digit is 4."
+      ],
+      "answer": "60000"
+    },
+    {
+      "question": "Round 65,000 to the nearest ten thousand.",
+      "steps": [
+        "The thousands digit is 5."
+      ],
+      "answer": "70000"
+    },
+    {
+      "question": "Smallest whole number rounding to 80,000 to the nearest ten thousand?",
+      "steps": [
+        "80,000 − 5,000 = 75,000."
+      ],
+      "answer": "75000"
     }
   ],
   "exercises": [
@@ -67,9 +88,51 @@
       "question": "Insert >, < or = : 70,099 __ 70,900",
       "answer": "<",
       "solution": "The hundreds digits are 0 and 9; 70,099 < 70,900."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Round 64,999 to the nearest ten thousand.",
+      "answer": 60000,
+      "solution": "The thousands digit is 4."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Round 65,000 to the nearest ten thousand.",
+      "answer": 70000,
+      "solution": "The thousands digit is 5."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Smallest whole number rounding to 80,000 to the nearest ten thousand?",
+      "answer": 75000,
+      "solution": "80,000 − 5,000 = 75,000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Largest whole number rounding to 80,000 to the nearest ten thousand?",
+      "answer": 84999,
+      "solution": "85,000 rounds to 90,000, so subtract 1."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Smallest of 51,204, 51,024 and 50,999?",
+      "answer": 50999,
+      "solution": "50 thousands is fewer than 51 thousands."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Largest of 99,090, 99,900 and 99,009?",
+      "answer": 99900,
+      "solution": "Compare the hundreds digits."
     }
   ],
-  "summary": "Compare whole numbers from the highest place down. To round to a given place, inspect the digit immediately to its right: 0–4 stays at the lower multiple, 5–9 goes to the next multiple. Replace lower digits with zero.",
+  "summary": "Compare whole numbers from the highest place down. To round to a given place, inspect the digit immediately to its right: 0–4 stays at the lower multiple, 5–9 goes to the next multiple. Replace lower digits with zero. Order numbers by comparing their digits from the largest place. A number rounded to the nearest ten thousand represents a range; for example, 65,000 through 74,999 round to 70,000.",
   "relatedTopics": [
     "primary-4-numbers",
     "primary-4-addition-subtraction"
