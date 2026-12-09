@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through addition and subtraction within 100,000.",
-  "definition": "Align digits by place value. Addition regroups when a column reaches ten; subtraction regroups from higher places when required. Estimate first and check the final answer using the inverse operation.",
+  "definition": "Align digits by place value. Addition regroups when a column reaches ten; subtraction regroups from higher places when required. Estimate first and check the final answer using the inverse operation. Add up to four numbers, with a total no greater than 100,000. Subtract two numbers from a starting amount by subtracting each in turn. An unknown can be represented by a letter: x + 28 = 73 means x = 73 − 28. Check by substitution.",
   "visuals": [],
   "formulas": [
     {
@@ -27,6 +27,27 @@
         "Subtract each column."
       ],
       "answer": "41245"
+    },
+    {
+      "question": "12,500 + 6,750 + 21,250 + 9,500",
+      "steps": [
+        "12,500 + 6,750 = 19,250; + 21,250 = 40,500; + 9,500 = 50,000."
+      ],
+      "answer": "50000"
+    },
+    {
+      "question": "25,000 + 32,000 + 18,000 + 25,000",
+      "steps": [
+        "57,000 + 18,000 + 25,000 = 100,000."
+      ],
+      "answer": "100000"
+    },
+    {
+      "question": "90,000 − 25,600 − 14,400",
+      "steps": [
+        "90,000 − 25,600 = 64,400; − 14,400 = 50,000."
+      ],
+      "answer": "50000"
     }
   ],
   "exercises": [
@@ -71,9 +92,58 @@
       "question": "A warehouse holds 75,000 items and ships 18,650. Remaining?",
       "answer": 56350,
       "solution": "75,000 − 18,000 − 650 = 56,350 items."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "12,500 + 6,750 + 21,250 + 9,500",
+      "answer": 50000,
+      "solution": "12,500 + 6,750 = 19,250; + 21,250 = 40,500; + 9,500 = 50,000."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "25,000 + 32,000 + 18,000 + 25,000",
+      "answer": 100000,
+      "solution": "57,000 + 18,000 + 25,000 = 100,000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "90,000 − 25,600 − 14,400",
+      "answer": 50000,
+      "solution": "90,000 − 25,600 = 64,400; − 14,400 = 50,000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "x + 28 = 73. Find x.",
+      "answer": 45,
+      "solution": "73 − 28 = 45."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "86 − y = 39. Find y.",
+      "answer": 47,
+      "solution": "86 − 39 = 47."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "p − 26 = 51. Find p.",
+      "answer": 77,
+      "solution": "51 + 26 = 77."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Aisha had some stickers, received 24 and now has 68. How many did she have?",
+      "answer": 44,
+      "solution": "Let x + 24 = 68. Then x = 68 − 24 = 44."
     }
   ],
-  "summary": "Align digits by place value. Addition regroups when a column reaches ten; subtraction regroups from higher places when required. Estimate first and check the final answer using the inverse operation.",
+  "summary": "Align digits by place value. Addition regroups when a column reaches ten; subtraction regroups from higher places when required. Estimate first and check the final answer using the inverse operation. Add up to four numbers, with a total no greater than 100,000. Subtract two numbers from a starting amount by subtracting each in turn. An unknown can be represented by a letter: x + 28 = 73 means x = 73 − 28. Check by substitution.",
   "relatedTopics": [
     "primary-4-comparison-rounding",
     "primary-4-multiplication"
