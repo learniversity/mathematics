@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through multiplication by two-digit numbers.",
-  "definition": "Multiply by each place of the multiplier, then add the partial products. The tens digit represents tens, so its partial product is multiplied by ten.",
+  "definition": "Multiply by each place of the multiplier, then add the partial products. The tens digit represents tens, so its partial product is multiplied by ten. Multiplication includes one- or two-digit multipliers and multiplication by 100 or 1,000, with products within 100,000. For whole numbers, multiplying by 100 shifts digits two places left; multiplying by 1,000 shifts them three places.",
   "visuals": [
     {
       "label": "246 × 13",
@@ -106,6 +106,27 @@
         "Add both partial products."
       ],
       "answer": "7800"
+    },
+    {
+      "question": "12,345 × 8",
+      "steps": [
+        "12,345 × 8 = 98,760."
+      ],
+      "answer": "98760"
+    },
+    {
+      "question": "876 × 100",
+      "steps": [
+        "876 × 100 = 87,600."
+      ],
+      "answer": "87600"
+    },
+    {
+      "question": "73 × 1,000",
+      "steps": [
+        "73 × 1,000 = 73,000."
+      ],
+      "answer": "73000"
     }
   ],
   "exercises": [
@@ -150,9 +171,51 @@
       "question": "24 boxes hold 135 items each. Total?",
       "answer": 3240,
       "solution": "135 × (20 + 4) = 2,700 + 540 = 3,240 items."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "12,345 × 8",
+      "answer": 98760,
+      "solution": "12,345 × 8 = 98,760."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "876 × 100",
+      "answer": 87600,
+      "solution": "876 × 100 = 87,600."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "73 × 1,000",
+      "answer": 73000,
+      "solution": "73 × 1,000 = 73,000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "2,400 × 25",
+      "answer": 60000,
+      "solution": "2,400 × 20 + 2,400 × 5 = 48,000 + 12,000."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "4,096 × 12",
+      "answer": 49152,
+      "solution": "40,960 + 8,192 = 49,152."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "125 × 800",
+      "answer": 100000,
+      "solution": "125 × 8 × 100 = 1,000 × 100."
     }
   ],
-  "summary": "Multiply by each place of the multiplier, then add the partial products. The tens digit represents tens, so its partial product is multiplied by ten.",
+  "summary": "Multiply by each place of the multiplier, then add the partial products. The tens digit represents tens, so its partial product is multiplied by ten. Multiplication includes one- or two-digit multipliers and multiplication by 100 or 1,000, with products within 100,000. For whole numbers, multiplying by 100 shifts digits two places left; multiplying by 1,000 shifts them three places.",
   "relatedTopics": [
     "primary-4-addition-subtraction",
     "primary-4-division"
