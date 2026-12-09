@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through mixed operations and estimation.",
-  "definition": "Use brackets first, then multiplication and division left to right, then addition and subtraction left to right. Estimation uses rounded numbers to approximate a result and check its size.",
+  "definition": "Use brackets first, then multiplication and division left to right, then addition and subtraction left to right. Estimation uses rounded numbers to approximate a result and check its size. Estimate quantities by using a known reference group, then check whether the estimate is reasonable. For combined addition and subtraction, work from left to right; for combined multiplication and division, also work from left to right. Keep results within 100,000.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -24,6 +24,27 @@
         "Add the rounded values."
       ],
       "answer": "10000"
+    },
+    {
+      "question": "A reference pile has 100 beads. Another pile looks about four times as large. Estimate its quantity.",
+      "steps": [
+        "4 × 100 = 400."
+      ],
+      "answer": "400"
+    },
+    {
+      "question": "A box holds about 250 cards. Estimate the number in 6 similar boxes.",
+      "steps": [
+        "250 × 6 = 1,500."
+      ],
+      "answer": "1500"
+    },
+    {
+      "question": "25,000 + 12,500 − 8,000",
+      "steps": [
+        "37,500 − 8,000 = 29,500."
+      ],
+      "answer": "29500"
     }
   ],
   "exercises": [
@@ -68,9 +89,51 @@
       "question": "Estimate 49 × 21 by rounding each to nearest ten.",
       "answer": 1000,
       "solution": "49 rounds to 50; 21 rounds to 20; 50 × 20 = 1,000."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A reference pile has 100 beads. Another pile looks about four times as large. Estimate its quantity.",
+      "answer": 400,
+      "solution": "4 × 100 = 400."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A box holds about 250 cards. Estimate the number in 6 similar boxes.",
+      "answer": 1500,
+      "solution": "250 × 6 = 1,500."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "25,000 + 12,500 − 8,000",
+      "answer": 29500,
+      "solution": "37,500 − 8,000 = 29,500."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "60,000 − 18,000 + 9,000",
+      "answer": 51000,
+      "solution": "42,000 + 9,000 = 51,000."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "2,400 × 12 ÷ 6",
+      "answer": 4800,
+      "solution": "28,800 ÷ 6 = 4,800."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "72,000 ÷ 12 × 4",
+      "answer": 24000,
+      "solution": "6,000 × 4 = 24,000."
     }
   ],
-  "summary": "Use brackets first, then multiplication and division left to right, then addition and subtraction left to right. Estimation uses rounded numbers to approximate a result and check its size.",
+  "summary": "Use brackets first, then multiplication and division left to right, then addition and subtraction left to right. Estimation uses rounded numbers to approximate a result and check its size. Estimate quantities by using a known reference group, then check whether the estimate is reasonable. For combined addition and subtraction, work from left to right; for combined multiplication and division, also work from left to right. Keep results within 100,000.",
   "relatedTopics": [
     "primary-4-division",
     "primary-6-prime-composite"
