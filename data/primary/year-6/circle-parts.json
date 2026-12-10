@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Geometry",
   "introduction": "Explore circle: centre, radius and diameter using everyday examples.",
-  "definition": "A circle is a flat shape whose boundary points are equally distant from its centre. The radius joins the centre to the boundary. A diameter joins two boundary points through the centre and is twice the radius. Draw circles with a compass set to the given radius.",
+  "definition": "A circle is a flat shape whose boundary points are equally distant from its centre. The radius joins the centre to the boundary. A diameter joins two boundary points through the centre and is twice the radius. Draw circles with a compass set to the given radius. Use a ruler to open the compass to the given radius, mark centre O, place the compass point on O and rotate the pencil a full 360° without changing the opening. Label a point A on the boundary and draw OA as a radius. Draw a straight line through O to opposite boundary points B and C; label BC as a diameter. Check that both radii are equal and the diameter is twice the radius. A line between two boundary points that does not pass through O is not a diameter.",
   "visuals": [
     {
       "label": "Radius and diameter",
@@ -78,11 +78,124 @@
             "fill": "currentColor"
           },
           "text": "d"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 70,
+            "y": 42,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        }
+      ]
+    },
+    {
+      "label": "Label a constructed circle",
+      "description": "O is the centre, OA is a radius and BC is a diameter.",
+      "alt": "Circle with centre O, radius OA and horizontal diameter BC.",
+      "elements": [
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 50,
+            "r": 36,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 44,
+            "y1": 50,
+            "x2": 116,
+            "y2": 50,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 50,
+            "x2": 80,
+            "y2": 14,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 50,
+            "r": 2,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 70,
+            "y": 43,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 10,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "A"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 36,
+            "y": 53,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "B"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 124,
+            "y": 53,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "C"
         }
       ]
     }
   ],
-  "formulas": [],
+  "formulas": [
+    {
+      "expression": "Diameter = 2 × radius",
+      "description": "The diameter passes through the centre."
+    },
+    {
+      "expression": "Radius = diameter ÷ 2",
+      "description": "Half the diameter."
+    }
+  ],
   "examples": [
     {
       "question": "Draw a circle of radius 4 cm.",
@@ -90,6 +203,27 @@
         "Set the compass opening to 4 cm and draw a full turn."
       ],
       "answer": "Diameter 8 cm"
+    },
+    {
+      "question": "Draw and label a circle of radius 3.5 cm. What is its diameter in cm?",
+      "steps": [
+        "Set the compass to 3.5 cm, mark O and draw the circle. Diameter = 2 × 3.5 = 7 cm."
+      ],
+      "answer": "7"
+    },
+    {
+      "question": "Draw a circle of diameter 10 cm. Find the required compass opening in cm.",
+      "steps": [
+        "Radius = 10 ÷ 2 = 5 cm; draw and label the centre, radius and diameter."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "A round clock has diameter 28 cm. Distance from centre to rim in cm?",
+      "steps": [
+        "28 ÷ 2 = 14 cm."
+      ],
+      "answer": "14"
     }
   ],
   "exercises": [
@@ -98,44 +232,100 @@
       "type": "numeric",
       "question": "Radius 6 cm. Diameter?",
       "answer": 12,
-      "solution": "Answer: 12"
+      "solution": "2 × 6 = 12 cm."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Diameter 18 cm. Radius?",
       "answer": 9,
-      "solution": "Answer: 9"
+      "solution": "18 ÷ 2 = 9 cm."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Degrees in a complete turn?",
       "answer": 360,
-      "solution": "Answer: 360"
+      "solution": "A full rotation is 360°."
     },
     {
       "id": "q4",
       "type": "text",
       "question": "Does a diameter pass through the centre? yes/no",
       "answer": "yes",
-      "solution": "Answer: yes"
+      "solution": "Yes, a diameter must pass through the centre."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Radius 2.5 cm. Diameter?",
       "answer": 5,
-      "solution": "Answer: 5"
+      "solution": "2 × 2.5 = 5 cm."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "Diameter 15 cm. Radius?",
       "answer": 7.5,
-      "solution": "Answer: 7.5"
+      "solution": "15 ÷ 2 = 7.5 cm."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Draw a circle with radius 3 cm. What compass opening in cm is needed?",
+      "answer": 3,
+      "solution": "Set the compass opening to the given radius of 3 cm."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Draw and label a circle of radius 3.5 cm. What is its diameter in cm?",
+      "answer": 7,
+      "solution": "Set the compass to 3.5 cm, mark O and draw the circle. Diameter = 2 × 3.5 = 7 cm."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Draw a circle of diameter 10 cm. Find the required compass opening in cm.",
+      "answer": 5,
+      "solution": "Radius = 10 ÷ 2 = 5 cm; draw and label the centre, radius and diameter."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "A line joins the centre O to point A on the circle. Is OA a radius or diameter?",
+      "answer": "radius",
+      "solution": "A radius joins the centre to the boundary."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A round clock has diameter 28 cm. Distance from centre to rim in cm?",
+      "answer": 14,
+      "solution": "28 ÷ 2 = 14 cm."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A circular table has radius 45 cm. Width through its centre in cm?",
+      "answer": 90,
+      "solution": "2 × 45 = 90 cm."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A line joins two boundary points without passing through the centre. Is it a diameter? yes/no",
+      "answer": "no",
+      "solution": "A diameter must pass through the centre."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A wheel makes a quarter of a complete turn. Angle in degrees?",
+      "answer": 90,
+      "solution": "360 ÷ 4 = 90°."
     }
   ],
-  "summary": "A circle is a flat shape whose boundary points are equally distant from its centre. The radius joins the centre to the boundary. A diameter joins two boundary points through the centre and is twice the radius. Draw circles with a compass set to the given radius.",
+  "summary": "A circle is a flat shape whose boundary points are equally distant from its centre. The radius joins the centre to the boundary. A diameter joins two boundary points through the centre and is twice the radius. Draw circles with a compass set to the given radius. Use a ruler to open the compass to the given radius, mark centre O, place the compass point on O and rotate the pencil a full 360° without changing the opening. Label a point A on the boundary and draw OA as a radius. Draw a straight line through O to opposite boundary points B and C; label BC as a diameter. Check that both radii are equal and the diameter is twice the radius. A line between two boundary points that does not pass through O is not a diameter.",
   "relatedTopics": []
 }
