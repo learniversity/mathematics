@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Measurement",
   "introduction": "Explore assets and liabilities using everyday examples.",
-  "definition": "An asset is something of economic value owned or controlled; a liability is an obligation such as debt. Net worth in a simple example is total assets minus total liabilities. Assets can change in value.",
+  "definition": "An asset is something of economic value owned or controlled; a liability is an obligation such as debt. Net worth in a simple example is total assets minus total liabilities. Assets can change in value. Examples of assets include cash savings, a bicycle and property; unpaid loans and outstanding bills are liabilities. Depreciation means a decrease in asset value over time. Net worth is not the same as cash available for spending. Protecting valuable assets and maintaining emergency savings can reduce financial risk.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,27 @@
         "2,000 − 450."
       ],
       "answer": "RM1,550 net worth"
+    },
+    {
+      "question": "Classify money in a savings account: asset or liability?",
+      "steps": [
+        "Savings have economic value."
+      ],
+      "answer": "asset"
+    },
+    {
+      "question": "A bicycle worth RM800 depreciates by 25%. New value in RM?",
+      "steps": [
+        "800 − 800 × 25/100 = RM600."
+      ],
+      "answer": "600"
+    },
+    {
+      "question": "Savings RM1,500, bicycle RM500, unpaid loan RM300 and bill RM100. Net worth in RM?",
+      "steps": [
+        "Assets = 2,000; liabilities = 400; 2,000 − 400 = RM1,600."
+      ],
+      "answer": "1600"
     }
   ],
   "exercises": [
@@ -22,44 +43,79 @@
       "type": "numeric",
       "question": "Assets RM800, liabilities RM250. Net worth?",
       "answer": 550,
-      "solution": "Answer: 550"
+      "solution": "800 − 250 = RM550."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Savings RM300 and bicycle value RM200. Total assets?",
       "answer": 500,
-      "solution": "Answer: 500"
+      "solution": "300 + 200 = RM500."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Debt RM600, repay RM150. Remaining?",
       "answer": 450,
-      "solution": "Answer: 450"
+      "solution": "600 − 150 = RM450."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "Asset falls from RM500 to RM400. Decline?",
       "answer": 100,
-      "solution": "Answer: 100"
+      "solution": "500 − 400 = RM100."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Assets RM2,400, liabilities RM900. Net worth?",
       "answer": 1500,
-      "solution": "Answer: 1500"
+      "solution": "2,400 − 900 = RM1,500."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Is an unpaid loan a liability? yes/no",
       "answer": "yes",
-      "solution": "Answer: yes"
+      "solution": "Yes. The unpaid loan is an obligation to repay."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Classify money in a savings account: asset or liability?",
+      "answer": "asset",
+      "solution": "Savings have economic value."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Classify an outstanding loan: asset or liability?",
+      "answer": "liability",
+      "solution": "The loan is money owed."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A bicycle worth RM800 depreciates by 25%. New value in RM?",
+      "answer": 600,
+      "solution": "800 − 800 × 25/100 = RM600."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Savings RM1,500, bicycle RM500, unpaid loan RM300 and bill RM100. Net worth in RM?",
+      "answer": 1600,
+      "solution": "Assets = 2,000; liabilities = 400; 2,000 − 400 = RM1,600."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A pupil has RM200 saved and owes RM40. After paying the debt, cash remaining in RM?",
+      "answer": 160,
+      "solution": "200 − 40 = RM160."
     }
   ],
-  "summary": "An asset is something of economic value owned or controlled; a liability is an obligation such as debt. Net worth in a simple example is total assets minus total liabilities. Assets can change in value.",
+  "summary": "An asset is something of economic value owned or controlled; a liability is an obligation such as debt. Net worth in a simple example is total assets minus total liabilities. Assets can change in value. Examples of assets include cash savings, a bicycle and property; unpaid loans and outstanding bills are liabilities. Depreciation means a decrease in asset value over time. Net worth is not the same as cash available for spending. Protecting valuable assets and maintaining emergency savings can reduce financial risk.",
   "relatedTopics": []
 }
