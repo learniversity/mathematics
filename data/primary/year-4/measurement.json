@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Build Primary 4 mathematical understanding through metric units and conversions.",
-  "definition": "Metric units scale by powers of ten. Convert measurements of the same kind to a common unit before calculating. Length, mass and volume describe different quantities and cannot be added together.",
+  "definition": "Metric units scale by powers of ten. Convert measurements of the same kind to a common unit before calculating. Length, mass and volume describe different quantities and cannot be added together. For mass and liquid volume, convert kg and g or L and mL in both directions, including mixed units. To add up to three measurements or subtract up to two from one, first convert to a common unit. Multiply or divide by whole numbers of up to two digits and regroup when required. Mass measures how heavy an object is; liquid volume measures how much liquid there is.",
   "visuals": [
     {
       "label": "1 kilometre",
@@ -225,6 +225,76 @@
         "2 + 0.075."
       ],
       "answer": "2.075 kg"
+    },
+    {
+      "question": "Convert 3,650 g to kg and g.",
+      "steps": [
+        "3,650 ÷ 1,000 = 3 remainder 650."
+      ],
+      "answer": "3 kg 650 g"
+    },
+    {
+      "question": "2 kg 350 g + 1 kg 250 g + 400 g. Total g?",
+      "steps": [
+        "2,350 + 1,250 + 400 = 4,000 g."
+      ],
+      "answer": "4000"
+    },
+    {
+      "question": "8 kg − 2 kg 450 g − 750 g. Remaining g?",
+      "steps": [
+        "8,000 − 2,450 − 750 = 4,800 g."
+      ],
+      "answer": "4800"
+    },
+    {
+      "question": "1 kg 250 g × 12. Total g?",
+      "steps": [
+        "1,250 × 12 = 15,000 g."
+      ],
+      "answer": "15000"
+    },
+    {
+      "question": "9 kg 600 g ÷ 12. Grams per share?",
+      "steps": [
+        "9,600 ÷ 12 = 800 g."
+      ],
+      "answer": "800"
+    },
+    {
+      "question": "Convert 4,875 mL to L and mL.",
+      "steps": [
+        "4,875 ÷ 1,000 = 4 remainder 875."
+      ],
+      "answer": "4 L 875 mL"
+    },
+    {
+      "question": "2 L 500 mL + 1 L 750 mL + 250 mL. Total mL?",
+      "steps": [
+        "2,500 + 1,750 + 250 = 4,500 mL."
+      ],
+      "answer": "4500"
+    },
+    {
+      "question": "9 L − 2 L 300 mL − 1 L 450 mL. Remaining mL?",
+      "steps": [
+        "9,000 − 2,300 − 1,450 = 5,250 mL."
+      ],
+      "answer": "5250"
+    },
+    {
+      "question": "750 mL × 24. Total mL?",
+      "steps": [
+        "750 × 24 = 18,000 mL."
+      ],
+      "answer": "18000"
+    },
+    {
+      "question": "7 L 200 mL ÷ 12. Millilitres per share?",
+      "steps": [
+        "7,200 ÷ 12 = 600 mL."
+      ],
+      "answer": "600"
     }
   ],
   "exercises": [
@@ -269,9 +339,107 @@
       "question": "4 L − 850 mL, answer in L.",
       "answer": 3.15,
       "solution": "4 − 0.85."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Convert 4 kg 250 g to g.",
+      "answer": 4250,
+      "solution": "4 × 1,000 + 250 = 4,250 g."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Convert 3,650 g to kg and g.",
+      "answer": "3 kg 650 g",
+      "solution": "3,650 ÷ 1,000 = 3 remainder 650."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "2 kg 350 g + 1 kg 250 g + 400 g. Total g?",
+      "answer": 4000,
+      "solution": "2,350 + 1,250 + 400 = 4,000 g."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "8 kg − 2 kg 450 g − 750 g. Remaining g?",
+      "answer": 4800,
+      "solution": "8,000 − 2,450 − 750 = 4,800 g."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "1 kg 250 g × 12. Total g?",
+      "answer": 15000,
+      "solution": "1,250 × 12 = 15,000 g."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "9 kg 600 g ÷ 12. Grams per share?",
+      "answer": 800,
+      "solution": "9,600 ÷ 12 = 800 g."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Convert 6 L 350 mL to mL.",
+      "answer": 6350,
+      "solution": "6 × 1,000 + 350 = 6,350 mL."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Convert 4,875 mL to L and mL.",
+      "answer": "4 L 875 mL",
+      "solution": "4,875 ÷ 1,000 = 4 remainder 875."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "2 L 500 mL + 1 L 750 mL + 250 mL. Total mL?",
+      "answer": 4500,
+      "solution": "2,500 + 1,750 + 250 = 4,500 mL."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "9 L − 2 L 300 mL − 1 L 450 mL. Remaining mL?",
+      "answer": 5250,
+      "solution": "9,000 − 2,300 − 1,450 = 5,250 mL."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "750 mL × 24. Total mL?",
+      "answer": 18000,
+      "solution": "750 × 24 = 18,000 mL."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "7 L 200 mL ÷ 12. Millilitres per share?",
+      "answer": 600,
+      "solution": "7,200 ÷ 12 = 600 mL."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "A baker has 5 kg of flour and uses 1 kg 350 g and 850 g. Remaining g?",
+      "answer": 2800,
+      "solution": "5,000 − 1,350 − 850 = 2,800 g."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "A jug contains 3 L of juice. Fill eight cups with 250 mL each. Remaining mL?",
+      "answer": 1000,
+      "solution": "3,000 − 8 × 250 = 1,000 mL."
     }
   ],
-  "summary": "Metric units scale by powers of ten. Convert measurements of the same kind to a common unit before calculating. Length, mass and volume describe different quantities and cannot be added together.",
+  "summary": "Metric units scale by powers of ten. Convert measurements of the same kind to a common unit before calculating. Length, mass and volume describe different quantities and cannot be added together. For mass and liquid volume, convert kg and g or L and mL in both directions, including mixed units. To add up to three measurements or subtract up to two from one, first convert to a common unit. Multiply or divide by whole numbers of up to two digits and regroup when required. Mass measures how heavy an object is; liquid volume measures how much liquid there is.",
   "relatedTopics": [
     "primary-4-time",
     "secondary-1-angle-calculations"
