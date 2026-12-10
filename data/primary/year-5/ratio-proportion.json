@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Arithmetic",
   "introduction": "Build on earlier mathematics by studying ratio and direct proportion.",
-  "definition": "A ratio compares quantities in a fixed order. Equivalent ratios are formed by multiplying both terms by the same positive factor. In direct proportion, one quantity is a constant multiple of another.",
+  "definition": "A ratio compares two quantities in a stated order, written a:b. Compare quantities of the same kind using matching units. A part-to-part ratio compares one group with another. A part-to-whole ratio compares one group with the total, and a whole-to-part ratio compares the total with one group. For example, 5 red and 3 blue counters make 8 counters: red to blue is 5:3, red to all is 5:8, and all to blue is 8:3. Equivalent ratios describe the same proportional relationship. To find an unknown value in a proportion, find one unit first or scale both quantities by the same factor.",
   "visuals": [
     {
       "label": "Ratio 5:3",
@@ -130,6 +130,126 @@
           "text": "B: 3"
         }
       ]
+    },
+    {
+      "label": "Parts and whole",
+      "description": "Five red counters and three blue counters form eight counters. The ratios are 5:3, 5:8 and 8:3.",
+      "alt": "Five filled circles and three outlined circles, eight in total.",
+      "elements": [
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 17,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 35,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 53,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 71,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 89,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 107,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 125,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 143,
+            "cy": 30,
+            "r": 6,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 53,
+            "text-anchor": "middle",
+            "font-size": 10,
+            "fill": "currentColor"
+          },
+          "text": "5 red : 3 blue"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "text-anchor": "middle",
+            "font-size": 10,
+            "fill": "currentColor"
+          },
+          "text": "5 red : 8 total"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 83,
+            "text-anchor": "middle",
+            "font-size": 10,
+            "fill": "currentColor"
+          },
+          "text": "8 total : 3 blue"
+        }
+      ]
     }
   ],
   "formulas": [
@@ -156,16 +276,37 @@
         "8 parts; each part RM12."
       ],
       "answer": "RM60 and RM36"
+    },
+    {
+      "question": "There are 5 red and 3 blue counters. Red to blue ratio?",
+      "steps": [
+        "Compare the two parts in order: 5:3."
+      ],
+      "answer": "5:3"
+    },
+    {
+      "question": "There are 5 red and 3 blue counters. Red to all counters ratio?",
+      "steps": [
+        "Total = 5 + 3 = 8; red to total = 5:8."
+      ],
+      "answer": "5:8"
+    },
+    {
+      "question": "There are 5 red and 3 blue counters. All counters to blue ratio?",
+      "steps": [
+        "Total = 8; compare total to blue: 8:3."
+      ],
+      "answer": "8:3"
+    },
+    {
+      "question": "Four equal bags hold 28 oranges. How many oranges are in 12 bags?",
+      "steps": [
+        "12 ÷ 4 = 3; 28 × 3 = 84 oranges."
+      ],
+      "answer": "84"
     }
   ],
   "exercises": [
-    {
-      "id": "q1",
-      "type": "text",
-      "question": "Simplify 24:36.",
-      "answer": "2:3",
-      "solution": "Divide both by 12."
-    },
     {
       "id": "q2",
       "type": "numeric",
@@ -195,14 +336,63 @@
       "solution": "150 ÷ 3 × 8."
     },
     {
+      "id": "q1",
+      "type": "text",
+      "question": "There are 5 red and 3 blue counters. Red to blue ratio?",
+      "answer": "5:3",
+      "solution": "Compare the two parts in order: 5:3."
+    },
+    {
       "id": "q6",
       "type": "text",
-      "question": "Simplify 1.5 m : 50 cm.",
-      "answer": "3:1",
-      "solution": "150:50."
+      "question": "There are 5 red and 3 blue counters. Red to all counters ratio?",
+      "answer": "5:8",
+      "solution": "Total = 5 + 3 = 8; red to total = 5:8."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "There are 5 red and 3 blue counters. All counters to blue ratio?",
+      "answer": "8:3",
+      "solution": "Total = 8; compare total to blue: 8:3."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A basket has 7 apples and 4 oranges. Oranges to all fruit ratio?",
+      "answer": "4:11",
+      "solution": "7 + 4 = 11; oranges to total = 4:11."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A class has 12 boys and 15 girls. All pupils to boys ratio? Give the original counts.",
+      "answer": "27:12",
+      "solution": "12 + 15 = 27; whole to boys = 27:12."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Write the ratio of 2 m to 75 cm using centimetres, without simplifying.",
+      "answer": "200:75",
+      "solution": "2 m = 200 cm; ratio = 200:75."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Six identical exercise books cost RM18. How many books cost RM45?",
+      "answer": 15,
+      "solution": "RM18 ÷ 6 = RM3 per book; RM45 ÷ RM3 = 15."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Four equal bags hold 28 oranges. How many oranges are in 12 bags?",
+      "answer": 84,
+      "solution": "12 ÷ 4 = 3; 28 × 3 = 84 oranges."
     }
   ],
-  "summary": "A ratio compares quantities in a fixed order. Equivalent ratios are formed by multiplying both terms by the same positive factor. In direct proportion, one quantity is a constant multiple of another.",
+  "summary": "A ratio compares two quantities in a stated order, written a:b. Compare quantities of the same kind using matching units. A part-to-part ratio compares one group with another. A part-to-whole ratio compares one group with the total, and a whole-to-part ratio compares the total with one group. For example, 5 red and 3 blue counters make 8 counters: red to blue is 5:3, red to all is 5:8, and all to blue is 8:3. Equivalent ratios describe the same proportional relationship. To find an unknown value in a proportion, find one unit first or scale both quantities by the same factor.",
   "relatedTopics": [
     "primary-5-percent-change",
     "primary-5-rates"
