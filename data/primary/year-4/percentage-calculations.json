@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through finding percentages of quantities.",
-  "definition": "To find a percentage of a quantity, divide the percentage by 100 and multiply by the quantity. Useful mental strategies include finding 10%, 5%, 25% or 50% first.",
+  "definition": "To find a percentage of a quantity, divide the percentage by 100 and multiply by the quantity. Useful mental strategies include finding 10%, 5%, 25% or 50% first. Use a hundred-grid, equivalent fractions or multiplication to find a percentage of a quantity. Check that a percentage below 100% gives a part no larger than the original quantity.",
   "visuals": [
     {
       "label": "15%",
@@ -1452,6 +1452,27 @@
         "80 ÷ 4."
       ],
       "answer": "RM20"
+    },
+    {
+      "question": "35% of 200",
+      "steps": [
+        "35/100 × 200 = 70."
+      ],
+      "answer": "70"
+    },
+    {
+      "question": "12% of 250",
+      "steps": [
+        "12/100 × 250 = 30."
+      ],
+      "answer": "30"
+    },
+    {
+      "question": "65% of 80",
+      "steps": [
+        "65/100 × 80 = 52."
+      ],
+      "answer": "52"
     }
   ],
   "exercises": [
@@ -1496,9 +1517,51 @@
       "question": "75% of 80",
       "answer": 60,
       "solution": "75/100 × 80 = 3/4 × 80 = 3 × 20 = 60."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "35% of 200",
+      "answer": 70,
+      "solution": "35/100 × 200 = 70."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "12% of 250",
+      "answer": 30,
+      "solution": "12/100 × 250 = 30."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "65% of 80",
+      "answer": 52,
+      "solution": "65/100 × 80 = 52."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A school has 320 pupils; 25% cycle. How many cycle?",
+      "answer": 80,
+      "solution": "320 ÷ 4 = 80."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "40% of 150 books are fiction. How many are not fiction?",
+      "answer": 90,
+      "solution": "150 − 40/100 × 150 = 150 − 60 = 90."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A tray has 240 seedlings; 15% fail to grow. How many fail?",
+      "answer": 36,
+      "solution": "10% = 24, 5% = 12; total 36."
     }
   ],
-  "summary": "To find a percentage of a quantity, divide the percentage by 100 and multiply by the quantity. Useful mental strategies include finding 10%, 5%, 25% or 50% first.",
+  "summary": "To find a percentage of a quantity, divide the percentage by 100 and multiply by the quantity. Useful mental strategies include finding 10%, 5%, 25% or 50% first. Use a hundred-grid, equivalent fractions or multiplication to find a percentage of a quantity. Check that a percentage below 100% gives a part no larger than the original quantity.",
   "relatedTopics": [
     "primary-4-percentages",
     "primary-4-ratio"
