@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Explore proportion using the unitary method using everyday examples.",
-  "definition": "Find the value of one unit by dividing a total by its quantity. Multiply the unit value by the required quantity when the relationship is proportional.",
+  "definition": "Find the value of one unit by dividing a total by its quantity. Multiply the unit value by the required quantity when the relationship is proportional. Proportion means two quantities change by the same factor when the amount per unit stays constant. The unitary method uses two steps: find the amount for one unit, then multiply to find the unknown amount. It also works in reverse: divide the target amount by the amount per unit to find the number of units.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,27 @@
         "20 ÷ 5 = 4; 4 × 8."
       ],
       "answer": "RM32"
+    },
+    {
+      "question": "Four identical bottles hold 2,000 mL. How many mL do seven hold?",
+      "steps": [
+        "2,000 ÷ 4 = 500 mL each; 500 × 7 = 3,500 mL."
+      ],
+      "answer": "3500"
+    },
+    {
+      "question": "Three tickets cost RM18. How many tickets can be bought for RM42?",
+      "steps": [
+        "RM18 ÷ 3 = RM6 per ticket; RM42 ÷ RM6 = 7 tickets."
+      ],
+      "answer": "7"
+    },
+    {
+      "question": "Five identical bags contain 25 apples. How many apples are in two bags?",
+      "steps": [
+        "25 ÷ 5 = 5 apples per bag; 5 × 2 = 10."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -22,44 +43,65 @@
       "type": "numeric",
       "question": "3 pens cost RM9. Cost of one?",
       "answer": 3,
-      "solution": "Answer: 3"
+      "solution": "RM9 ÷ 3 = RM3."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "4 identical bags cost RM24. Cost of 7?",
       "answer": 42,
-      "solution": "Answer: 42"
+      "solution": "RM24 ÷ 4 = RM6; RM6 × 7 = RM42."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "2 kg rice costs RM12. Cost of 5 kg?",
       "answer": 30,
-      "solution": "Answer: 30"
+      "solution": "RM12 ÷ 2 = RM6 per kg; RM6 × 5 = RM30."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "10 tickets cost RM80. Cost of 3?",
       "answer": 24,
-      "solution": "Answer: 24"
+      "solution": "RM80 ÷ 10 = RM8; RM8 × 3 = RM24."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "6 bottles hold 12 L. Volume of one?",
       "answer": 2,
-      "solution": "Answer: 2"
+      "solution": "12 ÷ 6 = 2 L."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "A pack of 5 costs RM15. Cost of 10?",
       "answer": 30,
-      "solution": "Answer: 30"
+      "solution": "RM15 ÷ 5 = RM3; RM3 × 10 = RM30."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Four identical bottles hold 2,000 mL. How many mL do seven hold?",
+      "answer": 3500,
+      "solution": "2,000 ÷ 4 = 500 mL each; 500 × 7 = 3,500 mL."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Three tickets cost RM18. How many tickets can be bought for RM42?",
+      "answer": 7,
+      "solution": "RM18 ÷ 3 = RM6 per ticket; RM42 ÷ RM6 = 7 tickets."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Five identical bags contain 25 apples. How many apples are in two bags?",
+      "answer": 10,
+      "solution": "25 ÷ 5 = 5 apples per bag; 5 × 2 = 10."
     }
   ],
-  "summary": "Find the value of one unit by dividing a total by its quantity. Multiply the unit value by the required quantity when the relationship is proportional.",
+  "summary": "Find the value of one unit by dividing a total by its quantity. Multiply the unit value by the required quantity when the relationship is proportional.  Proportion means two quantities change by the same factor when the amount per unit stays constant. The unitary method uses two steps: find the amount for one unit, then multiply to find the unknown amount. It also works in reverse: divide the target amount by the amount per unit to find the number of units.",
   "relatedTopics": []
 }
