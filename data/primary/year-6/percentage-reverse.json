@@ -1,172 +1,2628 @@
 {
   "id": "primary-6-percentage-reverse",
-  "title": "Reverse Percentages and Percentage Change",
+  "title": "Decimal Quantities and Percentage Operations",
   "level": "primary-6",
   "category": "Arithmetic",
-  "introduction": "Consolidate primary mathematics and prepare for secondary study through reverse percentages and percentage change.",
-  "definition": "When a value changes by a decimal rate r, the new value equals original × (1+r) for an increase or original × (1−r) for a decrease. To recover the original, divide the new value by the corresponding nonzero multiplier. Successive changes multiply their factors.",
+  "introduction": "Learn percentages above 100%, mixed-number percentages and calculations with decimal quantities.",
+  "definition": "A percentage is a number expressed per hundred. Convert a decimal to a percentage by multiplying by 100; convert a percentage to a decimal by dividing by 100. Decimals greater than one correspond to percentages greater than 100%. Mixed-number percentages can be converted to fractions or decimals before calculating: 12 1/2% = 12.5% = 0.125. Add or subtract percentages directly when they refer to the same whole; the difference is expressed in percentage points when comparing two rates. To find a percentage of a decimal quantity, multiply the quantity by the percentage divided by 100. To find what percentage one decimal quantity is of another nonzero reference quantity, divide the first quantity by the reference and multiply by 100.",
   "visuals": [
     {
-      "label": "80% = RM96",
-      "description": "Original price is RM120; the missing fifth is RM24.",
-      "alt": "80% = RM96 — Original price is RM120; the missing fifth is RM24.",
+      "label": "125% = 1.25",
+      "description": "One whole hundred-square grid and 25 shaded cells of another grid.",
+      "alt": "Two 10 by 10 grids; first fully shaded, second one quarter shaded.",
       "elements": [
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 10,
-            "y": 25,
-            "width": 28,
-            "height": 40
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#888",
+            "x": 16,
+            "y": 10,
+            "width": 6,
+            "height": 6,
             "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 38,
-            "y": 25,
-            "width": 28,
-            "height": 40
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#888",
+            "x": 22,
+            "y": 10,
+            "width": 6,
+            "height": 6,
             "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 66,
-            "y": 25,
-            "width": 28,
-            "height": 40
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#888",
+            "x": 28,
+            "y": 10,
+            "width": 6,
+            "height": 6,
             "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 94,
-            "y": 25,
-            "width": 28,
-            "height": 40
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "none",
+            "x": 34,
+            "y": 10,
+            "width": 6,
+            "height": 6,
             "stroke": "currentColor",
-            "stroke-width": 2,
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 10,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 16,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 22,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 28,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 34,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 40,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 46,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 52,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 58,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 64,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
             "x": 122,
-            "y": 25,
-            "width": 28,
-            "height": 40
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 10,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "#80b77d"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 22,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 28,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 34,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 40,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 46,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 52,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 58,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 86,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 98,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 104,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 110,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 122,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 128,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 134,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 140,
+            "y": 64,
+            "width": 6,
+            "height": 6,
+            "stroke": "currentColor",
+            "stroke-width": 0.45,
+            "fill": "none"
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 66,
-            "y": 17,
-            "font-size": 12,
+            "x": 40,
+            "y": 85,
             "text-anchor": "middle",
+            "font-size": 10,
             "fill": "currentColor"
           },
-          "text": "RM96"
+          "text": "100%"
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 136,
-            "y": 82,
-            "font-size": 10,
+            "x": 116,
+            "y": 85,
             "text-anchor": "middle",
+            "font-size": 10,
             "fill": "currentColor"
           },
-          "text": "RM24"
+          "text": "25%"
         }
       ]
     }
   ],
   "formulas": [
     {
-      "expression": "Original = new value/(1 ± r)",
-      "description": "Choose the sign for the stated change; nonzero multiplier."
+      "expression": "Percentage = decimal × 100%",
+      "description": "Convert a decimal to a percentage."
     },
     {
-      "expression": "Percentage change = (new−original)/original × 100%",
-      "description": "Original nonzero."
+      "expression": "Quantity = percentage ÷ 100 × reference quantity",
+      "description": "Calculate a percentage of a quantity."
+    },
+    {
+      "expression": "Percentage = quantity ÷ reference quantity × 100%",
+      "description": "Find the percentage of a nonzero reference."
     }
   ],
   "examples": [
     {
-      "question": "After a 20% discount, a shirt costs RM96.",
+      "question": "Convert 1.375 to a percentage (number only).",
       "steps": [
-        "96 ÷ 0.8."
+        "1.375 × 100 = 137.5%."
       ],
-      "answer": "RM120"
+      "answer": "137.5"
     },
     {
-      "question": "A quantity increases 10%, then decreases 10%. Start at 100.",
+      "question": "Convert 112 1/2% to a decimal.",
       "steps": [
-        "100 × 1.1 × 0.9."
+        "112.5 ÷ 100 = 1.125."
       ],
-      "answer": "99"
+      "answer": "1.125"
+    },
+    {
+      "question": "75% + 45%, number only.",
+      "steps": [
+        "75 + 45 = 120%."
+      ],
+      "answer": "120"
+    },
+    {
+      "question": "175 1/4% − 25 1/2%, number only.",
+      "steps": [
+        "175.25 − 25.5 = 149.75%."
+      ],
+      "answer": "149.75"
+    },
+    {
+      "question": "Find 125% of 2.4.",
+      "steps": [
+        "1.25 × 2.4 = 3."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Find 112 1/2% of 2.4.",
+      "steps": [
+        "1.125 × 2.4 = 2.7."
+      ],
+      "answer": "2.7"
+    },
+    {
+      "question": "Express 3.6 as a percentage of 2.4 (number only).",
+      "steps": [
+        "3.6 ÷ 2.4 × 100 = 150%."
+      ],
+      "answer": "150"
+    },
+    {
+      "question": "A recipe requires 1.6 kg of flour. A baker uses 125% of that amount. How many kg?",
+      "steps": [
+        "1.25 × 1.6 = 2 kg."
+      ],
+      "answer": "2"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "numeric",
-      "question": "After 25% discount, price RM90. Original RM?",
-      "answer": 120,
-      "solution": "90 ÷ 0.75."
+      "question": "Convert 1.375 to a percentage (number only).",
+      "answer": 137.5,
+      "solution": "1.375 × 100 = 137.5%."
     },
     {
       "id": "q2",
       "type": "numeric",
-      "question": "After 20% increase, value 180. Original?",
-      "answer": 150,
-      "solution": "180 ÷ 1.2."
+      "question": "Convert 245% to a decimal.",
+      "answer": 2.45,
+      "solution": "245 ÷ 100 = 2.45."
     },
     {
       "id": "q3",
       "type": "numeric",
-      "question": "Increase 200 by 10%, then 20%.",
-      "answer": 264,
-      "solution": "200 × 1.1 × 1.2."
+      "question": "Convert 112 1/2% to a decimal.",
+      "answer": 1.125,
+      "solution": "112.5 ÷ 100 = 1.125."
     },
     {
       "id": "q4",
       "type": "numeric",
-      "question": "Decrease 400 by 10%, then 10%.",
-      "answer": 324,
-      "solution": "400 × 0.9 × 0.9."
+      "question": "Convert 1.08 to a percentage (number only).",
+      "answer": 108,
+      "solution": "1.08 × 100 = 108%."
     },
     {
       "id": "q5",
       "type": "numeric",
-      "question": "Increase from 80 to 100, percentage number?",
-      "answer": 25,
-      "solution": "20 ÷ 80 × 100."
+      "question": "75% + 45%, number only.",
+      "answer": 120,
+      "solution": "75 + 45 = 120%."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "After a 40% decrease, value 72. Original?",
-      "answer": 120,
-      "solution": "72 ÷ 0.6."
+      "question": "150% − 35%, number only.",
+      "answer": 115,
+      "solution": "150 − 35 = 115%."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "12 1/2% + 37 1/2%, number only.",
+      "answer": 50,
+      "solution": "12.5 + 37.5 = 50%."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "175 1/4% − 25 1/2%, number only.",
+      "answer": 149.75,
+      "solution": "175.25 − 25.5 = 149.75%."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Find 125% of 2.4.",
+      "answer": 3,
+      "solution": "1.25 × 2.4 = 3."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Find 150% of 3.5.",
+      "answer": 5.25,
+      "solution": "1.5 × 3.5 = 5.25."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Find 12 1/2% of 4.8.",
+      "answer": 0.6,
+      "solution": "0.125 × 4.8 = 0.6."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Find 112 1/2% of 2.4.",
+      "answer": 2.7,
+      "solution": "1.125 × 2.4 = 2.7."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Express 3.6 as a percentage of 2.4 (number only).",
+      "answer": 150,
+      "solution": "3.6 ÷ 2.4 × 100 = 150%."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Express 0.45 as a percentage of 1.2 (number only).",
+      "answer": 37.5,
+      "solution": "0.45 ÷ 1.2 × 100 = 37.5%."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A recipe requires 1.6 kg of flour. A baker uses 125% of that amount. How many kg?",
+      "answer": 2,
+      "solution": "1.25 × 1.6 = 2 kg."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A runner targets 4.8 km and runs 6 km. Percentage of target achieved (number only)?",
+      "answer": 125,
+      "solution": "6 ÷ 4.8 × 100 = 125%."
     }
   ],
-  "summary": "When a value changes by a decimal rate r, the new value equals original × (1+r) for an increase or original × (1−r) for a decrease. To recover the original, divide the new value by the corresponding nonzero multiplier. Successive changes multiply their factors.",
+  "summary": "A percentage is a number expressed per hundred. Convert a decimal to a percentage by multiplying by 100; convert a percentage to a decimal by dividing by 100. Decimals greater than one correspond to percentages greater than 100%. Mixed-number percentages can be converted to fractions or decimals before calculating: 12 1/2% = 12.5% = 0.125. Add or subtract percentages directly when they refer to the same whole; the difference is expressed in percentage points when comparing two rates. To find a percentage of a decimal quantity, multiply the quantity by the percentage divided by 100. To find what percentage one decimal quantity is of another nonzero reference quantity, divide the first quantity by the reference and multiply by 100.",
   "relatedTopics": [
     "primary-6-decimals",
     "primary-6-ratio"
