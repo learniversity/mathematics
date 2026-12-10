@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Measurement",
   "introduction": "Explore insurance, takaful and financial protection using everyday examples.",
-  "definition": "Insurance provides specified protection against risks in exchange for a premium. Takaful uses a mutual assistance arrangement with participant contributions. Protection depends on the contract, limits and exclusions; it is not a guarantee that every loss is paid.",
+  "definition": "Insurance provides specified protection against risks in exchange for a premium. Takaful uses a mutual assistance arrangement with participant contributions. Protection depends on the contract, limits and exclusions; it is not a guarantee that every loss is paid. Both arrangements help protect people and assets against specified financial losses, such as damage to a home or medical expenses, subject to coverage. Insurance premiums pay for contracted protection; takaful participants contribute to a shared fund for mutual assistance under takaful principles. Neither arrangement prevents accidents from happening. A policy or certificate explains covered risks, exclusions and benefit limits. Compare the stated protection and cost, rather than assuming the cheapest plan is sufficient.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,27 @@
         "20 × 12."
       ],
       "answer": "RM240 per year"
+    },
+    {
+      "question": "What is the main purpose of insurance and takaful: financial protection or guaranteed profit?",
+      "steps": [
+        "They help manage the financial effects of specified risks."
+      ],
+      "answer": "financial protection"
+    },
+    {
+      "question": "Can insurance prevent an accident from happening? yes/no",
+      "steps": [
+        "It helps with specified financial losses, not preventing accidents."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "A covered loss costs RM900 and the stated benefit is RM600. How much remains to be paid in RM?",
+      "steps": [
+        "900 − 600 = RM300."
+      ],
+      "answer": "300"
     }
   ],
   "exercises": [
@@ -22,44 +43,79 @@
       "type": "numeric",
       "question": "RM15 monthly for 12 months. Annual cost?",
       "answer": 180,
-      "solution": "Answer: 180"
+      "solution": "15 × 12 = RM180."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "RM120 yearly contribution split equally over 12 months. Monthly?",
       "answer": 10,
-      "solution": "Answer: 10"
+      "solution": "120 ÷ 12 = RM10."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Covered loss RM500, stated benefit RM350. Uncovered amount?",
       "answer": 150,
-      "solution": "Answer: 150"
+      "solution": "500 − 350 = RM150."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "Two hypothetical annual premiums RM180 and RM240. Difference?",
       "answer": 60,
-      "solution": "Answer: 60"
+      "solution": "240 − 180 = RM60."
     },
     {
       "id": "q5",
       "type": "text",
       "question": "Does financial protection depend on stated terms? yes/no",
       "answer": "yes",
-      "solution": "Answer: yes"
+      "solution": "Yes. Coverage and benefits depend on the contract."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "RM25 monthly contribution for 6 months. Total?",
       "answer": 150,
-      "solution": "Answer: 150"
+      "solution": "25 × 6 = RM150."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is the main purpose of insurance and takaful: financial protection or guaranteed profit?",
+      "answer": "financial protection",
+      "solution": "They help manage the financial effects of specified risks."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which uses a mutual assistance fund: insurance or takaful?",
+      "answer": "takaful",
+      "solution": "Participants contribute to a shared fund under takaful principles."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Can insurance prevent an accident from happening? yes/no",
+      "answer": "no",
+      "solution": "It helps with specified financial losses, not preventing accidents."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A covered loss costs RM900 and the stated benefit is RM600. How much remains to be paid in RM?",
+      "answer": 300,
+      "solution": "900 − 600 = RM300."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A family budgets RM1,200 yearly for a protection plan costing RM80 monthly. Budget remaining in RM?",
+      "answer": 240,
+      "solution": "80 × 12 = RM960; 1,200 − 960 = RM240."
     }
   ],
-  "summary": "Insurance provides specified protection against risks in exchange for a premium. Takaful uses a mutual assistance arrangement with participant contributions. Protection depends on the contract, limits and exclusions; it is not a guarantee that every loss is paid.",
+  "summary": "Insurance provides specified protection against risks in exchange for a premium. Takaful uses a mutual assistance arrangement with participant contributions. Protection depends on the contract, limits and exclusions; it is not a guarantee that every loss is paid. Both arrangements help protect people and assets against specified financial losses, such as damage to a home or medical expenses, subject to coverage. Insurance premiums pay for contracted protection; takaful participants contribute to a shared fund for mutual assistance under takaful principles. Neither arrangement prevents accidents from happening. A policy or certificate explains covered risks, exclusions and benefit limits. Compare the stated protection and cost, rather than assuming the cheapest plan is sufficient.",
   "relatedTopics": []
 }
