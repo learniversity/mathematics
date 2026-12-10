@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Arithmetic",
   "introduction": "Explore prime and composite numbers through explanations and worked examples.",
-  "definition": "A prime number is a whole number greater than 1 with exactly two positive factors: 1 and itself. A composite number has more than two positive factors. Zero and one are neither prime nor composite.",
+  "definition": "A prime number is a whole number greater than 1 with exactly two positive factors: 1 and itself. A composite number has more than two positive factors. Zero and one are neither prime nor composite. Within 100, test divisibility by 2, 3, 5 and 7 (for numbers greater than 7). If one divides exactly, the number is composite; otherwise it is prime. A factor pair with both factors greater than 1 proves a number is composite.",
   "visuals": [
     {
       "label": "Prime: 7",
@@ -246,6 +246,27 @@
         "21 = 3 × 7, so it has factors besides 1 and itself."
       ],
       "answer": "composite"
+    },
+    {
+      "question": "Classify 0: prime, composite or neither.",
+      "steps": [
+        "0 is not prime or composite."
+      ],
+      "answer": "neither"
+    },
+    {
+      "question": "Classify 91: prime or composite.",
+      "steps": [
+        "91 = 7 × 13."
+      ],
+      "answer": "composite"
+    },
+    {
+      "question": "Classify 97: prime or composite.",
+      "steps": [
+        "97 is not divisible by 2, 3, 5 or 7."
+      ],
+      "answer": "prime"
     }
   ],
   "exercises": [
@@ -290,9 +311,51 @@
       "question": "How many positive factors does any prime have?",
       "answer": 2,
       "solution": "1 and the number itself."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Classify 0: prime, composite or neither.",
+      "answer": "neither",
+      "solution": "0 is not prime or composite."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Classify 1: prime, composite or neither.",
+      "answer": "neither",
+      "solution": "1 has only one positive factor."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Classify 91: prime or composite.",
+      "answer": "composite",
+      "solution": "91 = 7 × 13."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Classify 97: prime or composite.",
+      "answer": "prime",
+      "solution": "97 is not divisible by 2, 3, 5 or 7."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A teacher has 37 counters. Can they be arranged into equal rows with more than one row and more than one counter per row? yes/no",
+      "answer": "no",
+      "solution": "37 is prime."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "A teacher has 42 counters. Can they be arranged into equal rows of more than one counter with more than one row? yes/no",
+      "answer": "yes",
+      "solution": "42 = 6 × 7, so it is composite."
     }
   ],
-  "summary": "A prime number is a whole number greater than 1 with exactly two positive factors: 1 and itself. A composite number has more than two positive factors. Zero and one are neither prime nor composite.",
+  "summary": "A prime number is a whole number greater than 1 with exactly two positive factors: 1 and itself. A composite number has more than two positive factors. Zero and one are neither prime nor composite. Within 100, test divisibility by 2, 3, 5 and 7 (for numbers greater than 7). If one divides exactly, the number is composite; otherwise it is prime. A factor pair with both factors greater than 1 proves a number is composite.",
   "relatedTopics": [
     "primary-4-operations-estimation",
     "secondary-1-hcf-lcm"
