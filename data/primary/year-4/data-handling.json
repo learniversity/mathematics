@@ -1,30 +1,168 @@
 {
   "id": "primary-4-data-handling",
-  "title": "Tables, Bar Charts and Line Graphs",
+  "title": "Tables, Pictographs and Bar Charts",
   "level": "primary-4",
   "category": "Statistics",
-  "introduction": "Build Primary 4 mathematical understanding through tables, bar charts and line graphs.",
-  "definition": "A frequency table summarises counts. A bar chart compares categories, while a line graph connects observations in order, often over time. Axes need labels and consistent scales. Interpret changes by comparing values.",
+  "introduction": "Collect individual observations, organise them in frequency tables, construct pictographs and bar charts, and use them to answer everyday questions.",
+  "definition": "Ungrouped data records individual observations without grouping values into intervals. Count each category using tally marks and record its frequency in a table. To construct a pictograph, give it a title, list the categories, choose a key (for example, one symbol represents 2 pupils), and draw the correct number of symbols. If half a symbol is used, it represents half the key value. To construct a bar chart, give it a title, label the category and frequency axes, start the frequency scale at zero and use equal intervals. Draw bars of equal width with equal gaps, and match their heights to the frequencies. Read the key or scale before comparing values, finding totals or calculating differences. Check that the sum of the frequencies equals the number of observations.",
   "visuals": [
     {
-      "label": "Line graph",
-      "description": "Values rise from 4 to 8, then fall to 6.",
-      "alt": "Line graph — Values rise from 4 to 8, then fall to 6.",
+      "label": "Pictograph",
+      "description": "Each circle represents two books. Ali read 4, Mei 6, and Ravi 2.",
+      "alt": "Books read pictograph: Ali two circles, Mei three circles, Ravi one circle; each circle represents two books.",
       "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 12,
+            "font-size": 11,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Books read"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 33,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Ali"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 50,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Mei"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 67,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Ravi"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 93,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "● = 2 books"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 55,
+            "cy": 30,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 72,
+            "cy": 30,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 55,
+            "cy": 47,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 72,
+            "cy": 47,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 89,
+            "cy": 47,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 55,
+            "cy": 64,
+            "r": 5,
+            "fill": "currentColor"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Bar chart",
+      "description": "The same data represented using bars and a scale of 2 books per interval.",
+      "alt": "Bar chart: Ali 4 books, Mei 6 books, Ravi 2 books.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 88,
+            "y": 9,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Books read"
+        },
         {
           "tag": "polyline",
           "attrs": {
+            "points": "30,16 30,78 150,78",
             "fill": "none",
             "stroke": "currentColor",
-            "stroke-width": 2,
-            "points": "23,9 23,85 150,85"
+            "stroke-width": 1.5
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 12,
-            "y": 88,
+            "x": 8,
+            "y": 14,
+            "font-size": 7,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Books"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 21,
+            "y": 81,
             "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
@@ -32,10 +170,20 @@
           "text": "0"
         },
         {
+          "tag": "line",
+          "attrs": {
+            "x1": 27,
+            "y1": 78,
+            "x2": 30,
+            "y2": 78,
+            "stroke": "currentColor"
+          }
+        },
+        {
           "tag": "text",
           "attrs": {
-            "x": 12,
-            "y": 70,
+            "x": 21,
+            "y": 63,
             "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
@@ -43,10 +191,20 @@
           "text": "2"
         },
         {
+          "tag": "line",
+          "attrs": {
+            "x1": 27,
+            "y1": 60,
+            "x2": 30,
+            "y2": 60,
+            "stroke": "currentColor"
+          }
+        },
+        {
           "tag": "text",
           "attrs": {
-            "x": 12,
-            "y": 52,
+            "x": 21,
+            "y": 45,
             "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
@@ -54,10 +212,20 @@
           "text": "4"
         },
         {
+          "tag": "line",
+          "attrs": {
+            "x1": 27,
+            "y1": 42,
+            "x2": 30,
+            "y2": 42,
+            "stroke": "currentColor"
+          }
+        },
+        {
           "tag": "text",
           "attrs": {
-            "x": 12,
-            "y": 34,
+            "x": 21,
+            "y": 27,
             "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
@@ -65,90 +233,80 @@
           "text": "6"
         },
         {
+          "tag": "line",
+          "attrs": {
+            "x1": 27,
+            "y1": 24,
+            "x2": 30,
+            "y2": 24,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 43,
+            "y": 42,
+            "width": 22,
+            "height": 36,
+            "fill": "currentColor",
+            "fill-opacity": 0.65
+          }
+        },
+        {
           "tag": "text",
           "attrs": {
-            "x": 12,
-            "y": 16,
+            "x": 54,
+            "y": 90,
             "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "8"
+          "text": "Ali"
         },
         {
-          "tag": "polyline",
+          "tag": "rect",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "points": "45,49 85,13 125,31"
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
+            "x": 81,
+            "y": 24,
+            "width": 22,
+            "height": 54,
             "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 45,
-            "cy": 49,
-            "r": 3
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 85,
-            "cy": 13,
-            "r": 3
-          }
-        },
-        {
-          "tag": "circle",
-          "attrs": {
-            "fill": "currentColor",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 125,
-            "cy": 31,
-            "r": 3
+            "fill-opacity": 0.65
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 45,
-            "y": 97,
-            "font-size": 10,
+            "x": 92,
+            "y": 90,
+            "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "A"
+          "text": "Mei"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 119,
+            "y": 60,
+            "width": 22,
+            "height": 18,
+            "fill": "currentColor",
+            "fill-opacity": 0.65
+          }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 85,
-            "y": 97,
-            "font-size": 10,
+            "x": 130,
+            "y": 90,
+            "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "B"
-        },
-        {
-          "tag": "text",
-          "attrs": {
-            "x": 125,
-            "y": 97,
-            "font-size": 10,
-            "text-anchor": "middle",
-            "fill": "currentColor"
-          },
-          "text": "C"
+          "text": "Ravi"
         }
       ]
     }
@@ -156,65 +314,137 @@
   "formulas": [],
   "examples": [
     {
-      "question": "Temperatures at 8, 10 and 12 o'clock are 24°C, 27°C and 31°C.",
+      "question": "Organise the observations red, blue, red, green, blue, red into a frequency table.",
       "steps": [
-        "31 − 24 = 7."
+        "List each category once.",
+        "Count red 3 times, blue 2 times and green once.",
+        "Check 3 + 2 + 1 = 6 observations."
       ],
-      "answer": "7°C increase"
+      "answer": "Red: 3; Blue: 2; Green: 1."
     },
     {
-      "question": "A table gives 12 red, 18 blue and 10 green votes.",
+      "question": "Construct a pictograph for Ali 4 books, Mei 6 books and Ravi 2 books, using one circle for 2 books.",
       "steps": [
-        "Total = 12 + 18 + 10."
+        "Write the title and key: one circle = 2 books.",
+        "Divide each frequency by 2: Ali 4 ÷ 2 = 2; Mei 6 ÷ 2 = 3; Ravi 2 ÷ 2 = 1.",
+        "Draw the corresponding circles beside each name, as shown in the pictograph."
       ],
-      "answer": "40"
+      "answer": "Ali: 2 circles; Mei: 3 circles; Ravi: 1 circle."
+    },
+    {
+      "question": "Construct a bar chart using the same books data.",
+      "steps": [
+        "Label the horizontal axis with names and vertical axis with number of books.",
+        "Mark a scale from 0 to 6 in equal intervals of 2.",
+        "Draw equally wide, separated bars at heights 4, 6 and 2."
+      ],
+      "answer": "Ali: 4; Mei: 6; Ravi: 2, as shown in the bar chart."
+    },
+    {
+      "question": "A pictograph uses one symbol for 4 pupils. A category has 2 full symbols and half a symbol. How many pupils?",
+      "steps": [
+        "Two full symbols represent 2 × 4 = 8.",
+        "Half a symbol represents 4 ÷ 2 = 2.",
+        "8 + 2 = 10."
+      ],
+      "answer": "10 pupils"
+    },
+    {
+      "question": "Using the books charts, how many more books did Mei read than Ravi, and how many books were read altogether?",
+      "steps": [
+        "Compare Mei and Ravi: 6 − 2 = 4.",
+        "Add all frequencies: 4 + 6 + 2 = 12."
+      ],
+      "answer": "4 more books; 12 books altogether."
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "numeric",
-      "question": "Rainfall Mon 8 mm, Tue 12 mm, Wed 5 mm. Total mm?",
-      "answer": 25,
-      "solution": "8 + 12 + 5."
+      "question": "Data: cat, dog, cat, fish, dog, cat. Frequency of cat?",
+      "answer": 3,
+      "solution": "Cat occurs three times."
     },
     {
       "id": "q2",
       "type": "numeric",
-      "question": "Sales Jan 20, Feb 35, Mar 30. Increase Jan to Feb?",
-      "answer": 15,
-      "solution": "35 − 20."
+      "question": "A pictograph uses one star for 5 pupils. Four stars represent how many pupils?",
+      "answer": 20,
+      "solution": "4 × 5 = 20 pupils."
     },
     {
       "id": "q3",
       "type": "numeric",
-      "question": "Temperature drops from 32°C to 26°C. Drop in degrees?",
-      "answer": 6,
-      "solution": "32 − 26."
+      "question": "A pictograph uses one circle for 4 books. How many full circles represent 12 books?",
+      "answer": 3,
+      "solution": "12 ÷ 4 = 3 circles."
     },
     {
       "id": "q4",
-      "type": "text",
-      "question": "Votes: A=14, B=23, C=9. Highest category?",
-      "answer": "B",
-      "solution": "23 is greatest."
+      "type": "numeric",
+      "question": "A key is one symbol = 6 tickets. Two full symbols and half a symbol represent how many tickets?",
+      "answer": 15,
+      "solution": "2 × 6 + 6 ÷ 2 = 15 tickets."
     },
     {
       "id": "q5",
       "type": "numeric",
-      "question": "A chart scale increases by 10. Sixth interval value?",
-      "answer": 60,
-      "solution": "6 × 10."
+      "question": "Draw a pictograph for apples 8, pears 4 and oranges 6, using one circle for 2 fruit. How many circles for oranges?",
+      "answer": 3,
+      "solution": "6 ÷ 2 = 3 circles; apples need 4 and pears 2."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "Values 5, 8, 11. Total?",
-      "answer": 24,
-      "solution": "5 + 8 + 11."
+      "question": "Draw a bar chart for red 10, blue 15 and green 5 votes using a scale of 5 per interval. How many intervals high is the blue bar?",
+      "answer": 3,
+      "solution": "15 ÷ 5 = 3 intervals. Start at zero."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Should bars for different categories have equal widths? yes/no",
+      "answer": "yes",
+      "solution": "Equal widths make the heights comparable."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Using the books bar chart above, how many books did Mei read?",
+      "answer": 6,
+      "solution": "Read Mei's bar at 6 on the vertical axis."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Using the books pictograph above, how many books did Ali and Ravi read together?",
+      "answer": 6,
+      "solution": "Ali: 2 × 2 = 4; Ravi: 1 × 2 = 2; 4 + 2 = 6."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "A bar chart has 14 votes for A, 23 for B and 9 for C. Which category has the most votes?",
+      "answer": "B",
+      "solution": "23 is greater than 14 and 9."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A recycling chart shows paper 24 kg, plastic 16 kg and glass 10 kg. Total mass in kg?",
+      "answer": 50,
+      "solution": "24 + 16 + 10 = 50 kg."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A class has 30 pupils. A chart records 12 walking and 8 cycling; the rest take a bus. How many take the bus?",
+      "answer": 10,
+      "solution": "30 − 12 − 8 = 10. Check: 12 + 8 + 10 = 30."
     }
   ],
-  "summary": "A frequency table summarises counts. A bar chart compares categories, while a line graph connects observations in order, often over time. Axes need labels and consistent scales. Interpret changes by comparing values.",
+  "summary": "Organise ungrouped data into a frequency table; construct pictographs with a clear key and bar charts with labelled axes, equal-width bars and a consistent scale. Interpret the charts and solve everyday problems.",
   "relatedTopics": [
     "secondary-2-mean-mode-range",
     "secondary-2-probability-introduction"
