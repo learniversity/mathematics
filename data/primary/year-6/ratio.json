@@ -4,182 +4,187 @@
   "level": "primary-6",
   "category": "Arithmetic",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through ratio, sharing and proportional reasoning.",
-  "definition": "Ratios compare ordered quantities. To share a total in a ratio, add the ratio parts, divide the total by this sum and multiply by each part. For equivalent ratios, multiply or divide all terms by the same positive number.",
+  "definition": "A ratio compares two quantities in the stated order. Convert measurements of the same kind to a common unit before simplifying. Divide both terms by their greatest common factor to write a ratio in simplest form. Equivalent ratios are obtained by multiplying or dividing both terms by the same positive number. To determine proportional quantities, find the value of one ratio part and multiply by the required number of parts, or scale both terms equally. To share a total in a two-part ratio, add the parts, divide the total by that sum and multiply by each part.",
   "visuals": [
     {
-      "label": "2:3:5",
-      "description": "Ten equal shares grouped into 2, 3 and 5.",
-      "alt": "2:3:5 — Ten equal shares grouped into 2, 3 and 5.",
+      "label": "Ratio 2:3 in simplest form",
+      "description": "Four filled and six outlined blocks form 4:6. Group in pairs to obtain 2:3.",
+      "alt": "Four filled blocks and six outlined blocks, grouped into five pairs.",
       "elements": [
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#777",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 5,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "currentColor",
+            "fill-opacity": 0.5,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#777",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 20,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "currentColor",
+            "fill-opacity": 0.5,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 35,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "currentColor",
+            "fill-opacity": 0.5,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 50,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "currentColor",
+            "fill-opacity": 0.5,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 65,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#bbb",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 80,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#bbb",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 95,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#bbb",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 110,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#bbb",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 125,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#bbb",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 140,
             "y": 30,
             "width": 15,
-            "height": 40
+            "height": 36,
+            "fill": "none",
+            "fill-opacity": 1,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 20,
-            "y": 22,
-            "font-size": 11,
+            "x": 35,
+            "y": 20,
+            "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "2"
+          "text": "4"
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 57,
-            "y": 22,
-            "font-size": 11,
+            "x": 110,
+            "y": 20,
+            "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "3"
+          "text": "6"
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 117,
-            "y": 22,
-            "font-size": 11,
+            "x": 80,
+            "y": 84,
+            "font-size": 9,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
-          "text": "5"
+          "text": "4:6 = 2:3"
         }
       ]
     }
   ],
   "formulas": [
     {
+      "expression": "a:b = (a ÷ k):(b ÷ k)",
+      "description": "k is the greatest common factor for simplest form."
+    },
+    {
       "expression": "Share = total × individual parts/total parts",
-      "description": "Ratio sharing."
+      "description": "For sharing in a given ratio."
     }
   ],
   "examples": [
     {
-      "question": "Share RM240 in ratio 2:3:5.",
+      "question": "Share RM240 in ratio 2:3.",
       "steps": [
-        "10 parts; one part RM24."
+        "2 + 3 = 5 parts; RM240 ÷ 5 = RM48 per part.",
+        "2 × 48 = 96; 3 × 48 = 144."
       ],
-      "answer": "RM48, RM72, RM120"
+      "answer": "RM96 and RM144"
     },
     {
       "question": "Mix paint in ratio 3:2. The mixture totals 15 L.",
@@ -187,6 +192,34 @@
         "5 parts; one part 3 L."
       ],
       "answer": "9 L and 6 L"
+    },
+    {
+      "question": "Simplify 18:30.",
+      "steps": [
+        "Divide both terms by greatest common factor 6."
+      ],
+      "answer": "3:5"
+    },
+    {
+      "question": "Simplify 1.5 m : 90 cm.",
+      "steps": [
+        "150:90; divide by 30 = 5:3."
+      ],
+      "answer": "5:3"
+    },
+    {
+      "question": "Complete 3:5 = __:40.",
+      "steps": [
+        "40 ÷ 5 = 8; 3 × 8 = 24."
+      ],
+      "answer": "24"
+    },
+    {
+      "question": "A recipe mixes syrup and water in ratio 2:7. With 1.4 L water, how many mL of syrup?",
+      "steps": [
+        "1,400 ÷ 7 = 200 mL per part; 2 × 200 = 400 mL."
+      ],
+      "answer": "400"
     }
   ],
   "exercises": [
@@ -200,9 +233,9 @@
     {
       "id": "q2",
       "type": "numeric",
-      "question": "Share 180 in ratio 2:3:4. Largest share?",
-      "answer": 80,
-      "solution": "180 ÷ 9 × 4."
+      "question": "Share 180 in ratio 2:3. Larger share?",
+      "answer": 108,
+      "solution": "180 ÷ 5 × 3 = 108."
     },
     {
       "id": "q3",
@@ -231,9 +264,79 @@
       "question": "Share 96 in ratio 5:7. Smaller share?",
       "answer": 40,
       "solution": "96 ÷ 12 × 5."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Simplify 18:30.",
+      "answer": "3:5",
+      "solution": "Divide both terms by greatest common factor 6."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Simplify 1.5 m : 90 cm.",
+      "answer": "5:3",
+      "solution": "150:90; divide by 30 = 5:3."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Simplify 750 mL : 2 L.",
+      "answer": "3:8",
+      "solution": "750:2000; divide by 250 = 3:8."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Simplify 2.4:3.6.",
+      "answer": "2:3",
+      "solution": "Multiply by 10 to obtain 24:36, then divide by 12."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Complete 4:7 = 20:__.",
+      "answer": 35,
+      "solution": "20 ÷ 4 = 5; 7 × 5 = 35."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Complete 3:5 = __:40.",
+      "answer": 24,
+      "solution": "40 ÷ 5 = 8; 3 × 8 = 24."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Red to blue counters are in ratio 3:5. There are 24 red counters. Number of blue counters?",
+      "answer": 40,
+      "solution": "24 ÷ 3 = 8; 8 × 5 = 40."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A recipe mixes syrup and water in ratio 2:7. With 1.4 L water, how many mL of syrup?",
+      "answer": 400,
+      "solution": "1,400 ÷ 7 = 200 mL per part; 2 × 200 = 400 mL."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "Two groups share 96 books in ratio 5:3. How many books does the first group receive?",
+      "answer": 60,
+      "solution": "96 ÷ 8 = 12; 12 × 5 = 60."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A printer produces 150 pages in 5 minutes at a constant rate. How many pages in 12 minutes?",
+      "answer": 360,
+      "solution": "150 ÷ 5 = 30; 30 × 12 = 360."
     }
   ],
-  "summary": "Ratios compare ordered quantities. To share a total in a ratio, add the ratio parts, divide the total by this sum and multiply by each part. For equivalent ratios, multiply or divide all terms by the same positive number.",
+  "summary": "A ratio compares two quantities in the stated order. Convert measurements of the same kind to a common unit before simplifying. Divide both terms by their greatest common factor to write a ratio in simplest form. Equivalent ratios are obtained by multiplying or dividing both terms by the same positive number. To determine proportional quantities, find the value of one ratio part and multiply by the required number of parts, or scale both terms equally. To share a total in a two-part ratio, add the parts, divide the total by that sum and multiply by each part.",
   "relatedTopics": [
     "primary-6-percentage-reverse",
     "secondary-1-direct-inverse-proportion"
