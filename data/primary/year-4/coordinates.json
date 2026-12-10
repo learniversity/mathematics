@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Build Primary 4 mathematical understanding through coordinates on a grid.",
-  "definition": "A coordinate pair (x,y) identifies a point on a grid. The x-coordinate measures horizontal movement from the origin and the y-coordinate measures vertical movement. In the first quadrant, both coordinates are nonnegative.",
+  "definition": "A coordinate pair (x,y) identifies a point on a grid. The x-coordinate measures horizontal movement from the origin and the y-coordinate measures vertical movement. In the first quadrant, both coordinates are nonnegative. The horizontal axis is the x-axis, the vertical axis is the y-axis, and their intersection is the origin O (0,0). To read a marked point, follow it vertically to the x-axis and horizontally to the y-axis. To mark a point, draw a grid with equal intervals and locate the intersection of its x and y values.",
   "visuals": [
     {
       "label": "(3,2)",
@@ -302,6 +302,27 @@
         "Add 3 to x; y is unchanged."
       ],
       "answer": "(5,4)"
+    },
+    {
+      "question": "Which axis is horizontal?",
+      "steps": [
+        "The x-axis runs horizontally."
+      ],
+      "answer": "x-axis"
+    },
+    {
+      "question": "Which axis is vertical?",
+      "steps": [
+        "The y-axis runs vertically."
+      ],
+      "answer": "y-axis"
+    },
+    {
+      "question": "On squared paper draw axes numbered 0 to 8. Mark A four squares right and three squares up from O. Write its coordinate as (x,y).",
+      "steps": [
+        "The horizontal position is 4 and the vertical position is 3."
+      ],
+      "answer": "(4,3)"
     }
   ],
   "exercises": [
@@ -346,9 +367,44 @@
       "question": "Point (2,3) moves 4 right and 1 up. New x?",
       "answer": 6,
       "solution": "2 + 4."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which axis is horizontal?",
+      "answer": "x-axis",
+      "solution": "The x-axis runs horizontally."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which axis is vertical?",
+      "answer": "y-axis",
+      "solution": "The y-axis runs vertically."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "On squared paper draw axes numbered 0 to 8. Mark A four squares right and three squares up from O. Write its coordinate as (x,y).",
+      "answer": "(4,3)",
+      "solution": "The horizontal position is 4 and the vertical position is 3."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "On a classroom map, the door is at (1,2) and the bookshelf at (5,3). Which coordinate identifies the bookshelf?",
+      "answer": "(5,3)",
+      "solution": "Read x = 5, then y = 3."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Draw a point B at (0,5). On which axis is it?",
+      "answer": "y-axis",
+      "solution": "Its horizontal coordinate is zero."
     }
   ],
-  "summary": "A coordinate pair (x,y) identifies a point on a grid. The x-coordinate measures horizontal movement from the origin and the y-coordinate measures vertical movement. In the first quadrant, both coordinates are nonnegative.",
+  "summary": "A coordinate pair (x,y) identifies a point on a grid. The x-coordinate measures horizontal movement from the origin and the y-coordinate measures vertical movement. In the first quadrant, both coordinates are nonnegative.  The horizontal axis is the x-axis, the vertical axis is the y-axis, and their intersection is the origin O (0,0). To read a marked point, follow it vertically to the x-axis and horizontally to the y-axis. To mark a point, draw a grid with equal intervals and locate the intersection of its x and y values.",
   "relatedTopics": [
     "primary-4-volume",
     "secondary-2-mean-mode-range"
