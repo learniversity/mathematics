@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Statistics",
   "introduction": "Learn mean, median, mode and range through explanations and practice.",
-  "definition": "The mean is the sum divided by count. The median is the middle value after sorting, or the mean of the two middle values if the count is even. The mode is the most frequent value or values. Range measures the difference between largest and smallest.",
+  "definition": "The mean is the sum divided by count. The median is the middle value after sorting, or the mean of the two middle values if the count is even. The mode is the most frequent value or values. Range measures the difference between largest and smallest. Ungrouped data may be listed individually or shown as counts in a pictograph, bar chart or pie chart. To find numerical statistics from charts, recover the actual numerical observations using the key, scale or percentage and total. A mode may be a category name; mean, median and range require numerical values. Do not average category names or sector angles to find the mean of observations.",
   "visuals": [
     {
       "label": "Median",
@@ -153,6 +153,27 @@
         "Sum = 45; count = 5."
       ],
       "answer": "9"
+    },
+    {
+      "question": "A pictograph shows scores 2, 4 and 6 with respectively one, two and one symbols; each symbol means 2 pupils. What is the mode score?",
+      "steps": [
+        "Frequencies are 2, 4 and 2 pupils; score 4 occurs most."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Using scores 1, 2, 3 with frequencies 2, 3, 1, find the mean.",
+      "steps": [
+        "(1×2 + 2×3 + 3×1) ÷ 6 = 11/6."
+      ],
+      "answer": "11/6"
+    },
+    {
+      "question": "For the same scores 2, 4, 6, find the range.",
+      "steps": [
+        "6 − 2 = 4."
+      ],
+      "answer": "4"
     }
   ],
   "exercises": [
@@ -197,9 +218,58 @@
       "question": "Five values have mean 12. Sum?",
       "answer": 60,
       "solution": "5 × 12."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A pictograph shows scores 2, 4 and 6 with respectively one, two and one symbols; each symbol means 2 pupils. What is the mode score?",
+      "answer": 4,
+      "solution": "Frequencies are 2, 4 and 2 pupils; score 4 occurs most."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A bar chart shows scores 1, 2, 3 with frequencies 2, 3, 1. Median score?",
+      "answer": 2,
+      "solution": "Ordered observations: 1,1,2,2,2,3. Middle two are 2 and 2."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Using scores 1, 2, 3 with frequencies 2, 3, 1, find the mean.",
+      "answer": "11/6",
+      "solution": "(1×2 + 2×3 + 3×1) ÷ 6 = 11/6."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A pie chart of 20 pupils shows scores 2, 4, 6 with percentages 25%, 50%, 25%. Mean score?",
+      "answer": 4,
+      "solution": "Counts are 5,10,5. (2×5 + 4×10 + 6×5) ÷ 20 = 4."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "For the same scores 2, 4, 6, find the range.",
+      "answer": 4,
+      "solution": "6 − 2 = 4."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Daily books read: 2, 3, 3, 4, 8. Mean?",
+      "answer": 4,
+      "solution": "(2+3+3+4+8) ÷ 5 = 4."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A survey has 12 pupils choosing red and 8 blue. Modal colour?",
+      "answer": "red",
+      "solution": "Red has the higher frequency."
     }
   ],
-  "summary": "The mean is the sum divided by count. The median is the middle value after sorting, or the mean of the two middle values if the count is even. The mode is the most frequent value or values. Range measures the difference between largest and smallest.",
+  "summary": "The mean is the sum divided by count. The median is the middle value after sorting, or the mean of the two middle values if the count is even. The mode is the most frequent value or values. Range measures the difference between largest and smallest. Ungrouped data may be listed individually or shown as counts in a pictograph, bar chart or pie chart. To find numerical statistics from charts, recover the actual numerical observations using the key, scale or percentage and total. A mode may be a category name; mean, median and range require numerical values. Do not average category names or sector angles to find the mean of observations.",
   "relatedTopics": [
     "secondary-2-number-sequences",
     "primary-5-graphs"
