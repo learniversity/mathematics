@@ -972,7 +972,7 @@
     {
       "id": "primary-5-fraction-operations",
       "level": "primary-5",
-      "title": "Mixed Operations with Fractions",
+      "title": "Decimal Rounding and Operations",
       "path": "data/primary/year-5/fraction-operations.json"
     },
     {
@@ -984,7 +984,7 @@
     {
       "id": "primary-5-percent-change",
       "level": "primary-5",
-      "title": "Percentage Increase and Decrease",
+      "title": "Percentages of Quantities Including Above 100%",
       "path": "data/primary/year-5/percent-change.json"
     },
     {
