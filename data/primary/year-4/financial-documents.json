@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Explore bills, receipts, invoices and vouchers using everyday examples.",
-  "definition": "A bill states an amount due, an invoice requests payment for goods or services, a receipt records payment, and a voucher may provide a specified reduction. Read quantities, prices, totals and amounts paid.",
+  "definition": "A bill states an amount due, an invoice requests payment for goods or services, a receipt records payment, and a voucher may provide a specified reduction. Read quantities, prices, totals and amounts paid. Keep a savings and expenditure record with date, money received, money spent, money saved and cumulative savings. Compare the record with your budget to identify unnecessary spending and check progress towards a goal. Keep receipts to verify amounts. For example, Monday: received RM10, spent RM6, saved RM4; Tuesday: received RM10, spent RM7, saved RM3; cumulative savings RM7.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,27 @@
         "3 × 12 + 4."
       ],
       "answer": "RM40"
+    },
+    {
+      "question": "Monday savings RM4, Tuesday RM3, Wednesday RM5. Total savings (RM)?",
+      "steps": [
+        "RM4 + RM3 + RM5 = RM12."
+      ],
+      "answer": "12"
+    },
+    {
+      "question": "A weekly savings goal is RM20. The record shows RM6, RM4 and RM5 saved. How much more is needed (RM)?",
+      "steps": [
+        "RM20 − (RM6 + RM4 + RM5) = RM5."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "A pupil received RM30 and recorded expenses of RM8 and RM12. Amount available for savings (RM)?",
+      "steps": [
+        "RM30 − RM8 − RM12 = RM10."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -58,8 +79,36 @@
       "question": "Which document records payment: invoice or receipt?",
       "answer": "receipt",
       "solution": "An invoice requests payment; a receipt confirms payment received. Therefore, the receipt records payment."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Monday savings RM4, Tuesday RM3, Wednesday RM5. Total savings (RM)?",
+      "answer": 12,
+      "solution": "RM4 + RM3 + RM5 = RM12."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A weekly savings goal is RM20. The record shows RM6, RM4 and RM5 saved. How much more is needed (RM)?",
+      "answer": 5,
+      "solution": "RM20 − (RM6 + RM4 + RM5) = RM5."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A pupil received RM30 and recorded expenses of RM8 and RM12. Amount available for savings (RM)?",
+      "answer": 10,
+      "solution": "RM30 − RM8 − RM12 = RM10."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which helps check actual spending against a budget: a spending record or a shopping wish list?",
+      "answer": "spending record",
+      "solution": "A spending record contains actual amounts paid; a wish list does not."
     }
   ],
-  "summary": "A bill states an amount due, an invoice requests payment for goods or services, a receipt records payment, and a voucher may provide a specified reduction. Read quantities, prices, totals and amounts paid.",
+  "summary": "A bill states an amount due, an invoice requests payment for goods or services, a receipt records payment, and a voucher may provide a specified reduction. Read quantities, prices, totals and amounts paid. Record savings and expenses regularly to track progress and check your budget.",
   "relatedTopics": []
 }
