@@ -4,8 +4,116 @@
   "level": "primary-5",
   "category": "Geometry",
   "introduction": "Explore perimeter and area of combined shapes using everyday examples.",
-  "definition": "Split a combined shape into nonoverlapping rectangles, squares or triangles to calculate area. For perimeter, count the outside boundary only and omit shared edges.",
-  "visuals": [],
+  "definition": "Split a combined shape into nonoverlapping rectangles, squares or triangles to calculate area. For perimeter, count the outside boundary only and omit shared edges. For two shapes joined along a side, perimeter equals the sum of the individual perimeters minus twice the shared edge length. For area, add the two areas if they do not overlap. Triangle area = base × perpendicular height ÷ 2, including equilateral, isosceles and right triangles. A regular polygon's perimeter equals its number of sides multiplied by its side length.",
+  "visuals": [
+    {
+      "label": "Joined square and rectangle",
+      "description": "The dashed shared edge is excluded from perimeter; add both areas.",
+      "alt": "6 by 4 rectangle joined to 4 by 4 square.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 24,
+            "width": 78,
+            "height": 52,
+            "fill": "currentColor",
+            "fill-opacity": 0.1
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 93,
+            "y": 24,
+            "width": 52,
+            "height": 52,
+            "fill": "currentColor",
+            "fill-opacity": 0.23
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 15,
+            "y": 24,
+            "width": 130,
+            "height": 52,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 93,
+            "y1": 24,
+            "x2": 93,
+            "y2": 76,
+            "stroke": "currentColor",
+            "stroke-dasharray": "4 3"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 54,
+            "y": 18,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6 cm"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 119,
+            "y": 18,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4 cm"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 9,
+            "y": 53,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 54,
+            "y": 53,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "24 cm²"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 119,
+            "y": 53,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "16 cm²"
+        }
+      ]
+    }
+  ],
   "formulas": [],
   "examples": [
     {
@@ -14,6 +122,27 @@
         "Area=24+16; perimeter=20+16−8."
       ],
       "answer": "40 cm²; 28 cm"
+    },
+    {
+      "question": "A regular pentagon and regular hexagon each have 4 cm sides and share one complete side. Outer perimeter in cm?",
+      "steps": [
+        "5 × 4 + 6 × 4 − 2 × 4 = 36 cm."
+      ],
+      "answer": "36"
+    },
+    {
+      "question": "A 4 cm by 3 cm rectangle shares its 4 cm side with a right triangle whose sides are 3, 4 and 5 cm. Outer perimeter in cm?",
+      "steps": [
+        "14 + 12 − 8 = 18 cm."
+      ],
+      "answer": "18"
+    },
+    {
+      "question": "A 6 by 4 cm rectangle is joined to an isosceles triangle of base 6 cm and height 4 cm. Area in cm²?",
+      "steps": [
+        "6 × 4 + 6 × 4 ÷ 2 = 36 cm²."
+      ],
+      "answer": "36"
     }
   ],
   "exercises": [
@@ -22,44 +151,100 @@
       "type": "numeric",
       "question": "Two squares of side 3 cm share a side. Area?",
       "answer": 18,
-      "solution": "Answer: 18"
+      "solution": "2 × (3 × 3) = 18 cm²."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Two squares of side 3 cm share a side. Perimeter?",
       "answer": 18,
-      "solution": "Answer: 18"
+      "solution": "12 + 12 − 2 × 3 = 18 cm."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Rectangle 8×5 plus nonoverlapping triangle base 6 height 4. Area?",
       "answer": 52,
-      "solution": "Answer: 52"
+      "solution": "8 × 5 + 6 × 4 ÷ 2 = 52 square units."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "Two nonoverlapping triangles have areas 10 and 12. Total?",
       "answer": 22,
-      "solution": "Answer: 22"
+      "solution": "10 + 12 = 22 square units."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Square side 5 and rectangle 5×2 share side 5. Perimeter?",
       "answer": 24,
-      "solution": "Answer: 24"
+      "solution": "20 + 14 − 2 × 5 = 24 units."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "Rectangle 10×8 with 2×3 corner cut out. Area?",
       "answer": 74,
-      "solution": "Answer: 74"
+      "solution": "10 × 8 − 2 × 3 = 74 square units."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A regular pentagon and regular hexagon each have 4 cm sides and share one complete side. Outer perimeter in cm?",
+      "answer": 36,
+      "solution": "5 × 4 + 6 × 4 − 2 × 4 = 36 cm."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A regular heptagon and regular octagon each have sides of 3 cm and share one side. Outer perimeter in cm?",
+      "answer": 39,
+      "solution": "7 × 3 + 8 × 3 − 2 × 3 = 39 cm."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A 6 cm square shares a side with an equilateral triangle of side 6 cm. Outer perimeter in cm?",
+      "answer": 30,
+      "solution": "24 + 18 − 12 = 30 cm."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A 4 cm by 3 cm rectangle shares its 4 cm side with a right triangle whose sides are 3, 4 and 5 cm. Outer perimeter in cm?",
+      "answer": 18,
+      "solution": "14 + 12 − 8 = 18 cm."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "An isosceles triangle has sides 5, 5 and 6 cm. It shares its 6 cm base with a 6 by 4 cm rectangle. Outer perimeter in cm?",
+      "answer": 24,
+      "solution": "16 + 20 − 12 = 24 cm."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A 6 by 4 cm rectangle is joined to an isosceles triangle of base 6 cm and height 4 cm. Area in cm²?",
+      "answer": 36,
+      "solution": "6 × 4 + 6 × 4 ÷ 2 = 36 cm²."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A square with side 8 cm joins an equilateral triangle of base 8 cm and measured height approximately 6.9 cm. Approximate combined area in cm²?",
+      "answer": 91.6,
+      "solution": "64 + 8 × 6.9 ÷ 2 = 91.6 cm²."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A 5 by 4 m rectangular garden is joined to a right triangular garden with base 4 m and perpendicular height 3 m. Total area in m²?",
+      "answer": 26,
+      "solution": "5 × 4 + 4 × 3 ÷ 2 = 26 m²."
     }
   ],
-  "summary": "Split a combined shape into nonoverlapping rectangles, squares or triangles to calculate area. For perimeter, count the outside boundary only and omit shared edges.",
+  "summary": "Split a combined shape into nonoverlapping rectangles, squares or triangles to calculate area. For perimeter, count the outside boundary only and omit shared edges. For two shapes joined along a side, perimeter equals the sum of the individual perimeters minus twice the shared edge length. For area, add the two areas if they do not overlap. Triangle area = base × perpendicular height ÷ 2, including equilateral, isosceles and right triangles. A regular polygon's perimeter equals its number of sides multiplied by its side length.",
   "relatedTopics": []
 }
