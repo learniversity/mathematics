@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Arithmetic",
   "introduction": "Build on earlier mathematics by studying whole numbers to 1,000,000.",
-  "definition": "A six-digit number has hundred-thousands, ten-thousands, thousands, hundreds, tens and ones. Each position is ten times the value of the position immediately to its right. A million is ten hundred-thousands.",
+  "definition": "A six-digit number has hundred-thousands, ten-thousands, thousands, hundreds, tens and ones. Each position is ten times the value of the position immediately to its right. A million is ten hundred-thousands. Compare numbers from the highest place first. Arrange them in ascending (smallest to largest) or descending order. A prime number has exactly two positive factors, 1 and itself. Within 100, test divisibility by 2, 3, 5 and 7; 1 is not prime, and 2 is the only even prime.",
   "visuals": [
     {
       "label": "604,083",
@@ -238,6 +238,27 @@
         "800,000 + 2,000 + 9."
       ],
       "answer": "802,009"
+    },
+    {
+      "question": "Is 1 prime? yes/no",
+      "steps": [
+        "1 has only one positive factor."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "Is 97 prime? yes/no",
+      "steps": [
+        "97 is not divisible by 2, 3, 5 or 7."
+      ],
+      "answer": "yes"
+    },
+    {
+      "question": "Is 91 prime? yes/no",
+      "steps": [
+        "91 = 7 × 13."
+      ],
+      "answer": "no"
     }
   ],
   "exercises": [
@@ -282,9 +303,58 @@
       "question": "Write nine hundred thousand and forty in digits.",
       "answer": 900040,
       "solution": "900,000 + 40."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Is 1 prime? yes/no",
+      "answer": "no",
+      "solution": "1 has only one positive factor."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Is 97 prime? yes/no",
+      "answer": "yes",
+      "solution": "97 is not divisible by 2, 3, 5 or 7."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Is 91 prime? yes/no",
+      "answer": "no",
+      "solution": "91 = 7 × 13."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Smallest prime number?",
+      "answer": 2,
+      "solution": "2 has factors 1 and 2."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Smallest of 605,010, 650,001 and 605,001?",
+      "answer": 605001,
+      "solution": "Compare digits from the highest place."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Largest of 900,099, 909,009 and 900,990?",
+      "answer": 909009,
+      "solution": "909 thousands exceeds 900 thousands."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Write 700,025 in words.",
+      "answer": "seven hundred thousand and twenty-five",
+      "solution": "700,000 + 25."
     }
   ],
-  "summary": "A six-digit number has hundred-thousands, ten-thousands, thousands, hundreds, tens and ones. Each position is ten times the value of the position immediately to its right. A million is ten hundred-thousands.",
+  "summary": "A six-digit number has hundred-thousands, ten-thousands, thousands, hundreds, tens and ones. Each position is ten times the value of the position immediately to its right. A million is ten hundred-thousands. Compare numbers from the highest place first. Arrange them in ascending (smallest to largest) or descending order. A prime number has exactly two positive factors, 1 and itself. Within 100, test divisibility by 2, 3, 5 and 7; 1 is not prime, and 2 is the only even prime.",
   "relatedTopics": [
     "primary-5-rounding"
   ]
