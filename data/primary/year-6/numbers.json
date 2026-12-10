@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Arithmetic",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through whole numbers to 10,000,000.",
-  "definition": "Place value extends to millions and ten-millions. Read large numbers in groups of three digits from the right; each group represents ones, thousands or millions. Use expanded form to check the value of each digit.",
+  "definition": "Place value extends to millions and ten-millions. Read large numbers in groups of three digits from the right; each group represents ones, thousands or millions. Use expanded form to check the value of each digit. Represent numbers up to 10,000,000 in digits, words, expanded form or a place-value table. To find a number pattern, compare consecutive terms and identify the repeated rule.",
   "visuals": [
     {
       "label": "6,304,082",
@@ -276,6 +276,27 @@
         "The hundred-thousands digit is 6, so round up."
       ],
       "answer": "8000000"
+    },
+    {
+      "question": "Write six million forty thousand and eight in digits.",
+      "steps": [
+        "6,000,000 + 40,000 + 8 = 6,040,008."
+      ],
+      "answer": "6040008"
+    },
+    {
+      "question": "Complete 2,400,000, 2,700,000, 3,000,000, __.",
+      "steps": [
+        "Add 300,000 each time."
+      ],
+      "answer": "3300000"
+    },
+    {
+      "question": "Complete 9,800,000, 9,600,000, 9,400,000, __.",
+      "steps": [
+        "Subtract 200,000 each time."
+      ],
+      "answer": "9200000"
     }
   ],
   "exercises": [
@@ -320,9 +341,37 @@
       "question": "What follows 9,999,999?",
       "answer": 10000000,
       "solution": "Add one."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Write six million forty thousand and eight in digits.",
+      "answer": 6040008,
+      "solution": "6,000,000 + 40,000 + 8 = 6,040,008."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write 10,000,000 in words.",
+      "answer": "ten million",
+      "solution": "10 groups of one million."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Complete 2,400,000, 2,700,000, 3,000,000, __.",
+      "answer": 3300000,
+      "solution": "Add 300,000 each time."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Complete 9,800,000, 9,600,000, 9,400,000, __.",
+      "answer": 9200000,
+      "solution": "Subtract 200,000 each time."
     }
   ],
-  "summary": "Place value extends to millions and ten-millions. Read large numbers in groups of three digits from the right; each group represents ones, thousands or millions. Use expanded form to check the value of each digit.",
+  "summary": "Place value extends to millions and ten-millions. Read large numbers in groups of three digits from the right; each group represents ones, thousands or millions. Use expanded form to check the value of each digit. Represent numbers up to 10,000,000 in digits, words, expanded form or a place-value table. To find a number pattern, compare consecutive terms and identify the repeated rule.",
   "relatedTopics": [
     "secondary-1-integer-operations"
   ]
