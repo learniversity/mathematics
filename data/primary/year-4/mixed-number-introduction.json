@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Learn proper, improper and mixed fractions through explanations and practice.",
-  "definition": "A proper fraction has a numerator smaller than its positive denominator. An improper fraction has numerator at least as large as its denominator. A mixed number combines a whole number and a proper fraction.",
+  "definition": "A proper fraction has a numerator smaller than its positive denominator. An improper fraction has numerator at least as large as its denominator. A mixed number combines a whole number and a proper fraction. To convert an improper fraction, divide the numerator by the denominator; the quotient is the whole part and the remainder is the new numerator. Reverse this by multiplying the whole part by the denominator and adding the numerator.",
   "visuals": [
     {
       "label": "3/4",
@@ -277,6 +277,27 @@
         "Keep the denominator 5."
       ],
       "answer": "13/5"
+    },
+    {
+      "question": "Convert 17/5 to a mixed number.",
+      "steps": [
+        "17 ÷ 5 = 3 remainder 2."
+      ],
+      "answer": "3 2/5"
+    },
+    {
+      "question": "Convert 23/6 to a mixed number.",
+      "steps": [
+        "23 ÷ 6 = 3 remainder 5."
+      ],
+      "answer": "3 5/6"
+    },
+    {
+      "question": "Convert 4 3/7 to an improper fraction.",
+      "steps": [
+        "4 × 7 + 3 = 31."
+      ],
+      "answer": "31/7"
     }
   ],
   "exercises": [
@@ -321,9 +342,51 @@
       "question": "Remainder numerator of 13/5 as a mixed number?",
       "answer": 3,
       "solution": "13 = 2 × 5 + 3."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Convert 17/5 to a mixed number.",
+      "answer": "3 2/5",
+      "solution": "17 ÷ 5 = 3 remainder 2."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Convert 23/6 to a mixed number.",
+      "answer": "3 5/6",
+      "solution": "23 ÷ 6 = 3 remainder 5."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Convert 4 3/7 to an improper fraction.",
+      "answer": "31/7",
+      "solution": "4 × 7 + 3 = 31."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Convert 2 5/8 to an improper fraction.",
+      "answer": "21/8",
+      "solution": "2 × 8 + 5 = 21."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Convert 29/10 to a mixed number.",
+      "answer": "2 9/10",
+      "solution": "29 ÷ 10 = 2 remainder 9."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Convert 6 1/4 to an improper fraction.",
+      "answer": "25/4",
+      "solution": "6 × 4 + 1 = 25."
     }
   ],
-  "summary": "A proper fraction has a numerator smaller than its positive denominator. An improper fraction has numerator at least as large as its denominator. A mixed number combines a whole number and a proper fraction.",
+  "summary": "A proper fraction has a numerator smaller than its positive denominator. An improper fraction has numerator at least as large as its denominator. A mixed number combines a whole number and a proper fraction. To convert an improper fraction, divide the numerator by the denominator; the quotient is the whole part and the remainder is the new numerator. Reverse this by multiplying the whole part by the denominator and adding the numerator.",
   "relatedTopics": [
     "secondary-1-factors-multiples",
     "primary-3-fraction-simplification"
