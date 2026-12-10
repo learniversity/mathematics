@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Divide the quantity by the denominator and multiply by the numerator.",
-  "definition": "Divide the quantity by the denominator and multiply by the numerator.",
+  "definition": "Divide the quantity by the denominator and multiply by the numerator. For a mixed number of a quantity, convert to an improper fraction first, or find the whole-number multiple and fractional part separately.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -21,6 +21,27 @@
         "30 ÷ 5 × 3 = 18."
       ],
       "answer": "18"
+    },
+    {
+      "question": "Find 1 1/2 of 24.",
+      "steps": [
+        "24 + 24 ÷ 2 = 36."
+      ],
+      "answer": "36"
+    },
+    {
+      "question": "Find 2 3/4 of 16.",
+      "steps": [
+        "2 × 16 + 3 × (16 ÷ 4) = 32 + 12."
+      ],
+      "answer": "44"
+    },
+    {
+      "question": "Find 1 2/5 of 35.",
+      "steps": [
+        "35 + 2 × 7 = 49."
+      ],
+      "answer": "49"
     }
   ],
   "exercises": [
@@ -51,8 +72,50 @@
       "question": "Find 3/8 of 40.",
       "answer": 15,
       "solution": "40 ÷ 8 × 3 = 15. Answer: 15"
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "Find 1 1/2 of 24.",
+      "answer": 36,
+      "solution": "24 + 24 ÷ 2 = 36."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "Find 2 3/4 of 16.",
+      "answer": 44,
+      "solution": "2 × 16 + 3 × (16 ÷ 4) = 32 + 12."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Find 1 2/5 of 35.",
+      "answer": 49,
+      "solution": "35 + 2 × 7 = 49."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Find 5/6 of 72.",
+      "answer": 60,
+      "solution": "72 ÷ 6 × 5 = 60."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "One batch uses 12 cups. How many cups for 2 1/3 batches?",
+      "answer": 28,
+      "solution": "2 × 12 + 12 ÷ 3 = 28."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A class has 40 pupils; 3/8 join a club. How many?",
+      "answer": 15,
+      "solution": "40 ÷ 8 × 3 = 15."
     }
   ],
-  "summary": "Divide the quantity by the denominator and multiply by the numerator.",
+  "summary": "Divide the quantity by the denominator and multiply by the numerator. For a mixed number of a quantity, convert to an improper fraction first, or find the whole-number multiple and fractional part separately.",
   "relatedTopics": []
 }
