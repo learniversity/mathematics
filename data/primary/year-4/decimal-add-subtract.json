@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through decimal addition and subtraction to three places.",
-  "definition": "Align decimal points so equal place values line up. Fill empty decimal places with zeros. Regroup in the same way as whole numbers and keep the point aligned in the result.",
+  "definition": "Align decimal points so equal place values line up. Fill empty decimal places with zeros. Regroup in the same way as whole numbers and keep the point aligned in the result. Add up to three decimals and subtract up to two decimals from one decimal, using at most three decimal places.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -23,6 +23,27 @@
         "Regroup across the zeros."
       ],
       "answer": "11.325"
+    },
+    {
+      "question": "2.125 + 0.36 + 4.005",
+      "steps": [
+        "2.125 + 0.360 = 2.485; + 4.005 = 6.490."
+      ],
+      "answer": "6.49"
+    },
+    {
+      "question": "8.750 − 2.125 − 1.305",
+      "steps": [
+        "8.750 − 2.125 = 6.625; − 1.305 = 5.320."
+      ],
+      "answer": "5.32"
+    },
+    {
+      "question": "0.009 + 0.091 + 0.9",
+      "steps": [
+        "0.009 + 0.091 = 0.100; + 0.900 = 1."
+      ],
+      "answer": "1"
     }
   ],
   "exercises": [
@@ -67,9 +88,51 @@
       "question": "30 − 19.875",
       "answer": 10.125,
       "solution": "Write 30 as 30.000. Subtract: 30.000 − 19.875 = 10.125."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "2.125 + 0.36 + 4.005",
+      "answer": 6.49,
+      "solution": "2.125 + 0.360 = 2.485; + 4.005 = 6.490."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "8.750 − 2.125 − 1.305",
+      "answer": 5.32,
+      "solution": "8.750 − 2.125 = 6.625; − 1.305 = 5.320."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "0.009 + 0.091 + 0.9",
+      "answer": 1,
+      "solution": "0.009 + 0.091 = 0.100; + 0.900 = 1."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "12.5 − 3.075 − 2.425",
+      "answer": 7,
+      "solution": "12.500 − 3.075 = 9.425; − 2.425 = 7."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Three bags weigh 1.275, 2.4 and 0.825 kg. Total kg?",
+      "answer": 4.5,
+      "solution": "1.275 + 2.400 + 0.825 = 4.500."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A 9.5 L tank loses 2.375 L and 1.125 L. Remaining L?",
+      "answer": 6,
+      "solution": "9.500 − 2.375 − 1.125 = 6.000."
     }
   ],
-  "summary": "Align decimal points so equal place values line up. Fill empty decimal places with zeros. Regroup in the same way as whole numbers and keep the point aligned in the result.",
+  "summary": "Align decimal points so equal place values line up. Fill empty decimal places with zeros. Regroup in the same way as whole numbers and keep the point aligned in the result. Add up to three decimals and subtract up to two decimals from one decimal, using at most three decimal places.",
   "relatedTopics": [
     "primary-4-decimals",
     "primary-4-decimal-multiply-divide"
