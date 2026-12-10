@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Build Primary 4 mathematical understanding through types and properties of triangles.",
-  "definition": "A triangle has three sides and three interior angles. Its interior angles sum to 180°. By sides, a triangle is equilateral (three equal), isosceles (at least two equal) or scalene (all unequal). By angles, it may be acute, right or obtuse.",
+  "definition": "A triangle has three sides and three interior angles. Its interior angles sum to 180°. By sides, a triangle is equilateral (three equal), isosceles (at least two equal) or scalene (all unequal). By angles, it may be acute, right or obtuse. An isosceles triangle can be recognised by its two equal sides. A right triangle can also be isosceles or scalene; side classification and angle classification describe different properties.",
   "visuals": [
     {
       "label": "Equilateral",
@@ -99,6 +99,20 @@
         "180 ÷ 3."
       ],
       "answer": "60°"
+    },
+    {
+      "question": "A triangle has sides 5 cm, 5 cm and 6 cm. Name its type by sides.",
+      "steps": [
+        "Exactly two sides are equal."
+      ],
+      "answer": "isosceles"
+    },
+    {
+      "question": "A triangle has sides 3 cm, 4 cm and 5 cm. Name its type by sides.",
+      "steps": [
+        "All three side lengths differ."
+      ],
+      "answer": "scalene"
     }
   ],
   "exercises": [
@@ -143,9 +157,30 @@
       "question": "A triangle with one 100° angle is acute, right or obtuse?",
       "answer": "obtuse",
       "solution": "One angle exceeds 90°."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "A triangle has sides 5 cm, 5 cm and 6 cm. Name its type by sides.",
+      "answer": "isosceles",
+      "solution": "Exactly two sides are equal."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A triangle has sides 3 cm, 4 cm and 5 cm. Name its type by sides.",
+      "answer": "scalene",
+      "solution": "All three side lengths differ."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A triangle has one square corner. Name its type by angles.",
+      "answer": "right",
+      "solution": "A square corner is a right angle."
     }
   ],
-  "summary": "A triangle has three sides and three interior angles. Its interior angles sum to 180°. By sides, a triangle is equilateral (three equal), isosceles (at least two equal) or scalene (all unequal). By angles, it may be acute, right or obtuse.",
+  "summary": "A triangle has three sides and three interior angles. Its interior angles sum to 180°. By sides, a triangle is equilateral (three equal), isosceles (at least two equal) or scalene (all unequal). By angles, it may be acute, right or obtuse. An isosceles triangle can be recognised by its two equal sides. A right triangle can also be isosceles or scalene; side classification and angle classification describe different properties.",
   "relatedTopics": [
     "secondary-1-angle-calculations",
     "primary-4-quadrilaterals"
