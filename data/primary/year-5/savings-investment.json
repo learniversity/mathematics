@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Measurement",
   "introduction": "Explore savings, investment and interest using everyday examples.",
-  "definition": "Savings preserve money for later use. Investments aim for returns but can lose value. Simple interest is based on original principal; compound interest adds interest to the balance before the next interest period. Use hypothetical rates for calculations.",
+  "definition": "Savings preserve money for later use. Investments aim for returns but can lose value. Simple interest is based on original principal; compound interest adds interest to the balance before the next interest period. Use hypothetical rates for calculations. Dividends are distributions to shareholders, often from company profits. A bonus is an additional benefit or reward. Savings may earn interest; investments can rise or fall in value and returns are not guaranteed.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,20 @@
         "RM10 each year; total interest RM20."
       ],
       "answer": "RM120"
+    },
+    {
+      "question": "Which interest is calculated on the original deposit only: simple or compound?",
+      "steps": [
+        "Simple interest uses the original principal each period."
+      ],
+      "answer": "simple"
+    },
+    {
+      "question": "RM100 earns 10% compound interest annually for two years. How much interest is earned in year two (RM)?",
+      "steps": [
+        "Year one balance = RM110; 10% of RM110 = RM11."
+      ],
+      "answer": "11"
     }
   ],
   "exercises": [
@@ -22,44 +36,72 @@
       "type": "numeric",
       "question": "RM200 saved at 5% simple annual interest for one year. Interest RM?",
       "answer": 10,
-      "solution": "Answer: 10"
+      "solution": "RM200 × 5/100 = RM10."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "RM100 at 10% compounded annually for two years. Balance RM?",
       "answer": 121,
-      "solution": "Answer: 121"
+      "solution": "Year one: RM100 + RM10 = RM110; year two: RM110 + RM11 = RM121."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "RM100 investment falls to RM80. Loss RM?",
       "answer": 20,
-      "solution": "Answer: 20"
+      "solution": "RM100 − RM80 = RM20."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "RM50 saved each month for 6 months. Total?",
       "answer": 300,
-      "solution": "Answer: 300"
+      "solution": "RM50 × 6 = RM300."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "RM400 investment gives RM20 dividend. Return amount RM?",
       "answer": 20,
-      "solution": "Answer: 20"
+      "solution": "The stated dividend is RM20."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Can investments lose value? yes/no",
       "answer": "yes",
-      "solution": "Answer: yes"
+      "solution": "Yes; an investment may fall below its original value."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which interest is calculated on the original deposit only: simple or compound?",
+      "answer": "simple",
+      "solution": "Simple interest uses the original principal each period."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "RM100 earns 10% compound interest annually for two years. How much interest is earned in year two (RM)?",
+      "answer": 11,
+      "solution": "Year one balance = RM110; 10% of RM110 = RM11."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A company distributes part of its profits to shareholders. What is this payment called?",
+      "answer": "dividend",
+      "solution": "A dividend is a distribution to shareholders."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "An investment balance of RM500 receives an additional bonus of RM15. New balance in RM?",
+      "answer": 515,
+      "solution": "RM500 + RM15 = RM515; a bonus is an additional benefit."
     }
   ],
-  "summary": "Savings preserve money for later use. Investments aim for returns but can lose value. Simple interest is based on original principal; compound interest adds interest to the balance before the next interest period. Use hypothetical rates for calculations.",
+  "summary": "Savings preserve money for later use. Investments aim for returns but can lose value. Simple interest is based on original principal; compound interest adds interest to the balance before the next interest period. Use hypothetical rates for calculations. Dividends are distributions to shareholders, often from company profits. A bonus is an additional benefit or reward. Savings may earn interest; investments can rise or fall in value and returns are not guaranteed.",
   "relatedTopics": []
 }
