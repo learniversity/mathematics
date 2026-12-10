@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Learn parallel and perpendicular lines through explanations and practice.",
-  "definition": "Parallel lines in a plane never meet, even when extended. Perpendicular lines meet at a right angle. Opposite sides of rectangles are parallel; adjacent sides are perpendicular.",
+  "definition": "Parallel lines in a plane never meet, even when extended. Perpendicular lines meet at a right angle. Opposite sides of rectangles are parallel; adjacent sides are perpendicular. To draw parallel lines on squared paper, draw two horizontal lines along different grid rows, or use a ruler and set square to draw two lines in the same direction. To draw perpendicular lines, draw one straight line and use a set square to draw another at a right angle. On squared paper, a horizontal grid line and a vertical grid line meet at a right angle. Check the drawing with the corner of a set square.",
   "visuals": [
     {
       "label": "Parallel",
@@ -96,6 +96,20 @@
         "A 90° angle is a right angle."
       ],
       "answer": "perpendicular"
+    },
+    {
+      "question": "On squared paper, draw a horizontal line along row 2 and another along row 5. Name the relationship.",
+      "steps": [
+        "Both run in the same direction and never meet."
+      ],
+      "answer": "parallel"
+    },
+    {
+      "question": "Draw a horizontal line and a vertical line that crosses it. Name their relationship.",
+      "steps": [
+        "They meet at a right angle."
+      ],
+      "answer": "perpendicular"
     }
   ],
   "exercises": [
@@ -133,9 +147,30 @@
       "question": "Name lines that never meet in a plane.",
       "answer": "parallel",
       "solution": "Distinct parallel lines never intersect."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "On squared paper, draw a horizontal line along row 2 and another along row 5. Name the relationship.",
+      "answer": "parallel",
+      "solution": "Both run in the same direction and never meet."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Draw a horizontal line and a vertical line that crosses it. Name their relationship.",
+      "answer": "perpendicular",
+      "solution": "They meet at a right angle."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which tool helps check a right angle: a set square or a measuring tape?",
+      "answer": "set square",
+      "solution": "The right-angle corner of a set square fits the intersection."
     }
   ],
-  "summary": "Parallel lines in a plane never meet, even when extended. Perpendicular lines meet at a right angle. Opposite sides of rectangles are parallel; adjacent sides are perpendicular.",
+  "summary": "Parallel lines in a plane never meet, even when extended. Perpendicular lines meet at a right angle. Opposite sides of rectangles are parallel; adjacent sides are perpendicular. To draw parallel lines on squared paper, draw two horizontal lines along different grid rows, or use a ruler and set square to draw two lines in the same direction. To draw perpendicular lines, draw one straight line and use a set square to draw another at a right angle. On squared paper, a horizontal grid line and a vertical grid line meet at a right angle. Check the drawing with the corner of a set square.",
   "relatedTopics": [
     "primary-4-angles-and-turns",
     "primary-4-composite-perimeter"
