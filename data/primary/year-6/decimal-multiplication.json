@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Arithmetic",
   "introduction": "Build on earlier mathematics by studying multiplying decimals by decimals.",
-  "definition": "Multiply as whole numbers, then place the decimal point so the product has as many decimal places as the two factors have combined. Estimate before calculating to check the size of the product.",
+  "definition": "Multiply as whole numbers, then place the decimal point so the product has as many decimal places as the two factors have combined. Estimate before calculating to check the size of the product. In Year 6, select calculations whose exact products have no more than three decimal places after removing unnecessary trailing zeros.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -55,9 +55,9 @@
     {
       "id": "q5",
       "type": "numeric",
-      "question": "0.04 × 0.03",
-      "answer": 0.0012,
-      "solution": "4 × 3 = 12 ten-thousandths."
+      "question": "0.04 × 0.3",
+      "answer": 0.012,
+      "solution": "4 × 3 = 12; three decimal places give 0.012."
     },
     {
       "id": "q6",
@@ -67,7 +67,7 @@
       "solution": "2.4 × 1.5."
     }
   ],
-  "summary": "Multiply as whole numbers, then place the decimal point so the product has as many decimal places as the two factors have combined. Estimate before calculating to check the size of the product.",
+  "summary": "Multiply as whole numbers, then place the decimal point so the product has as many decimal places as the two factors have combined. Estimate before calculating to check the size of the product. In Year 6, select calculations whose exact products have no more than three decimal places after removing unnecessary trailing zeros.",
   "relatedTopics": [
     "primary-5-fraction-operations",
     "primary-6-decimal-division"
