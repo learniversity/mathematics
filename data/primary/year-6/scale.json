@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Geometry",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through scale drawings and maps.",
-  "definition": "A scale is the ratio of drawing length to actual length in the same units. A scale of 1:n means one drawing unit represents n actual units. Multiply drawing length by n to find actual length and divide actual length by n to find drawing length.",
+  "definition": "A scale is the ratio of drawing length to actual length in the same units. A scale of 1:n means one drawing unit represents n actual units. Multiply drawing length by n to find actual length and divide actual length by n to find drawing length. A scale can also be stated in words (1 cm represents 1 km) or by a scale bar with labelled equal intervals. To interpret a scale bar, divide its labelled distance by the measured number of centimetres or grid intervals. 1 km = 100,000 cm. Convert both quantities into identical units before expressing a ratio.",
   "visuals": [
     {
       "label": "Scale 1:100",
@@ -80,15 +80,150 @@
           "text": "100 cm"
         }
       ]
+    },
+    {
+      "label": "Graduated scale bar",
+      "description": "Each equal interval represents 1 km. The complete bar represents 5 km.",
+      "alt": "Scale bar with five equal segments labelled from zero to five kilometres.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 20,
+            "y": 40,
+            "width": 24,
+            "height": 10,
+            "fill": "currentColor",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 44,
+            "y": 40,
+            "width": 24,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 68,
+            "y": 40,
+            "width": 24,
+            "height": 10,
+            "fill": "currentColor",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 92,
+            "y": 40,
+            "width": 24,
+            "height": 10,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 116,
+            "y": 40,
+            "width": 24,
+            "height": 10,
+            "fill": "currentColor",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 20,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 44,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 68,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 92,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 116,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 140,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 80,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "km"
+        }
+      ]
     }
   ],
   "formulas": [
     {
       "expression": "Actual length = drawing length × n",
-      "description": "For scale 1:n."
-    },
-    {
-      "expression": "Actual area = drawing area × n²",
       "description": "For scale 1:n."
     }
   ],
@@ -106,6 +241,20 @@
         "400 cm÷50."
       ],
       "answer": "8 cm"
+    },
+    {
+      "question": "Express the scale 1 cm represents 1 km as a ratio.",
+      "steps": [
+        "1 km = 100,000 cm, so 1:100000."
+      ],
+      "answer": "1:100000"
+    },
+    {
+      "question": "A scale bar 4 cm long represents 8 km. Actual distance for 6 cm on the map in km?",
+      "steps": [
+        "8 ÷ 4 = 2 km per cm; 6 × 2 = 12 km."
+      ],
+      "answer": "12"
     }
   ],
   "exercises": [
@@ -147,12 +296,40 @@
     {
       "id": "q6",
       "type": "numeric",
-      "question": "Scale 1:10, drawing area 6 cm². Actual area cm²?",
-      "answer": 600,
-      "solution": "Area factor is 10²."
+      "question": "A 2 cm scale bar represents 10 km. A map distance is 7 cm. Actual distance in km?",
+      "answer": 35,
+      "solution": "10 ÷ 2 = 5 km per cm; 7 × 5 = 35 km."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Express the scale 1 cm represents 1 km as a ratio.",
+      "answer": "1:100000",
+      "solution": "1 km = 100,000 cm, so 1:100000."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A map scale is 1 cm represents 2 km. Two locations are 3.5 cm apart. Actual distance in km?",
+      "answer": 7,
+      "solution": "3.5 × 2 = 7 km."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A scale bar 4 cm long represents 8 km. Actual distance for 6 cm on the map in km?",
+      "answer": 12,
+      "solution": "8 ÷ 4 = 2 km per cm; 6 × 2 = 12 km."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A map scale is 1:100,000. The actual distance is 7.5 km. Map distance in cm?",
+      "answer": 7.5,
+      "solution": "7.5 km = 750,000 cm; ÷ 100,000 = 7.5 cm."
     }
   ],
-  "summary": "A scale is the ratio of drawing length to actual length in the same units. A scale of 1:n means one drawing unit represents n actual units. Multiply drawing length by n to find actual length and divide actual length by n to find drawing length.",
+  "summary": "A scale is the ratio of drawing length to actual length in the same units. A scale of 1:n means one drawing unit represents n actual units. Multiply drawing length by n to find actual length and divide actual length by n to find drawing length. A scale can also be stated in words (1 cm represents 1 km) or by a scale bar with labelled equal intervals. To interpret a scale bar, divide its labelled distance by the measured number of centimetres or grid intervals. 1 km = 100,000 cm. Convert both quantities into identical units before expressing a ratio.",
   "relatedTopics": [
     "secondary-1-pythagoras",
     "secondary-5-enlargement"
