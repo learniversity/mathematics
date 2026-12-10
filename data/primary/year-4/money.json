@@ -3,8 +3,8 @@
   "title": "Budgets, Discounts and Money",
   "level": "primary-4",
   "category": "Measurement",
-  "introduction": "Build Primary 4 mathematical understanding through budgets, discounts and money.",
-  "definition": "A budget sets a spending limit. A discount reduces an original price. Calculate the discount from the original price and subtract it to obtain the sale price. Work in matching currency units.",
+  "introduction": "Use ringgit and sen to calculate costs up to RM100,000, plan budgets and make responsible financial choices.",
+  "definition": "Align ringgit and sen to two decimal places. Add up to three money amounts or subtract up to two amounts from one amount. Multiply or divide money by whole numbers of up to two digits. Keep amounts and results within RM100,000. For combined addition and subtraction, or combined multiplication and division, work from left to right. A budget plans income, necessary spending and savings towards a goal. Plan daily, weekly and monthly budgets; savings = income − spending when income is sufficient. Save in a money box or a bank account with adult guidance. Prioritise needs over wants, compare prices and quality using reliable sources, and consider how purchases affect savings. A discount reduces the original price.",
   "visuals": [],
   "formulas": [
     {
@@ -14,6 +14,10 @@
     {
       "expression": "Sale price = original price − discount",
       "description": "After discount."
+    },
+    {
+      "expression": "Savings = income − expenditure",
+      "description": "When income is at least expenditure."
     }
   ],
   "examples": [
@@ -32,6 +36,48 @@
         "120 − 84 = 36."
       ],
       "answer": "RM36 remaining"
+    },
+    {
+      "question": "RM24,500.75 + RM16,300.20 + RM9,199.05",
+      "steps": [
+        "RM24,500.75 + RM16,300.20 = RM40,800.95; + RM9,199.05 = RM50,000.00."
+      ],
+      "answer": "RM50000.00"
+    },
+    {
+      "question": "RM1,250.75 × 24",
+      "steps": [
+        "RM1,250.75 × 20 + RM1,250.75 × 4 = RM25,015 + RM5,003 = RM30,018."
+      ],
+      "answer": "RM30018.00"
+    },
+    {
+      "question": "RM48,600 ÷ 36",
+      "steps": [
+        "RM48,600 ÷ 36 = RM1,350; check RM1,350 × 36 = RM48,600."
+      ],
+      "answer": "RM1350.00"
+    },
+    {
+      "question": "RM245.50 × 12 ÷ 6",
+      "steps": [
+        "RM245.50 × 12 = RM2,946; RM2,946 ÷ 6 = RM491."
+      ],
+      "answer": "RM491.00"
+    },
+    {
+      "question": "A pupil receives RM8 daily for five school days and spends RM5 daily. Weekly savings in RM?",
+      "steps": [
+        "(RM8 − RM5) × 5 = RM15."
+      ],
+      "answer": "RM15.00"
+    },
+    {
+      "question": "You have RM20. Required school materials cost RM12 and a toy costs RM15. Which should you buy first: materials or toy?",
+      "steps": [
+        "School materials are a need. Buying the toy first leaves only RM5, which is insufficient for the materials."
+      ],
+      "answer": "materials"
     }
   ],
   "exercises": [
@@ -76,9 +122,93 @@
       "question": "20% discount on RM75. Sale price RM?",
       "answer": 60,
       "solution": "Discount = RM75 × 20/100 = RM15. Sale price = RM75 − RM15 = RM60."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "RM24,500.75 + RM16,300.20 + RM9,199.05",
+      "answer": 50000,
+      "solution": "RM24,500.75 + RM16,300.20 = RM40,800.95; + RM9,199.05 = RM50,000.00."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "RM80,000 − RM25,400.50 − RM14,599.50",
+      "answer": 40000,
+      "solution": "RM80,000 − RM25,400.50 = RM54,599.50; − RM14,599.50 = RM40,000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "RM1,250.75 × 24",
+      "answer": 30018,
+      "solution": "RM1,250.75 × 20 + RM1,250.75 × 4 = RM25,015 + RM5,003 = RM30,018."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "RM48,600 ÷ 36",
+      "answer": 1350,
+      "solution": "RM48,600 ÷ 36 = RM1,350; check RM1,350 × 36 = RM48,600."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "RM25,000 + RM18,750 − RM12,300",
+      "answer": 31450,
+      "solution": "RM43,750 − RM12,300 = RM31,450."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "RM245.50 × 12 ÷ 6",
+      "answer": 491,
+      "solution": "RM245.50 × 12 = RM2,946; RM2,946 ÷ 6 = RM491."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A pupil receives RM8 daily for five school days and spends RM5 daily. Weekly savings in RM?",
+      "answer": 15,
+      "solution": "(RM8 − RM5) × 5 = RM15."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A pupil saves RM15 weekly for four weeks. How much is saved in this four-week period (RM)?",
+      "answer": 60,
+      "solution": "RM15 × 4 = RM60."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A pupil receives RM100 this month. Transport costs RM40 and meals RM35. How much can be saved (RM)?",
+      "answer": 25,
+      "solution": "RM100 − RM40 − RM35 = RM25."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "You have RM20. Required school materials cost RM12 and a toy costs RM15. Which should you buy first: materials or toy?",
+      "answer": "materials",
+      "solution": "School materials are a need. Buying the toy first leaves only RM5, which is insufficient for the materials."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Two shops sell the same notebook: RM5 at Shop A and RM4 at Shop B, with the same quality and no extra costs. Which shop is cheaper? A or B",
+      "answer": "B",
+      "solution": "RM5 − RM4 = RM1 saved by choosing Shop B."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "A class collects RM960 for a trip. Tickets for 24 pupils cost RM30 each. Remaining money in RM?",
+      "answer": 240,
+      "solution": "Tickets = 24 × RM30 = RM720. Balance = RM960 − RM720 = RM240. Check RM720 + RM240 = RM960."
     }
   ],
-  "summary": "A budget sets a spending limit. A discount reduces an original price. Calculate the discount from the original price and subtract it to obtain the sale price. Work in matching currency units.",
+  "summary": "Calculate money accurately within RM100,000, plan spending and savings, prioritise needs, compare information before buying, and check that answers make sense.",
   "relatedTopics": [
     "primary-4-ratio",
     "primary-4-time"
