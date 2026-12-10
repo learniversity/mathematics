@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Explore cash, cards and electronic payments using everyday examples.",
-  "definition": "Cash uses notes and coins. Debit cards and electronic wallets pay using available balances, while credit cards can create debt. Record payments, balances and change; do not assume that all payment methods have the same fees.",
+  "definition": "Cash uses notes and coins. Debit cards and electronic wallets pay using available balances, while credit cards can create debt. Record payments, balances and change; do not assume that all payment methods have the same fees. Payment instruments can be used for goods (such as groceries) or services (such as a bus fare). Check the amount before confirming, keep the receipt, and never share a payment PIN or password. Use electronic payments with adult guidance.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,27 @@
         "60 − 23.50."
       ],
       "answer": "RM36.50"
+    },
+    {
+      "question": "A bus accepts a prepaid travel card. Is the fare a payment for goods or services?",
+      "steps": [
+        "Transport is a service; the card pays the fare."
+      ],
+      "answer": "services"
+    },
+    {
+      "question": "A shop accepts cash and QR payments. You have RM20 in cash and no e-wallet balance. Which method can you use?",
+      "steps": [
+        "You have sufficient cash available for a purchase costing up to RM20."
+      ],
+      "answer": "cash"
+    },
+    {
+      "question": "Should you share your payment PIN with a stranger? yes/no",
+      "steps": [
+        "Keep payment credentials private."
+      ],
+      "answer": "no"
     }
   ],
   "exercises": [
@@ -58,8 +79,29 @@
       "question": "Does unpaid credit-card spending create debt? yes/no",
       "answer": "yes",
       "solution": "Yes. Credit-card spending uses borrowed money, which remains a debt until repaid."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "A bus accepts a prepaid travel card. Is the fare a payment for goods or services?",
+      "answer": "services",
+      "solution": "Transport is a service; the card pays the fare."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A shop accepts cash and QR payments. You have RM20 in cash and no e-wallet balance. Which method can you use?",
+      "answer": "cash",
+      "solution": "You have sufficient cash available for a purchase costing up to RM20."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Should you share your payment PIN with a stranger? yes/no",
+      "answer": "no",
+      "solution": "Keep payment credentials private."
     }
   ],
-  "summary": "Cash uses notes and coins. Debit cards and electronic wallets pay using available balances, while credit cards can create debt. Record payments, balances and change; do not assume that all payment methods have the same fees.",
+  "summary": "Cash uses notes and coins. Debit cards and electronic wallets pay using available balances, while credit cards can create debt. Record payments, balances and change; do not assume that all payment methods have the same fees. Choose an appropriate accepted payment method and verify the amount before paying.",
   "relatedTopics": []
 }
