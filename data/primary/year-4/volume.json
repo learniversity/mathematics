@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Build Primary 4 mathematical understanding through volume of cubes and cuboids.",
-  "definition": "Volume measures the space occupied by a solid in cubic units. A cuboid's volume equals its length multiplied by width multiplied by height, using matching length units. A cube has equal length, width and height.",
+  "definition": "Volume measures the space occupied by a solid in cubic units. A cuboid's volume equals its length multiplied by width multiplied by height, using matching length units. A cube has equal length, width and height. Build a cuboid with unit cubes and count the number in each layer, then multiply by the number of layers. A unit cube of side 1 cm occupies 1 cm³. The formula gives the same count as packing the cuboid with unit cubes.",
   "visuals": [
     {
       "label": "Cuboid",
@@ -109,6 +109,20 @@
         "5 × 5 × 5."
       ],
       "answer": "125 cm³"
+    },
+    {
+      "question": "A model has 3 rows of 4 unit cubes in each layer and 2 layers. How many unit cubes?",
+      "steps": [
+        "3 × 4 × 2 = 24 unit cubes."
+      ],
+      "answer": "24"
+    },
+    {
+      "question": "A cube is built from 3 layers of 9 unit cubes. Volume in cubic units?",
+      "steps": [
+        "3 × 9 = 27 cubic units."
+      ],
+      "answer": "27"
     }
   ],
   "exercises": [
@@ -153,9 +167,30 @@
       "question": "1,000 cm³ equals how many litres?",
       "answer": 1,
       "solution": "1 cm³ = 1 mL."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A model has 3 rows of 4 unit cubes in each layer and 2 layers. How many unit cubes?",
+      "answer": 24,
+      "solution": "3 × 4 × 2 = 24 unit cubes."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A cube is built from 3 layers of 9 unit cubes. Volume in cubic units?",
+      "answer": 27,
+      "solution": "3 × 9 = 27 cubic units."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A box is 12 cm long, 5 cm wide and 4 cm high. How many 1 cm³ cubes fit exactly?",
+      "answer": 240,
+      "solution": "12 × 5 × 4 = 240 cubes."
     }
   ],
-  "summary": "Volume measures the space occupied by a solid in cubic units. A cuboid's volume equals its length multiplied by width multiplied by height, using matching length units. A cube has equal length, width and height.",
+  "summary": "Volume measures the space occupied by a solid in cubic units. A cuboid's volume equals its length multiplied by width multiplied by height, using matching length units. A cube has equal length, width and height. Build a cuboid with unit cubes and count the number in each layer, then multiply by the number of layers. A unit cube of side 1 cm occupies 1 cm³. The formula gives the same count as packing the cuboid with unit cubes.",
   "relatedTopics": [
     "primary-4-perimeter",
     "primary-4-coordinates"
