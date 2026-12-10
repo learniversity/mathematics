@@ -4,12 +4,178 @@
   "level": "primary-6",
   "category": "Measurement",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through time zones and date changes.",
-  "definition": "A time zone is expressed as an offset from Coordinated Universal Time (UTC). To convert between fixed offsets, subtract the source offset and add the destination offset. Track date changes across midnight. Actual local offsets can vary with daylight saving; use the offsets given in each question.",
-  "visuals": [],
+  "definition": "A time zone is expressed as an offset from Coordinated Universal Time (UTC). To convert between fixed offsets, subtract the source offset and add the destination offset. Track date changes across midnight. Actual local offsets can vary with daylight saving; use the offsets given in each question. UTC+8 means eight hours ahead of UTC; UTC−5 means five hours behind. On a number line, offsets increase to the right. The destination offset minus the starting offset gives the signed time difference: add a positive difference and subtract the magnitude of a negative difference. Malaysia uses UTC+8 nationwide, but some countries have several time zones. Indonesia has three: Jakarta UTC+7, Makassar UTC+8 and Jayapura UTC+9. Australia also has several; for example, Perth UTC+8 and Brisbane UTC+10. Some other Australian cities change offsets seasonally. Use the stated offsets for the date in each question. For travel, first add the elapsed journey time, then apply the difference between destination and departure offsets. If the result crosses midnight, adjust the day.",
+  "visuals": [
+    {
+      "label": "Time zone number line",
+      "description": "Jakarta UTC+7, Kuala Lumpur and Makassar UTC+8, Jayapura UTC+9. Each interval is one hour.",
+      "alt": "Number line showing UTC+7, UTC+8, UTC+9 and UTC+10, each separated by one hour.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 20,
+            "y1": 48,
+            "x2": 140,
+            "y2": 48,
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 20,
+            "y1": 42,
+            "x2": 20,
+            "y2": 54,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 60,
+            "y1": 42,
+            "x2": 60,
+            "y2": 54,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 100,
+            "y1": 42,
+            "x2": 100,
+            "y2": 54,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 140,
+            "y1": 42,
+            "x2": 140,
+            "y2": 54,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 20,
+            "y": 66,
+            "text-anchor": "middle",
+            "font-size": 9,
+            "fill": "currentColor"
+          },
+          "text": "+7"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 60,
+            "y": 66,
+            "text-anchor": "middle",
+            "font-size": 9,
+            "fill": "currentColor"
+          },
+          "text": "+8"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 66,
+            "text-anchor": "middle",
+            "font-size": 9,
+            "fill": "currentColor"
+          },
+          "text": "+9"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 140,
+            "y": 66,
+            "text-anchor": "middle",
+            "font-size": 9,
+            "fill": "currentColor"
+          },
+          "text": "+10"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 20,
+            "y": 31,
+            "text-anchor": "middle",
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Jakarta"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 60,
+            "y": 18,
+            "text-anchor": "middle",
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "KL"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 31,
+            "text-anchor": "middle",
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Jayapura"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 140,
+            "y": 18,
+            "text-anchor": "middle",
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Brisbane"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 89,
+            "text-anchor": "middle",
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "UTC offset (hours)"
+        }
+      ]
+    }
+  ],
   "formulas": [
     {
       "expression": "Destination time = source time − source offset + destination offset",
       "description": "Use fixed stated offsets."
+    },
+    {
+      "expression": "Time difference = destination UTC offset − source UTC offset",
+      "description": "Positive means ahead; negative means behind."
     }
   ],
   "examples": [
@@ -26,6 +192,34 @@
         "Add 13 h."
       ],
       "answer": "09:30 Tuesday"
+    },
+    {
+      "question": "Kuala Lumpur is UTC+8. Jakarta is UTC+7. What is the time difference in hours?",
+      "steps": [
+        "8 − 7 = 1 hour. Kuala Lumpur is one hour ahead."
+      ],
+      "answer": "1"
+    },
+    {
+      "question": "At 10:30 in Jakarta (UTC+7), what time is it in Jayapura (UTC+9)? Enter HH:MM.",
+      "steps": [
+        "9 − 7 = 2 hours ahead. 10:30 + 2 hours = 12:30."
+      ],
+      "answer": "12:30"
+    },
+    {
+      "question": "A flight leaves Kuala Lumpur (UTC+8) at 22:30 on Monday and takes 7 hours to Tokyo (UTC+9). Local arrival time? Enter HH:MM.",
+      "steps": [
+        "22:30 + 7 hours = 05:30 Tuesday in Kuala Lumpur; add 1 hour = 06:30 Tuesday in Tokyo."
+      ],
+      "answer": "06:30"
+    },
+    {
+      "question": "A flight leaves Tokyo (UTC+9) at 14:00 and arrives in Kuala Lumpur (UTC+8) at 19:30 on the same day. Flight duration in minutes?",
+      "steps": [
+        "19:30 in Kuala Lumpur equals 20:30 in Tokyo. 20:30 − 14:00 = 6 hours 30 minutes = 390 minutes."
+      ],
+      "answer": "390"
     }
   ],
   "exercises": [
@@ -70,9 +264,65 @@
       "question": "At UTC+0 it is 01:00 Tuesday. At UTC−5, which day?",
       "answer": "Monday",
       "solution": "Subtract 5 h."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Kuala Lumpur is UTC+8. Jakarta is UTC+7. What is the time difference in hours?",
+      "answer": 1,
+      "solution": "8 − 7 = 1 hour. Kuala Lumpur is one hour ahead."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "At 10:30 in Jakarta (UTC+7), what time is it in Jayapura (UTC+9)? Enter HH:MM.",
+      "answer": "12:30",
+      "solution": "9 − 7 = 2 hours ahead. 10:30 + 2 hours = 12:30."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "How many time zones does Indonesia have?",
+      "answer": 3,
+      "solution": "Indonesia uses UTC+7, UTC+8 and UTC+9."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Perth is UTC+8 and Brisbane is UTC+10. If Perth time is 17:45, what is Brisbane time? Enter HH:MM.",
+      "answer": "19:45",
+      "solution": "10 − 8 = 2 hours ahead; 17:45 + 2 hours = 19:45."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A video call is scheduled for 09:00 in Kuala Lumpur (UTC+8). A friend in Dubai (UTC+4) joins at what local time? Enter HH:MM.",
+      "answer": "05:00",
+      "solution": "4 − 8 = −4 hours; 09:00 − 4 hours = 05:00."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "A flight leaves Kuala Lumpur (UTC+8) at 22:30 on Monday and takes 7 hours to Tokyo (UTC+9). Local arrival time? Enter HH:MM.",
+      "answer": "06:30",
+      "solution": "22:30 + 7 hours = 05:30 Tuesday in Kuala Lumpur; add 1 hour = 06:30 Tuesday in Tokyo."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A flight leaves Tokyo (UTC+9) at 14:00 and arrives in Kuala Lumpur (UTC+8) at 19:30 on the same day. Flight duration in minutes?",
+      "answer": 390,
+      "solution": "19:30 in Kuala Lumpur equals 20:30 in Tokyo. 20:30 − 14:00 = 6 hours 30 minutes = 390 minutes."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Kuala Lumpur (UTC+8) time is 02:00 Friday. A city at UTC−4 has what local day?",
+      "answer": "Thursday",
+      "solution": "−4 − 8 = −12 hours; 02:00 Friday − 12 hours = 14:00 Thursday."
     }
   ],
-  "summary": "A time zone is expressed as an offset from Coordinated Universal Time (UTC). To convert between fixed offsets, subtract the source offset and add the destination offset. Track date changes across midnight. Actual local offsets can vary with daylight saving; use the offsets given in each question.",
+  "summary": "Recognise time zones as offsets from UTC. Calculate the difference by subtracting the starting offset from the destination offset, using a number line if useful. Adjust the clock and date, and include elapsed journey time when required. Some countries have multiple time zones.",
   "relatedTopics": [
     "secondary-2-average-speed",
     "secondary-4-measurement-precision"
