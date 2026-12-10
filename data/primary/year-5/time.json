@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Measurement",
   "introduction": "Build on earlier mathematics by studying elapsed time and timetables.",
-  "definition": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating.",
+  "definition": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating. For elapsed calendar time, count from the starting date to the finishing date, not both endpoints. Use the actual number of days in each month. February has 29 days in a leap year and 28 otherwise. A year divisible by 4 is a leap year, except century years unless divisible by 400. For years, months and days, advance by complete years, then complete months, then remaining days, using dates that exist in the calendar. For addition and subtraction involving fractional or decimal time, convert to a common smaller unit before calculating, including when the result needs regrouping. A percentage of a time unit can be converted to a fraction over 100 first.",
   "visuals": [
     {
       "label": "08:47 to 11:23",
@@ -226,6 +226,62 @@
         "100 × 3/4 = 75 years."
       ],
       "answer": "75"
+    },
+    {
+      "question": "From 1 February 2024 to 1 March 2024, how many days?",
+      "steps": [
+        "2024 is a leap year, so February contains 29 days."
+      ],
+      "answer": "29"
+    },
+    {
+      "question": "From 1 March to 10 May in the same year, express duration in months and days.",
+      "steps": [
+        "1 March to 1 May = 2 months; 1 May to 10 May = 9 days."
+      ],
+      "answer": "2 months 9 days"
+    },
+    {
+      "question": "From 5 January 2022 to 12 April 2024, express duration in years, months and days.",
+      "steps": [
+        "5 January 2022 to 5 January 2024 = 2 years; to 5 April = 3 months; to 12 April = 7 days."
+      ],
+      "answer": "2 years 3 months 7 days"
+    },
+    {
+      "question": "1 1/2 years + 5 months. Answer in months.",
+      "steps": [
+        "1.5 × 12 = 18; 18 + 5 = 23 months."
+      ],
+      "answer": "23"
+    },
+    {
+      "question": "3/5 century + 2 decades. Answer in decades.",
+      "steps": [
+        "3/5 × 10 = 6; 6 + 2 = 8 decades."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "1.5 years + 8 months. Answer in months.",
+      "steps": [
+        "18 + 8 = 26 months."
+      ],
+      "answer": "26"
+    },
+    {
+      "question": "1.5 centuries − 4 decades. Answer in decades.",
+      "steps": [
+        "15 − 4 = 11 decades."
+      ],
+      "answer": "11"
+    },
+    {
+      "question": "0.75 hour + 0.5 hour. Answer in hours.",
+      "steps": [
+        "0.75 + 0.5 = 1.25 hours."
+      ],
+      "answer": "1.25"
     }
   ],
   "exercises": [
@@ -396,9 +452,205 @@
       "question": "Add 1/4 day and 6 hours. Answer in hours.",
       "answer": 12,
       "solution": "24 × 1/4 + 6 = 12 hours."
+    },
+    {
+      "id": "q25",
+      "type": "numeric",
+      "question": "From Monday 08:00 to Wednesday 14:00, how many hours?",
+      "answer": 54,
+      "solution": "Two days = 48 hours; add 6 hours = 54 hours."
+    },
+    {
+      "id": "q26",
+      "type": "numeric",
+      "question": "From 1 February 2024 to 1 March 2024, how many days?",
+      "answer": 29,
+      "solution": "2024 is a leap year, so February contains 29 days."
+    },
+    {
+      "id": "q27",
+      "type": "text",
+      "question": "From 1 March to 10 May in the same year, express duration in months and days.",
+      "answer": "2 months 9 days",
+      "solution": "1 March to 1 May = 2 months; 1 May to 10 May = 9 days."
+    },
+    {
+      "id": "q28",
+      "type": "text",
+      "question": "From 5 January 2022 to 12 April 2024, express duration in years, months and days.",
+      "answer": "2 years 3 months 7 days",
+      "solution": "5 January 2022 to 5 January 2024 = 2 years; to 5 April = 3 months; to 12 April = 7 days."
+    },
+    {
+      "id": "q29",
+      "type": "text",
+      "question": "Is 2100 a leap year? yes/no",
+      "answer": "no",
+      "solution": "2100 is divisible by 100 but not by 400."
+    },
+    {
+      "id": "q30",
+      "type": "numeric",
+      "question": "3/4 hour − 20 minutes. Answer in minutes.",
+      "answer": 25,
+      "solution": "3/4 × 60 = 45; 45 − 20 = 25 minutes."
+    },
+    {
+      "id": "q31",
+      "type": "numeric",
+      "question": "2 1/2 days − 18 hours. Answer in hours.",
+      "answer": 42,
+      "solution": "2.5 × 24 = 60; 60 − 18 = 42 hours."
+    },
+    {
+      "id": "q32",
+      "type": "numeric",
+      "question": "1 1/2 years + 5 months. Answer in months.",
+      "answer": 23,
+      "solution": "1.5 × 12 = 18; 18 + 5 = 23 months."
+    },
+    {
+      "id": "q33",
+      "type": "numeric",
+      "question": "2/3 year − 3 months. Answer in months.",
+      "answer": 5,
+      "solution": "2/3 × 12 = 8; 8 − 3 = 5 months."
+    },
+    {
+      "id": "q34",
+      "type": "numeric",
+      "question": "1 1/2 decades + 4 years. Answer in years.",
+      "answer": 19,
+      "solution": "1.5 × 10 = 15; 15 + 4 = 19 years."
+    },
+    {
+      "id": "q35",
+      "type": "numeric",
+      "question": "4/5 decade − 3 years. Answer in years.",
+      "answer": 5,
+      "solution": "4/5 × 10 = 8; 8 − 3 = 5 years."
+    },
+    {
+      "id": "q36",
+      "type": "numeric",
+      "question": "3/5 century + 2 decades. Answer in decades.",
+      "answer": 8,
+      "solution": "3/5 × 10 = 6; 6 + 2 = 8 decades."
+    },
+    {
+      "id": "q37",
+      "type": "numeric",
+      "question": "3/4 century − 2 decades. Answer in years.",
+      "answer": 55,
+      "solution": "75 − 20 = 55 years."
+    },
+    {
+      "id": "q38",
+      "type": "numeric",
+      "question": "1/2 century + 15 years. Answer in years.",
+      "answer": 65,
+      "solution": "50 + 15 = 65 years."
+    },
+    {
+      "id": "q39",
+      "type": "numeric",
+      "question": "1.25 hours + 35 minutes. Answer in minutes.",
+      "answer": 110,
+      "solution": "1.25 × 60 = 75; 75 + 35 = 110 minutes."
+    },
+    {
+      "id": "q40",
+      "type": "numeric",
+      "question": "2.5 days + 6 hours. Answer in hours.",
+      "answer": 66,
+      "solution": "2.5 × 24 = 60; 60 + 6 = 66 hours."
+    },
+    {
+      "id": "q41",
+      "type": "numeric",
+      "question": "1.75 days − 12 hours. Answer in hours.",
+      "answer": 30,
+      "solution": "1.75 × 24 = 42; 42 − 12 = 30 hours."
+    },
+    {
+      "id": "q42",
+      "type": "numeric",
+      "question": "1.5 years + 8 months. Answer in months.",
+      "answer": 26,
+      "solution": "18 + 8 = 26 months."
+    },
+    {
+      "id": "q43",
+      "type": "numeric",
+      "question": "2.25 years − 9 months. Answer in months.",
+      "answer": 18,
+      "solution": "27 − 9 = 18 months."
+    },
+    {
+      "id": "q44",
+      "type": "numeric",
+      "question": "2.4 decades + 6 years. Answer in years.",
+      "answer": 30,
+      "solution": "24 + 6 = 30 years."
+    },
+    {
+      "id": "q45",
+      "type": "numeric",
+      "question": "1.7 decades − 8 years. Answer in years.",
+      "answer": 9,
+      "solution": "17 − 8 = 9 years."
+    },
+    {
+      "id": "q46",
+      "type": "numeric",
+      "question": "1.2 centuries + 3 decades. Answer in decades.",
+      "answer": 15,
+      "solution": "12 + 3 = 15 decades."
+    },
+    {
+      "id": "q47",
+      "type": "numeric",
+      "question": "1.5 centuries − 4 decades. Answer in decades.",
+      "answer": 11,
+      "solution": "15 − 4 = 11 decades."
+    },
+    {
+      "id": "q48",
+      "type": "numeric",
+      "question": "0.65 century + 12 years. Answer in years.",
+      "answer": 77,
+      "solution": "65 + 12 = 77 years."
+    },
+    {
+      "id": "q49",
+      "type": "numeric",
+      "question": "1.25 centuries − 30 years. Answer in years.",
+      "answer": 95,
+      "solution": "125 − 30 = 95 years."
+    },
+    {
+      "id": "q50",
+      "type": "numeric",
+      "question": "0.75 hour + 0.5 hour. Answer in hours.",
+      "answer": 1.25,
+      "solution": "0.75 + 0.5 = 1.25 hours."
+    },
+    {
+      "id": "q51",
+      "type": "numeric",
+      "question": "3/4 day − 1/4 day. Answer in hours.",
+      "answer": 12,
+      "solution": "(3/4 − 1/4) × 24 = 12 hours."
+    },
+    {
+      "id": "q52",
+      "type": "numeric",
+      "question": "50% of an hour plus 15 minutes. Answer in minutes.",
+      "answer": 45,
+      "solution": "50/100 × 60 = 30; 30 + 15 = 45 minutes."
     }
   ],
-  "summary": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating.",
+  "summary": "Elapsed time is the interval between start and finish. Timetables record events at specified times. Convert durations to common units before adding, allow for midnight crossings and distinguish waiting time from travel time. Time can also be expressed using fractions and decimals of an hour, day, week or year. Convert to matching units before operating; use actual calendar lengths when counting dates. One decade is 10 years; one century is 10 decades or 100 years. Convert fractions and decimals of hours, days, years, decades and centuries to smaller units before calculating. Use actual calendar lengths, including leap years. Add and subtract fractional and decimal durations using matching units.",
   "relatedTopics": [
     "primary-5-money",
     "secondary-2-speed-distance-time"
