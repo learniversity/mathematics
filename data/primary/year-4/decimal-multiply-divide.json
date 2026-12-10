@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through multiplying and dividing decimals.",
-  "definition": "Multiplying by 10, 100 or 1,000 moves digits to higher place values; dividing moves them to lower places. For a decimal times a whole number, multiply as integers then restore the decimal places. Divide decimals using place values and extend with zeros when needed.",
+  "definition": "Multiplying by 10, 100 or 1,000 moves digits to higher place values; dividing moves them to lower places. For a decimal times a whole number, multiply as integers then restore the decimal places. Divide decimals using place values and extend with zeros when needed. Practise multiplication and division by one-digit whole numbers and by 10, 100 and 1,000, with exact results of at most three decimal places.",
   "visuals": [],
   "formulas": [
     {
@@ -31,6 +31,27 @@
         "75 tenths ÷ 3 = 25 tenths."
       ],
       "answer": "2.5"
+    },
+    {
+      "question": "0.048 × 1000",
+      "steps": [
+        "Move digits three places higher."
+      ],
+      "answer": "48"
+    },
+    {
+      "question": "7.25 ÷ 10",
+      "steps": [
+        "Move digits one place lower."
+      ],
+      "answer": "0.725"
+    },
+    {
+      "question": "12.5 ÷ 100",
+      "steps": [
+        "Move digits two places lower."
+      ],
+      "answer": "0.125"
     }
   ],
   "exercises": [
@@ -89,9 +110,65 @@
       "question": "Calculate 6.48 ÷ 3.",
       "answer": 2.16,
       "solution": "648 hundredths ÷ 3 = 216 hundredths = 2.16."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "0.048 × 1000",
+      "answer": 48,
+      "solution": "Move digits three places higher."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "7.25 ÷ 10",
+      "answer": 0.725,
+      "solution": "Move digits one place lower."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "12.5 ÷ 100",
+      "answer": 0.125,
+      "solution": "Move digits two places lower."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "375 ÷ 1000",
+      "answer": 0.375,
+      "solution": "Move digits three places lower."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "0.125 × 7",
+      "answer": 0.875,
+      "solution": "125 thousandths × 7 = 875 thousandths."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "1.125 ÷ 5",
+      "answer": 0.225,
+      "solution": "1125 thousandths ÷ 5 = 225 thousandths."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "Six bottles contain 0.375 L each. Total L?",
+      "answer": 2.25,
+      "solution": "0.375 × 6 = 2.250."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "Share 2.625 kg equally among 7 bags. kg per bag?",
+      "answer": 0.375,
+      "solution": "2.625 ÷ 7 = 0.375."
     }
   ],
-  "summary": "Multiplying by 10, 100 or 1,000 moves digits to higher place values; dividing moves them to lower places. For a decimal times a whole number, multiply as integers then restore the decimal places. Divide decimals using place values and extend with zeros when needed.",
+  "summary": "Multiplying by 10, 100 or 1,000 moves digits to higher place values; dividing moves them to lower places. For a decimal times a whole number, multiply as integers then restore the decimal places. Divide decimals using place values and extend with zeros when needed. Practise multiplication and division by one-digit whole numbers and by 10, 100 and 1,000, with exact results of at most three decimal places.",
   "relatedTopics": [
     "primary-4-decimal-add-subtract",
     "primary-4-percentages"
