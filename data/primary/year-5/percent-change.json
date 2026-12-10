@@ -1,136 +1,179 @@
 {
   "id": "primary-5-percent-change",
-  "title": "Percentage Increase and Decrease",
+  "title": "Percentages of Quantities Including Above 100%",
   "level": "primary-5",
   "category": "Arithmetic",
-  "introduction": "Build on earlier mathematics by studying percentage increase and decrease.",
-  "definition": "Percentage change compares a change with the original nonzero quantity. For an increase, multiply the original value by 1 plus the rate; for a decrease, multiply by 1 minus the rate. Express the rate as a decimal.",
+  "introduction": "Percentages of Quantities Including Above 100% through worked examples and everyday applications.",
+  "definition": "A percentage compares a quantity with a reference amount of 100%. To calculate a quantity, multiply the reference amount by the percentage divided by 100. Percentages over 100% give quantities larger than the reference. To express a quantity as a percentage of a nonzero reference, divide the quantity by the reference and multiply by 100%. Always identify which amount represents 100%.",
   "visuals": [
     {
-      "label": "20% increase",
-      "description": "100 + 20 = 120.",
-      "alt": "20% increase — 100 + 20 = 120.",
+      "label": "150% = one and a half wholes",
+      "description": "Each rectangle represents 100%. One full rectangle and half of another represent 150%.",
+      "alt": "Two equal rectangles, first fully shaded and second half shaded.",
       "elements": [
         {
           "tag": "rect",
           "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
             "x": 10,
-            "y": 30,
-            "width": 115,
-            "height": 32
+            "y": 25,
+            "width": 60,
+            "height": 40,
+            "fill": "currentColor",
+            "fill-opacity": 0.5,
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "rect",
           "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 60,
+            "height": 40,
             "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 125,
-            "y": 30,
-            "width": 23,
-            "height": 32
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 90,
+            "y": 25,
+            "width": 30,
+            "height": 40,
+            "fill": "currentColor",
+            "fill-opacity": 0.5
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 67,
-            "y": 24,
-            "font-size": 12,
+            "x": 40,
+            "y": 82,
             "text-anchor": "middle",
+            "font-size": 11,
             "fill": "currentColor"
           },
-          "text": "100"
+          "text": "100%"
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 136,
-            "y": 76,
-            "font-size": 10,
+            "x": 120,
+            "y": 82,
             "text-anchor": "middle",
+            "font-size": 11,
             "fill": "currentColor"
           },
-          "text": "20"
+          "text": "50%"
         }
       ]
     }
   ],
-  "formulas": [
-    {
-      "expression": "Percentage change = (new − original)/original × 100%",
-      "description": "Signed change."
-    },
-    {
-      "expression": "New value = original × (1 ± rate)",
-      "description": "Rate as decimal; choose sign."
-    }
-  ],
+  "formulas": [],
   "examples": [
     {
-      "question": "Increase 240 by 15%.",
+      "question": "125% of 80",
       "steps": [
-        "15% of 240 = 36; add 36."
+        "125/100 × 80 = 100."
       ],
-      "answer": "276"
+      "answer": "100"
     },
     {
-      "question": "A value decreases from 80 to 60. Find the percentage decrease.",
+      "question": "150% of 240",
       "steps": [
-        "Decrease = 20; 20 ÷ 80 × 100."
+        "1.5 × 240 = 360."
       ],
-      "answer": "25%"
+      "answer": "360"
+    },
+    {
+      "question": "220% of 50",
+      "steps": [
+        "2.2 × 50 = 110."
+      ],
+      "answer": "110"
+    },
+    {
+      "question": "Express 90 as a percentage of 60 (number only).",
+      "steps": [
+        "90 ÷ 60 × 100 = 150%."
+      ],
+      "answer": "150"
+    },
+    {
+      "question": "A school targets 200 books. It collects 135% of the target. How many books?",
+      "steps": [
+        "135/100 × 200 = 270."
+      ],
+      "answer": "270"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "numeric",
-      "question": "Increase 150 by 20%.",
-      "answer": 180,
-      "solution": "150 × 1.2."
+      "question": "125% of 80",
+      "answer": 100,
+      "solution": "125/100 × 80 = 100."
     },
     {
       "id": "q2",
       "type": "numeric",
-      "question": "Decrease 320 by 25%.",
-      "answer": 240,
-      "solution": "320 × 0.75."
+      "question": "150% of 240",
+      "answer": 360,
+      "solution": "1.5 × 240 = 360."
     },
     {
       "id": "q3",
       "type": "numeric",
-      "question": "Increase from 50 to 60, percentage (number only)?",
-      "answer": 20,
-      "solution": "10 ÷ 50 × 100."
+      "question": "220% of 50",
+      "answer": 110,
+      "solution": "2.2 × 50 = 110."
     },
     {
       "id": "q4",
       "type": "numeric",
-      "question": "Decrease from 200 to 170, percentage (number only)?",
-      "answer": 15,
-      "solution": "30 ÷ 200 × 100."
+      "question": "Express 90 as a percentage of 60 (number only).",
+      "answer": 150,
+      "solution": "90 ÷ 60 × 100 = 150%."
     },
     {
       "id": "q5",
       "type": "numeric",
-      "question": "Price RM120 increased by 5%. New price RM?",
-      "answer": 126,
-      "solution": "120 × 1.05."
+      "question": "Express 45 as a percentage of 60 (number only).",
+      "answer": 75,
+      "solution": "45 ÷ 60 × 100 = 75%."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "Reduce 90 by 10%.",
-      "answer": 81,
-      "solution": "90 × 0.9."
+      "question": "Express 84 as a percentage of 40 (number only).",
+      "answer": 210,
+      "solution": "84 ÷ 40 × 100 = 210%."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A school targets 200 books. It collects 135% of the target. How many books?",
+      "answer": 270,
+      "solution": "135/100 × 200 = 270."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A team planned 80 trees and planted 100. What percentage of the target was achieved (number only)?",
+      "answer": 125,
+      "solution": "100 ÷ 80 × 100 = 125%."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A bottle contains 60% of a 500 mL reference amount. How many mL?",
+      "answer": 300,
+      "solution": "60/100 × 500 = 300 mL."
     }
   ],
-  "summary": "Percentage change compares a change with the original nonzero quantity. For an increase, multiply the original value by 1 plus the rate; for a decrease, multiply by 1 minus the rate. Express the rate as a decimal.",
+  "summary": "A percentage compares a quantity with a reference amount of 100%. To calculate a quantity, multiply the reference amount by the percentage divided by 100. Percentages over 100% give quantities larger than the reference. To express a quantity as a percentage of a nonzero reference, divide the quantity by the reference and multiply by 100%. Always identify which amount represents 100%.",
   "relatedTopics": [
     "primary-5-conversions",
     "primary-5-ratio-proportion"
