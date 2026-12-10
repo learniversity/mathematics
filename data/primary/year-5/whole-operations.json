@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Arithmetic",
   "introduction": "Build on earlier mathematics by studying operations with large whole numbers.",
-  "definition": "Use place-value alignment for addition and subtraction, partial products for multiplication and place-value division for long division. Estimate to check the scale of the result and use inverse operations to check exact answers.",
+  "definition": "Use place-value alignment for addition and subtraction, partial products for multiplication and place-value division for long division. Estimate to check the scale of the result and use inverse operations to check exact answers. Add up to five numbers and subtract up to three numbers from a starting value. Multiply or divide by whole numbers up to two digits, 100 or 1,000, within 1,000,000. For combined addition or subtraction with multiplication or division, calculate brackets first, then multiplication or division before addition or subtraction.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -21,6 +21,41 @@
         "1,248 × 30 = 37,440; 1,248 × 6 = 7,488; add."
       ],
       "answer": "44,928"
+    },
+    {
+      "question": "100,000 + 125,000 + 150,000 + 175,000 + 200,000",
+      "steps": [
+        "225,000 + 150,000 + 175,000 + 200,000 = 750,000."
+      ],
+      "answer": "750000"
+    },
+    {
+      "question": "900,000 − 125,000 − 75,000 − 200,000",
+      "steps": [
+        "775,000 − 75,000 − 200,000 = 500,000."
+      ],
+      "answer": "500000"
+    },
+    {
+      "question": "7,845 × 100",
+      "steps": [
+        "7,845 × 100 = 784,500."
+      ],
+      "answer": "784500"
+    },
+    {
+      "question": "25,000 + 1,200 × 15",
+      "steps": [
+        "1,200 × 15 = 18,000; + 25,000 = 43,000."
+      ],
+      "answer": "43000"
+    },
+    {
+      "question": "(25,000 + 15,000) × 12",
+      "steps": [
+        "40,000 × 12 = 480,000."
+      ],
+      "answer": "480000"
     }
   ],
   "exercises": [
@@ -65,9 +100,107 @@
       "question": "A factory makes 1,250 units daily for 48 days. Total?",
       "answer": 60000,
       "solution": "1,250 × 48."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "100,000 + 125,000 + 150,000 + 175,000 + 200,000",
+      "answer": 750000,
+      "solution": "225,000 + 150,000 + 175,000 + 200,000 = 750,000."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "900,000 − 125,000 − 75,000 − 200,000",
+      "answer": 500000,
+      "solution": "775,000 − 75,000 − 200,000 = 500,000."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "7,845 × 100",
+      "answer": 784500,
+      "solution": "7,845 × 100 = 784,500."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "985 × 1,000",
+      "answer": 985000,
+      "solution": "985 × 1,000 = 985,000."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "765,000 ÷ 100",
+      "answer": 7650,
+      "solution": "765,000 ÷ 100 = 7,650."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "987,000 ÷ 1,000",
+      "answer": 987,
+      "solution": "987,000 ÷ 1,000 = 987."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "25,000 + 1,200 × 15",
+      "answer": 43000,
+      "solution": "1,200 × 15 = 18,000; + 25,000 = 43,000."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "80,000 − 2,400 × 12",
+      "answer": 51200,
+      "solution": "80,000 − 28,800 = 51,200."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "15,000 + 48,000 ÷ 12",
+      "answer": 19000,
+      "solution": "15,000 + 4,000 = 19,000."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "90,000 − 60,000 ÷ 15",
+      "answer": 86000,
+      "solution": "90,000 − 4,000 = 86,000."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "(25,000 + 15,000) × 12",
+      "answer": 480000,
+      "solution": "40,000 × 12 = 480,000."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "(75,000 − 15,000) × 8",
+      "answer": 480000,
+      "solution": "60,000 × 8 = 480,000."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "(24,000 + 36,000) ÷ 12",
+      "answer": 5000,
+      "solution": "60,000 ÷ 12 = 5,000."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "(90,000 − 30,000) ÷ 15",
+      "answer": 4000,
+      "solution": "60,000 ÷ 15 = 4,000."
     }
   ],
-  "summary": "Use place-value alignment for addition and subtraction, partial products for multiplication and place-value division for long division. Estimate to check the scale of the result and use inverse operations to check exact answers.",
+  "summary": "Use place-value alignment for addition and subtraction, partial products for multiplication and place-value division for long division. Estimate to check the scale of the result and use inverse operations to check exact answers. Add up to five numbers and subtract up to three numbers from a starting value. Multiply or divide by whole numbers up to two digits, 100 or 1,000, within 1,000,000. For combined addition or subtraction with multiplication or division, calculate brackets first, then multiplication or division before addition or subtraction.",
   "relatedTopics": [
     "primary-5-rounding",
     "secondary-1-divisibility-prime-factorisation"
