@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Probability",
   "introduction": "Explore likelihood of everyday events using everyday examples.",
-  "definition": "Likelihood describes whether an event can happen. Use impossible, unlikely, equally likely, likely and certain. Reason from the situation; equally likely describes two outcomes with the same chance, not merely any uncertain event.",
+  "definition": "Likelihood describes the chance that an event will happen. An event is possible if it can happen and impossible if it cannot happen under the stated conditions. Use five categories: impossible (cannot happen), unlikely (less chance of happening than not happening), equally likely (the event and its opposite have the same chance), likely (more chance of happening than not happening), and certain (must happen). Explain the reason using the given information. For a random draw from equally accessible counters, compare the numbers of counters that match and do not match the event. A likely event is not guaranteed, and an unlikely event is not impossible. Repeated trials can produce different results.",
   "visuals": [
     {
       "label": "Likely and unlikely",
@@ -122,6 +122,263 @@
           }
         }
       ]
+    },
+    {
+      "label": "Five likelihood categories",
+      "description": "From impossible to certain: compare matching counters with non-matching counters.",
+      "alt": "Five rows of four counters with zero, one, two, three and four filled counters.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 3,
+            "y": 15,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Impossible"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 3,
+            "y": 33,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Unlikely"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 3,
+            "y": 51,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Equally likely"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 3,
+            "y": 69,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Likely"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 3,
+            "y": 87,
+            "font-size": 8,
+            "fill": "currentColor"
+          },
+          "text": "Certain"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 12,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 108,
+            "cy": 12,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 126,
+            "cy": 12,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 144,
+            "cy": 12,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 30,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 108,
+            "cy": 30,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 126,
+            "cy": 30,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 144,
+            "cy": 30,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 48,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 108,
+            "cy": 48,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 126,
+            "cy": 48,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 144,
+            "cy": 48,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 66,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 108,
+            "cy": 66,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 126,
+            "cy": 66,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 144,
+            "cy": 66,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "none"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 90,
+            "cy": 84,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 108,
+            "cy": 84,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 126,
+            "cy": 84,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 144,
+            "cy": 84,
+            "r": 5,
+            "stroke": "currentColor",
+            "fill": "currentColor"
+          }
+        }
+      ]
     }
   ],
   "formulas": [],
@@ -132,6 +389,39 @@
         "Every counter is red."
       ],
       "answer": "Drawing red is certain"
+    },
+    {
+      "question": "A closed box contains three red pencils and two blue pencils. Is drawing a green pencil possible?",
+      "steps": [
+        "Check the colours in the box.",
+        "There are no green pencils, so the event cannot happen."
+      ],
+      "answer": "Impossible"
+    },
+    {
+      "question": "A bag contains four yellow and four green counters. One is drawn randomly. Classify drawing yellow.",
+      "steps": [
+        "There are four yellow counters and four non-yellow counters.",
+        "Both outcomes have the same chance."
+      ],
+      "answer": "Equally likely"
+    },
+    {
+      "question": "A spinner has eight equal sections: six blue and two red. Classify landing on blue and explain.",
+      "steps": [
+        "Six sections are blue and two are not blue.",
+        "Blue has a greater chance than not blue, but red can still occur."
+      ],
+      "answer": "Likely"
+    },
+    {
+      "question": "A game uses ten counters. You want drawing a star to be unlikely but possible. How many star counters could you use?",
+      "steps": [
+        "Understand: at least one star is needed, but fewer than half the counters should be stars.",
+        "Plan: use three stars and seven plain counters.",
+        "Check: stars can be drawn, but there are fewer stars than plain counters."
+      ],
+      "answer": "For example, 3 star counters"
     }
   ],
   "exercises": [
@@ -140,44 +430,121 @@
       "type": "text",
       "question": "A fair coin lands heads. Likelihood compared with tails: equally likely or impossible?",
       "answer": "equally likely",
-      "solution": "Answer: equally likely"
+      "solution": "A fair coin has two equally likely outcomes, heads and tails."
     },
     {
       "id": "q2",
       "type": "text",
       "question": "Roll a 7 on a normal six-sided die: impossible or certain?",
       "answer": "impossible",
-      "solution": "Answer: impossible"
+      "solution": "A standard six-sided die has no face numbered 7."
     },
     {
       "id": "q3",
       "type": "text",
       "question": "Draw red from a bag of only red counters: certain or unlikely?",
       "answer": "certain",
-      "solution": "Answer: certain"
+      "solution": "Every counter is red, so drawing red must happen."
     },
     {
       "id": "q4",
       "type": "text",
       "question": "Bag has 9 blue and 1 red. Drawing red: likely or unlikely?",
       "answer": "unlikely",
-      "solution": "Answer: unlikely"
+      "solution": "Only one of ten counters is red, so red is unlikely."
     },
     {
       "id": "q5",
       "type": "text",
       "question": "Bag has 9 blue and 1 red. Drawing blue: likely or unlikely?",
       "answer": "likely",
-      "solution": "Answer: likely"
+      "solution": "Nine of ten counters are blue, so blue is likely."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Roll a number 1 to 6 on a standard six-sided die: certain or impossible?",
       "answer": "certain",
-      "solution": "Answer: certain"
+      "solution": "Every face of the die is numbered from 1 to 6."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "A box contains only red and blue pencils. Is drawing a blue pencil possible or impossible if there are two blue pencils?",
+      "answer": "possible",
+      "solution": "Two blue pencils are available, so drawing one can happen."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "A box contains only red and blue pencils. Is drawing a green pencil possible or impossible?",
+      "answer": "impossible",
+      "solution": "There are no green pencils in the box."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A fair spinner has four equal sections, two yellow and two green. Classify landing on yellow.",
+      "answer": "equally likely",
+      "solution": "Two yellow and two non-yellow sections have equal chances."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "A bag contains 2 red and 8 white counters. Classify a random draw of red.",
+      "answer": "unlikely",
+      "solution": "Only 2 counters are red, compared with 8 that are not red."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A bag contains 7 red and 3 white counters. Classify a random draw of red.",
+      "answer": "likely",
+      "solution": "There are more red than white counters, but a white counter can still be drawn."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "A school prize box contains only notebooks. Classify drawing a notebook.",
+      "answer": "certain",
+      "solution": "Every item in the box is a notebook."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Can an unlikely event still happen? yes/no",
+      "answer": "yes",
+      "solution": "Unlikely means a small chance, not zero chance."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "A fair six-sided die is rolled. Is rolling an even number equally likely, likely or unlikely?",
+      "answer": "equally likely",
+      "solution": "Three faces are even (2, 4, 6) and three are odd (1, 3, 5)."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A bag has 3 red counters and 7 blue counters. How many red counters must be added to make red and blue equally likely?",
+      "answer": 4,
+      "solution": "7 − 3 = 4. Then there are seven of each colour."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A spinner has eight equal sections. Five are red. How many red sections must be recoloured blue to make red and non-red equally likely?",
+      "answer": 1,
+      "solution": "Half of eight is four; change 5 − 4 = 1 red section."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "A fair coin lands heads three times in a row. On the next independent toss, are heads and tails still equally likely? yes/no",
+      "answer": "yes",
+      "solution": "Earlier tosses do not change the chance on the next fair toss."
     }
   ],
-  "summary": "Likelihood describes whether an event can happen. Use impossible, unlikely, equally likely, likely and certain. Reason from the situation; equally likely describes two outcomes with the same chance, not merely any uncertain event.",
+  "summary": "Likelihood describes the chance that an event will happen. An event is possible if it can happen and impossible if it cannot happen under the stated conditions. Use five categories: impossible (cannot happen), unlikely (less chance of happening than not happening), equally likely (the event and its opposite have the same chance), likely (more chance of happening than not happening), and certain (must happen). Explain the reason using the given information. For a random draw from equally accessible counters, compare the numbers of counters that match and do not match the event. A likely event is not guaranteed, and an unlikely event is not impossible. Repeated trials can produce different results.",
   "relatedTopics": []
 }
