@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Build Primary 4 mathematical understanding through 12-hour and 24-hour time.",
-  "definition": "The 12-hour clock uses a.m. before noon and p.m. from noon. The 24-hour clock uses hours 00 through 23. Midnight is 00:00 and noon is 12:00. For p.m. hours 1 through 11, add 12 to convert to 24-hour notation.",
+  "definition": "The 12-hour clock uses a.m. before noon and p.m. from noon. The 24-hour clock uses hours 00 through 23. Midnight is 00:00 and noon is 12:00. For p.m. hours 1 through 11, add 12 to convert to 24-hour notation. To convert back, subtract 12 from hours 13–23 and use p.m.; hour 00 becomes 12 a.m. Express duration in hours and minutes by grouping every 60 minutes into one hour. Estimate time using a known activity as a reference, then measure the actual duration using a clock or stopwatch and compare.",
   "visuals": [
     {
       "label": "7:45 p.m. = 19:45",
@@ -73,6 +73,27 @@
         "70 + 80."
       ],
       "answer": "150 minutes"
+    },
+    {
+      "question": "Convert 18:25 to 12-hour time (h:mm p.m.).",
+      "steps": [
+        "18 − 12 = 6; retain 25 minutes."
+      ],
+      "answer": "6:25 p.m."
+    },
+    {
+      "question": "A lesson runs from 09:40 to 11:15. How many hours and minutes?",
+      "steps": [
+        "09:40 → 10:00 = 20 min; → 11:00 = 60 min; → 11:15 = 15 min. Total 95 min = 1 h 35 min."
+      ],
+      "answer": "1 h 35 min"
+    },
+    {
+      "question": "One lap takes about 8 minutes. Estimate the time for three similar laps in minutes.",
+      "steps": [
+        "3 × 8 = 24 minutes. Time the three laps to check the estimate."
+      ],
+      "answer": "24"
     }
   ],
   "exercises": [
@@ -117,9 +138,51 @@
       "question": "A bus departs 14:20, journey lasts 85 minutes. Arrival (HH:MM)?",
       "answer": "15:45",
       "solution": "Add 1 hour 25 minutes."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Convert 18:25 to 12-hour time (h:mm p.m.).",
+      "answer": "6:25 p.m.",
+      "solution": "18 − 12 = 6; retain 25 minutes."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Convert 00:45 to 12-hour time (h:mm a.m.).",
+      "answer": "12:45 a.m.",
+      "solution": "Hour 00 is the midnight hour, written 12 a.m."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A lesson runs from 09:40 to 11:15. How many hours and minutes?",
+      "answer": "1 h 35 min",
+      "solution": "09:40 → 10:00 = 20 min; → 11:00 = 60 min; → 11:15 = 15 min. Total 95 min = 1 h 35 min."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "One lap takes about 8 minutes. Estimate the time for three similar laps in minutes.",
+      "answer": 24,
+      "solution": "3 × 8 = 24 minutes. Time the three laps to check the estimate."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "A familiar journey takes about 30 minutes. Estimate the time for a journey about four times as long, in hours.",
+      "answer": 2,
+      "solution": "4 × 30 = 120 minutes = 2 hours. Check with the actual departure and arrival times."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Estimated reading time is 20 minutes; actual time is 23 minutes. By how many minutes was the estimate too short?",
+      "answer": 3,
+      "solution": "23 − 20 = 3 minutes."
     }
   ],
-  "summary": "The 12-hour clock uses a.m. before noon and p.m. from noon. The 24-hour clock uses hours 00 through 23. Midnight is 00:00 and noon is 12:00. For p.m. hours 1 through 11, add 12 to convert to 24-hour notation.",
+  "summary": "The 12-hour clock uses a.m. before noon and p.m. from noon. The 24-hour clock uses hours 00 through 23. Midnight is 00:00 and noon is 12:00. For p.m. hours 1 through 11, add 12 to convert to 24-hour notation. Estimate using a reference duration and check by measuring actual time.",
   "relatedTopics": [
     "primary-4-money",
     "primary-4-measurement"
