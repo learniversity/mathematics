@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Arithmetic",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through advanced fraction operations.",
-  "definition": "Convert mixed numbers into improper fractions when needed. For addition and subtraction, use a common denominator. For multiplication, multiply numerators and denominators; for division, multiply by the reciprocal of the nonzero divisor. Simplify the result.",
+  "definition": "Convert mixed numbers into improper fractions when needed. For addition and subtraction, use a common denominator. For multiplication, multiply numerators and denominators; for division, multiply by the reciprocal of the nonzero divisor. Simplify the result. For combined operations, use exactly two different operations. Brackets first, multiplication or division next, addition or subtraction last; operations of equal priority are evaluated from left to right. Convert decimals to fractions or use exact terminating decimals when different number forms occur together.",
   "visuals": [
     {
       "label": "3/4 = 9/12",
@@ -230,6 +230,55 @@
         "10/12 − 3/12 + 4/12."
       ],
       "answer": "11/12"
+    },
+    {
+      "question": "2 + 0.75 − 1/4",
+      "steps": [
+        "2 + 0.75 = 2.75; subtract 0.25 = 2.5."
+      ],
+      "answer": "2.5"
+    },
+    {
+      "question": "2 − (0.75 + 1/4)",
+      "steps": [
+        "0.75 + 0.25 = 1; 2 − 1 = 1."
+      ],
+      "answer": "1"
+    },
+    {
+      "question": "2 + 0.5 × 3/4",
+      "steps": [
+        "0.5 × 0.75 = 0.375; 2 + 0.375 = 2.375."
+      ],
+      "answer": "2.375"
+    },
+    {
+      "question": "(2 + 0.5) × 3/4",
+      "steps": [
+        "2.5 × 0.75 = 1.875."
+      ],
+      "answer": "1.875"
+    },
+    {
+      "question": "5 − 1.5 ÷ 1/2",
+      "steps": [
+        "1.5 ÷ 0.5 = 3; 5 − 3 = 2."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "3 ÷ (0.5 × 1/4)",
+      "steps": [
+        "0.5 × 0.25 = 0.125; 3 ÷ 0.125 = 24."
+      ],
+      "answer": "24"
+    },
+    {
+      "question": "A tank contains 5 L. Three cups of 3/4 L are removed. How many litres remain?",
+      "steps": [
+        "3 × 0.75 = 2.25; 5 − 2.25 = 2.75 L."
+      ],
+      "answer": "2.75"
     }
   ],
   "exercises": [
@@ -257,9 +306,9 @@
     {
       "id": "q4",
       "type": "text",
-      "question": "5/8 ÷ 15/16, lowest terms.",
-      "answer": "2/3",
-      "solution": "5/8 × 16/15."
+      "question": "5/8 ÷ 3/4, lowest terms.",
+      "answer": "5/6",
+      "solution": "5/8 × 4/3 = 5/6."
     },
     {
       "id": "q5",
@@ -274,9 +323,100 @@
       "question": "(1/2 + 1/3) × 6",
       "answer": 5,
       "solution": "5/6 × 6."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "2 + 0.75 − 1/4",
+      "answer": 2.5,
+      "solution": "2 + 0.75 = 2.75; subtract 0.25 = 2.5."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "2 − (0.75 + 1/4)",
+      "answer": 1,
+      "solution": "0.75 + 0.25 = 1; 2 − 1 = 1."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "2 + 0.5 × 3/4",
+      "answer": 2.375,
+      "solution": "0.5 × 0.75 = 0.375; 2 + 0.375 = 2.375."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "(2 + 0.5) × 3/4",
+      "answer": 1.875,
+      "solution": "2.5 × 0.75 = 1.875."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "4 − 1.5 × 1/2",
+      "answer": 3.25,
+      "solution": "1.5 × 0.5 = 0.75; 4 − 0.75 = 3.25."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "(4 − 1.5) × 1/2",
+      "answer": 1.25,
+      "solution": "2.5 × 0.5 = 1.25."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "2 + 0.75 ÷ 1/4",
+      "answer": 5,
+      "solution": "0.75 ÷ 0.25 = 3; add 2 = 5."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "(2 + 0.75) ÷ 1/4",
+      "answer": 11,
+      "solution": "2.75 ÷ 0.25 = 11."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "5 − 1.5 ÷ 1/2",
+      "answer": 2,
+      "solution": "1.5 ÷ 0.5 = 3; 5 − 3 = 2."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "(5 − 1.5) ÷ 1/2",
+      "answer": 7,
+      "solution": "3.5 ÷ 0.5 = 7."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "3 × 0.5 ÷ 1/4",
+      "answer": 6,
+      "solution": "3 × 0.5 = 1.5; 1.5 ÷ 0.25 = 6."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "3 ÷ (0.5 × 1/4)",
+      "answer": 24,
+      "solution": "0.5 × 0.25 = 0.125; 3 ÷ 0.125 = 24."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "A tank contains 5 L. Three cups of 3/4 L are removed. How many litres remain?",
+      "answer": 2.75,
+      "solution": "3 × 0.75 = 2.25; 5 − 2.25 = 2.75 L."
     }
   ],
-  "summary": "Convert mixed numbers into improper fractions when needed. For addition and subtraction, use a common denominator. For multiplication, multiply numerators and denominators; for division, multiply by the reciprocal of the nonzero divisor. Simplify the result.",
+  "summary": "Convert mixed numbers into improper fractions when needed. For addition and subtraction, use a common denominator. For multiplication, multiply numerators and denominators; for division, multiply by the reciprocal of the nonzero divisor. Simplify the result. For combined operations, use exactly two different operations. Brackets first, multiplication or division next, addition or subtraction last; operations of equal priority are evaluated from left to right. Convert decimals to fractions or use exact terminating decimals when different number forms occur together.",
   "relatedTopics": [
     "secondary-1-powers-roots",
     "primary-6-decimals"
