@@ -1,86 +1,199 @@
 {
   "id": "primary-5-money",
-  "title": "Financial Mathematics: Savings and Profit",
+  "title": "Money Operations up to RM1,000,000",
   "level": "primary-5",
   "category": "Measurement",
-  "introduction": "Build on earlier mathematics by studying financial mathematics: savings and profit.",
-  "definition": "Savings are income minus spending. Profit occurs when selling price exceeds cost price; loss occurs when cost exceeds selling price. Profit and loss percentages are usually calculated relative to cost price.",
+  "introduction": "Calculate money amounts in ringgit and sen and solve everyday problems up to RM1,000,000.",
+  "definition": "Align ringgit and sen to two decimal places. Add up to three amounts or subtract two amounts from one. Multiply and divide by whole numbers of up to two digits, 100 or 1,000, keeping values and results within RM1,000,000. For combined operations involving addition or subtraction with multiplication or division, evaluate brackets first, then multiplication or division before addition or subtraction. To solve word problems, understand the question, plan the operations, calculate and check the answer.",
   "visuals": [],
-  "formulas": [
-    {
-      "expression": "Profit = selling price − cost price",
-      "description": "When selling price is higher."
-    },
-    {
-      "expression": "Profit percentage = profit/cost price × 100%",
-      "description": "Positive cost price."
-    },
-    {
-      "expression": "Savings = income − expenditure",
-      "description": "Net savings."
-    }
-  ],
+  "formulas": [],
   "examples": [
     {
-      "question": "Buy an item for RM80 and sell for RM100.",
+      "question": "RM125,500.75 + RM240,300.25 + RM134,199",
       "steps": [
-        "Profit = 100 − 80 = 20; percentage = 20 ÷ 80 × 100."
+        "RM365,801 + RM134,199 = RM500,000."
       ],
-      "answer": "RM20 profit; 25%"
+      "answer": "500000"
     },
     {
-      "question": "Save RM35 each week for 12 weeks.",
+      "question": "RM900,000 − RM125,400.50 − RM74,599.50",
       "steps": [
-        "35 × 12."
+        "RM774,599.50 − RM74,599.50 = RM700,000."
       ],
-      "answer": "RM420"
+      "answer": "700000"
+    },
+    {
+      "question": "RM12,345.50 × 24",
+      "steps": [
+        "RM246,910 + RM49,382 = RM296,292."
+      ],
+      "answer": "296292"
+    },
+    {
+      "question": "RM864,000 ÷ 48",
+      "steps": [
+        "48 × 18,000 = 864,000."
+      ],
+      "answer": "18000"
+    },
+    {
+      "question": "RM25,000 + RM1,200 × 15",
+      "steps": [
+        "RM25,000 + RM18,000 = RM43,000."
+      ],
+      "answer": "43000"
+    },
+    {
+      "question": "RM15,000 + RM48,000 ÷ 12",
+      "steps": [
+        "RM15,000 + RM4,000 = RM19,000."
+      ],
+      "answer": "19000"
+    },
+    {
+      "question": "(RM25,000 + RM15,000) × 12",
+      "steps": [
+        "RM40,000 × 12 = RM480,000."
+      ],
+      "answer": "480000"
+    },
+    {
+      "question": "(RM90,000 − RM30,000) ÷ 15",
+      "steps": [
+        "RM60,000 ÷ 15 = RM4,000."
+      ],
+      "answer": "4000"
+    },
+    {
+      "question": "A school has RM250,000. It buys 48 computers at RM2,500 each. Balance in RM?",
+      "steps": [
+        "Cost = 48 × RM2,500 = RM120,000; balance = RM250,000 − RM120,000 = RM130,000. Check the balance plus cost equals the budget."
+      ],
+      "answer": "130000"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "numeric",
-      "question": "Cost RM60, selling price RM75. Profit RM?",
-      "answer": 15,
-      "solution": "75 − 60."
+      "question": "RM125,500.75 + RM240,300.25 + RM134,199",
+      "answer": 500000,
+      "solution": "RM365,801 + RM134,199 = RM500,000."
     },
     {
       "id": "q2",
       "type": "numeric",
-      "question": "Cost RM100, selling price RM85. Loss RM?",
-      "answer": 15,
-      "solution": "100 − 85."
+      "question": "RM900,000 − RM125,400.50 − RM74,599.50",
+      "answer": 700000,
+      "solution": "RM774,599.50 − RM74,599.50 = RM700,000."
     },
     {
       "id": "q3",
       "type": "numeric",
-      "question": "Cost RM50, profit RM10. Profit percent (number only)?",
-      "answer": 20,
-      "solution": "10 ÷ 50 × 100."
+      "question": "RM12,345.50 × 24",
+      "answer": 296292,
+      "solution": "RM246,910 + RM49,382 = RM296,292."
     },
     {
       "id": "q4",
       "type": "numeric",
-      "question": "Income RM250, spending RM175. Savings RM?",
-      "answer": 75,
-      "solution": "250 − 175."
+      "question": "RM875.25 × 100",
+      "answer": 87525,
+      "solution": "875.25 × 100 = 87,525."
     },
     {
       "id": "q5",
       "type": "numeric",
-      "question": "Save RM25 per week for 16 weeks. Total RM?",
-      "answer": 400,
-      "solution": "25 × 16."
+      "question": "RM925.50 × 1000",
+      "answer": 925500,
+      "solution": "925.50 × 1000 = 925,500."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "Cost RM120, loss 10%. Selling price RM?",
-      "answer": 108,
-      "solution": "120 × 0.9."
+      "question": "RM864,000 ÷ 48",
+      "answer": 18000,
+      "solution": "48 × 18,000 = 864,000."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "RM75,250 ÷ 100",
+      "answer": 752.5,
+      "solution": "75,250 ÷ 100 = 752.50."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "RM825,000 ÷ 1000",
+      "answer": 825,
+      "solution": "825,000 ÷ 1000 = 825."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "RM25,000 + RM1,200 × 15",
+      "answer": 43000,
+      "solution": "RM25,000 + RM18,000 = RM43,000."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "RM80,000 − RM2,400 × 12",
+      "answer": 51200,
+      "solution": "RM80,000 − RM28,800 = RM51,200."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "RM15,000 + RM48,000 ÷ 12",
+      "answer": 19000,
+      "solution": "RM15,000 + RM4,000 = RM19,000."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "RM90,000 − RM60,000 ÷ 15",
+      "answer": 86000,
+      "solution": "RM90,000 − RM4,000 = RM86,000."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "(RM25,000 + RM15,000) × 12",
+      "answer": 480000,
+      "solution": "RM40,000 × 12 = RM480,000."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "(RM75,000 − RM15,000) × 8",
+      "answer": 480000,
+      "solution": "RM60,000 × 8 = RM480,000."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "(RM24,000 + RM36,000) ÷ 12",
+      "answer": 5000,
+      "solution": "RM60,000 ÷ 12 = RM5,000."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "(RM90,000 − RM30,000) ÷ 15",
+      "answer": 4000,
+      "solution": "RM60,000 ÷ 15 = RM4,000."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "A school has RM250,000. It buys 48 computers at RM2,500 each. Balance in RM?",
+      "answer": 130000,
+      "solution": "Cost = 48 × RM2,500 = RM120,000; balance = RM250,000 − RM120,000 = RM130,000. Check the balance plus cost equals the budget."
     }
   ],
-  "summary": "Savings are income minus spending. Profit occurs when selling price exceeds cost price; loss occurs when cost exceeds selling price. Profit and loss percentages are usually calculated relative to cost price.",
+  "summary": "Align ringgit and sen to two decimal places. Add up to three amounts or subtract two amounts from one. Multiply and divide by whole numbers of up to two digits, 100 or 1,000, keeping values and results within RM1,000,000. For combined operations involving addition or subtraction with multiplication or division, evaluate brackets first, then multiplication or division before addition or subtraction. To solve word problems, understand the question, plan the operations, calculate and check the answer.",
   "relatedTopics": [
     "primary-5-rates",
     "primary-5-time"
