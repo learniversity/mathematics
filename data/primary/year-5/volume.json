@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Geometry",
   "introduction": "Build on earlier mathematics by studying volume and capacity of composite solids.",
-  "definition": "Find the volume of a cuboid by multiplying length, width and height. Split composite solids into nonoverlapping cuboids, or subtract a removed volume. For water capacity, internal dimensions determine the volume; one cubic centimetre equals one millilitre.",
+  "definition": "Find the volume of a cuboid by multiplying length, width and height. Split composite solids into nonoverlapping cuboids, or subtract a removed volume. For water capacity, internal dimensions determine the volume; one cubic centimetre equals one millilitre. For two joined cubes or cuboids, calculate each solid separately using its own dimensions, then add their volumes. A shared face has no thickness and is not subtracted. Use the same cubic unit for both.",
   "visuals": [
     {
       "label": "Cuboid",
@@ -78,6 +78,89 @@
           "text": "w"
         }
       ]
+    },
+    {
+      "label": "Two joined solids",
+      "description": "A 4 × 3 × 2 cuboid supports a cube of side 2. Add 24 and 8 to obtain 32 cubic units.",
+      "alt": "A smaller cube sitting on a larger rectangular cuboid; volumes 8 and 24.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "20,58 95,58 130,38 55,38",
+            "fill": "currentColor",
+            "fill-opacity": 0.1,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "20,58 95,58 95,85 20,85",
+            "fill": "currentColor",
+            "fill-opacity": 0.2,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "95,58 130,38 130,65 95,85",
+            "fill": "currentColor",
+            "fill-opacity": 0.35,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "37,31 75,31 98,17 60,17",
+            "fill": "currentColor",
+            "fill-opacity": 0.1,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "37,31 75,31 75,58 37,58",
+            "fill": "currentColor",
+            "fill-opacity": 0.25,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "75,31 98,17 98,44 75,58",
+            "fill": "currentColor",
+            "fill-opacity": 0.4,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 56,
+            "y": 47,
+            "text-anchor": "middle",
+            "font-size": 10,
+            "fill": "currentColor"
+          },
+          "text": "8"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 57,
+            "y": 75,
+            "text-anchor": "middle",
+            "font-size": 10,
+            "fill": "currentColor"
+          },
+          "text": "24"
+        }
+      ]
     }
   ],
   "formulas": [
@@ -108,6 +191,20 @@
         "30 × 20 × 25 = 15,000 cm³ = 15 L."
       ],
       "answer": "15 L"
+    },
+    {
+      "question": "A 4 × 3 × 2 cm cuboid is joined to a cube of side 2 cm. Combined volume in cm³?",
+      "steps": [
+        "4 × 3 × 2 + 2 × 2 × 2 = 24 + 8 = 32 cm³."
+      ],
+      "answer": "32"
+    },
+    {
+      "question": "Two cubes have edges 3 cm and 4 cm. They are joined without overlap. Combined volume in cm³?",
+      "steps": [
+        "3³ + 4³ = 27 + 64 = 91 cm³."
+      ],
+      "answer": "91"
     }
   ],
   "exercises": [
@@ -152,9 +249,37 @@
       "question": "Cuboid volume 360 cm³, base area 60 cm². Height?",
       "answer": 6,
       "solution": "360 ÷ 60."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A 4 × 3 × 2 cm cuboid is joined to a cube of side 2 cm. Combined volume in cm³?",
+      "answer": 32,
+      "solution": "4 × 3 × 2 + 2 × 2 × 2 = 24 + 8 = 32 cm³."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Two cubes have edges 3 cm and 4 cm. They are joined without overlap. Combined volume in cm³?",
+      "answer": 91,
+      "solution": "3³ + 4³ = 27 + 64 = 91 cm³."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Two cuboids measure 8 × 5 × 2 cm and 4 × 3 × 3 cm. Combined volume in cm³?",
+      "answer": 116,
+      "solution": "8 × 5 × 2 + 4 × 3 × 3 = 80 + 36 = 116 cm³."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A wooden model consists of a cube of side 5 cm and a cuboid of size 5 × 4 × 2 cm. Total volume in cm³?",
+      "answer": 165,
+      "solution": "125 + 40 = 165 cm³."
     }
   ],
-  "summary": "Find the volume of a cuboid by multiplying length, width and height. Split composite solids into nonoverlapping cuboids, or subtract a removed volume. For water capacity, internal dimensions determine the volume; one cubic centimetre equals one millilitre.",
+  "summary": "Find the volume of a cuboid by multiplying length, width and height. Split composite solids into nonoverlapping cuboids, or subtract a removed volume. For water capacity, internal dimensions determine the volume; one cubic centimetre equals one millilitre. For two joined cubes or cuboids, calculate each solid separately using its own dimensions, then add their volumes. A shared face has no thickness and is not subtracted. Use the same cubic unit for both.",
   "relatedTopics": [
     "secondary-2-surface-area-nets",
     "secondary-2-cartesian-coordinates"
