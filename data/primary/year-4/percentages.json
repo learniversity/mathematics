@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Arithmetic",
   "introduction": "Build Primary 4 mathematical understanding through introduction to percentages.",
-  "definition": "A percentage is a number expressed per hundred. The symbol % means divide by 100. Convert between fractions, decimals and percentages by expressing the same quantity in different notation.",
+  "definition": "A percentage is a number expressed per hundred. The symbol % means divide by 100. Convert between fractions, decimals and percentages by expressing the same quantity in different notation. To convert a fraction to a percentage, express it as an equivalent fraction over 100 when possible, or multiply its value by 100%. To convert a percentage to a fraction, write it over 100 and simplify.",
   "visuals": [
     {
       "label": "25% = 1/4",
@@ -2877,6 +2877,27 @@
         "35 ÷ 100."
       ],
       "answer": "0.35"
+    },
+    {
+      "question": "Convert 7/20 to percent (number only).",
+      "steps": [
+        "7/20 = 35/100 = 35%."
+      ],
+      "answer": "35"
+    },
+    {
+      "question": "Convert 9/25 to percent (number only).",
+      "steps": [
+        "9/25 = 36/100."
+      ],
+      "answer": "36"
+    },
+    {
+      "question": "Convert 3/4 to percent (number only).",
+      "steps": [
+        "3/4 = 75/100."
+      ],
+      "answer": "75"
     }
   ],
   "exercises": [
@@ -2921,9 +2942,51 @@
       "question": "Convert 0.07 to percent (number only).",
       "answer": 7,
       "solution": "0.07 × 100 = 7, so 0.07 = 7%."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Convert 7/20 to percent (number only).",
+      "answer": 35,
+      "solution": "7/20 = 35/100 = 35%."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Convert 9/25 to percent (number only).",
+      "answer": 36,
+      "solution": "9/25 = 36/100."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Convert 3/4 to percent (number only).",
+      "answer": 75,
+      "solution": "3/4 = 75/100."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Convert 45% to a fraction in lowest terms.",
+      "answer": "9/20",
+      "solution": "45/100 ÷ 5/5 = 9/20."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Convert 12% to a fraction in lowest terms.",
+      "answer": "3/25",
+      "solution": "12/100 = 3/25."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Convert 5% to a fraction in lowest terms.",
+      "answer": "1/20",
+      "solution": "5/100 = 1/20."
     }
   ],
-  "summary": "A percentage is a number expressed per hundred. The symbol % means divide by 100. Convert between fractions, decimals and percentages by expressing the same quantity in different notation.",
+  "summary": "A percentage is a number expressed per hundred. The symbol % means divide by 100. Convert between fractions, decimals and percentages by expressing the same quantity in different notation. To convert a fraction to a percentage, express it as an equivalent fraction over 100 when possible, or multiply its value by 100%. To convert a percentage to a fraction, write it over 100 and simplify.",
   "relatedTopics": [
     "primary-4-decimal-multiply-divide",
     "primary-4-percentage-calculations"
