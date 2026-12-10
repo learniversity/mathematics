@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Geometry",
   "introduction": "Explore horizontal and vertical distances in the first quadrant using everyday examples.",
-  "definition": "Coordinates (x,y) locate points in the first quadrant. Horizontal distance is the absolute difference of x-coordinates; vertical distance is the absolute difference of y-coordinates. These distances describe movement along the grid, not diagonal straight-line distance.",
+  "definition": "Coordinates (x,y) locate points in the first quadrant. Horizontal distance is the absolute difference of x-coordinates; vertical distance is the absolute difference of y-coordinates. These distances describe movement along the grid, not diagonal straight-line distance. Subtract the smaller x-coordinate from the larger x-coordinate for horizontal distance, and the smaller y-coordinate from the larger y-coordinate for vertical distance. Either distance can be zero. Count the grid intervals, not the grid lines; if each interval represents a stated length, multiply by that length.",
   "visuals": [
     {
       "label": "Horizontal and vertical distance",
@@ -233,6 +233,20 @@
         "Horizontal distance=7−2=5; vertical=6−3=3."
       ],
       "answer": "5 horizontal, 3 vertical"
+    },
+    {
+      "question": "Horizontal distance between (8,3) and (2,7)?",
+      "steps": [
+        "8 − 2 = 6 units."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "A school is at (2,3) and a library at (7,6). Each grid unit represents 100 m. Horizontal distance in metres?",
+      "steps": [
+        "7 − 2 = 5 grid units; 5 × 100 = 500 m."
+      ],
+      "answer": "500"
     }
   ],
   "exercises": [
@@ -241,44 +255,79 @@
       "type": "numeric",
       "question": "Horizontal distance between (1,2) and (6,4)?",
       "answer": 5,
-      "solution": "Answer: 5"
+      "solution": "6 − 1 = 5 units."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Vertical distance between (3,7) and (3,2)?",
       "answer": 5,
-      "solution": "Answer: 5"
+      "solution": "7 − 2 = 5 units."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Horizontal distance between (2,8) and (9,8)?",
       "answer": 7,
-      "solution": "Answer: 7"
+      "solution": "9 − 2 = 7 units."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "Vertical distance between (1,4) and (5,6)?",
       "answer": 2,
-      "solution": "Answer: 2"
+      "solution": "6 − 4 = 2 units."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "From (4,4), move 3 right. New x?",
       "answer": 7,
-      "solution": "Answer: 7"
+      "solution": "4 + 3 = 7."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "From (6,5), move 2 down. New y?",
       "answer": 3,
-      "solution": "Answer: 3"
+      "solution": "5 − 2 = 3."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Horizontal distance between (8,3) and (2,7)?",
+      "answer": 6,
+      "solution": "8 − 2 = 6 units."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Vertical distance between (2,7) and (9,7)?",
+      "answer": 0,
+      "solution": "7 − 7 = 0 units."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Horizontal distance between (4,1) and (4,9)?",
+      "answer": 0,
+      "solution": "4 − 4 = 0 units."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A school is at (2,3) and a library at (7,6). Each grid unit represents 100 m. Horizontal distance in metres?",
+      "answer": 500,
+      "solution": "7 − 2 = 5 grid units; 5 × 100 = 500 m."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "On the same scale of 100 m per unit, a shop is at (6,8) and a park at (3,2). Vertical distance in metres?",
+      "answer": 600,
+      "solution": "8 − 2 = 6 grid units; 6 × 100 = 600 m."
     }
   ],
-  "summary": "Coordinates (x,y) locate points in the first quadrant. Horizontal distance is the absolute difference of x-coordinates; vertical distance is the absolute difference of y-coordinates. These distances describe movement along the grid, not diagonal straight-line distance.",
+  "summary": "Coordinates (x,y) locate points in the first quadrant. Horizontal distance is the absolute difference of x-coordinates; vertical distance is the absolute difference of y-coordinates. These distances describe movement along the grid, not diagonal straight-line distance. Subtract the smaller x-coordinate from the larger x-coordinate for horizontal distance, and the smaller y-coordinate from the larger y-coordinate for vertical distance. Either distance can be zero. Count the grid intervals, not the grid lines; if each interval represents a stated length, multiply by that length.",
   "relatedTopics": []
 }
