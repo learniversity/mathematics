@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Learn angles and turns through explanations and practice.",
-  "definition": "An angle describes the amount of turn between two rays meeting at a vertex. A right angle is 90°, an acute angle is greater than 0° and less than 90°, an obtuse angle is greater than 90° and less than 180°, and a straight angle is 180°.",
+  "definition": "An angle describes the amount of turn between two rays meeting at a vertex. A right angle is 90°, an acute angle is greater than 0° and less than 90°, an obtuse angle is greater than 90° and less than 180°, and a straight angle is 180°. Identify angles at the corners of actual shapes: every corner of a square or rectangle is a right angle. An equilateral triangle has three acute angles; a right triangle has one right angle and two acute angles; an obtuse triangle has one obtuse angle and two acute angles. Compare a corner with the corner of a rectangular sheet to classify it without measuring degrees.",
   "visuals": [
     {
       "label": "Acute",
@@ -157,6 +157,20 @@
         "A full turn is 360°; divide by 2."
       ],
       "answer": "180"
+    },
+    {
+      "question": "What type of angle is each corner of a square?",
+      "steps": [
+        "Each corner matches the corner of a rectangular sheet."
+      ],
+      "answer": "right"
+    },
+    {
+      "question": "An equilateral triangle has what type of angles?",
+      "steps": [
+        "All three corners are smaller than a right angle."
+      ],
+      "answer": "acute"
     }
   ],
   "exercises": [
@@ -201,9 +215,37 @@
       "question": "Degrees in a straight angle?",
       "answer": 180,
       "solution": "Half a full turn."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What type of angle is each corner of a square?",
+      "answer": "right",
+      "solution": "Each corner matches the corner of a rectangular sheet."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "An equilateral triangle has what type of angles?",
+      "answer": "acute",
+      "solution": "All three corners are smaller than a right angle."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "How many right angles does a right triangle have?",
+      "answer": 1,
+      "solution": "A right triangle has one right angle."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "How many acute angles does an obtuse triangle have?",
+      "answer": 2,
+      "solution": "The other two corners are smaller than a right angle."
     }
   ],
-  "summary": "An angle describes the amount of turn between two rays meeting at a vertex. A right angle is 90°, an acute angle is greater than 0° and less than 90°, an obtuse angle is greater than 90° and less than 180°, and a straight angle is 180°.",
+  "summary": "An angle describes the amount of turn between two rays meeting at a vertex. A right angle is 90°, an acute angle is greater than 0° and less than 90°, an obtuse angle is greater than 90° and less than 180°, and a straight angle is 180°. Identify angles at the corners of actual shapes: every corner of a square or rectangle is a right angle. An equilateral triangle has three acute angles; a right triangle has one right angle and two acute angles; an obtuse triangle has one obtuse angle and two acute angles. Compare a corner with the corner of a rectangular sheet to classify it without measuring degrees.",
   "relatedTopics": [
     "primary-3-mass-capacity",
     "primary-4-parallel-perpendicular"
