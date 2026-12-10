@@ -4,7 +4,7 @@
   "level": "primary-6",
   "category": "Measurement",
   "introduction": "Consolidate primary mathematics and prepare for secondary study through financial mathematics: interest, tax and discounts.",
-  "definition": "Simple interest is calculated only on the original principal. Express the annual interest rate as a decimal and the duration in years. Taxes and discounts are calculated from the specified price base; determine whether they are added or subtracted.",
+  "definition": "Simple interest is calculated only on the original principal. Express the annual interest rate as a decimal and the duration in years. Taxes and discounts are calculated from the specified price base; determine whether they are added or subtracted. Cost price is the amount paid to acquire an item; selling price is the amount received from selling it. Profit = selling price − cost price when positive; loss = cost price − selling price when positive. A discount reduces the listed price; a rebate returns or deducts part of a payment under stated conditions; a voucher gives a specified reduction subject to its terms. A bill requests payment for goods or services, an invoice records an amount payable for a transaction, and a receipt confirms payment. A dividend is a distribution to shareholders. Service tax is calculated on the stated taxable amount using the rate given in the question; all rates here are hypothetical. For financial planning, compare income, spending, savings and possible risks before deciding.",
   "visuals": [],
   "formulas": [
     {
@@ -14,6 +14,18 @@
     {
       "expression": "A = P + I",
       "description": "Total after simple interest."
+    },
+    {
+      "expression": "Profit = selling price − cost price",
+      "description": "When selling price is higher."
+    },
+    {
+      "expression": "Loss = cost price − selling price",
+      "description": "When cost price is higher."
+    },
+    {
+      "expression": "Discount = listed price × discount rate",
+      "description": "Express the rate as a decimal."
     }
   ],
   "examples": [
@@ -30,6 +42,69 @@
         "Tax = 150 × 0.08 = 12; add it."
       ],
       "answer": "RM162"
+    },
+    {
+      "question": "Cost RM240; profit RM35. Selling price in RM?",
+      "steps": [
+        "240 + 35 = RM275."
+      ],
+      "answer": "275"
+    },
+    {
+      "question": "Selling price RM180; loss RM20. Cost price in RM?",
+      "steps": [
+        "180 + 20 = RM200."
+      ],
+      "answer": "200"
+    },
+    {
+      "question": "A RM250 bag has a 12% discount. Discount amount in RM?",
+      "steps": [
+        "250 × 12/100 = RM30."
+      ],
+      "answer": "30"
+    },
+    {
+      "question": "A RM500 purchase qualifies for a 6% rebate paid later. Rebate amount in RM?",
+      "steps": [
+        "500 × 6/100 = RM30."
+      ],
+      "answer": "30"
+    },
+    {
+      "question": "A RM85 purchase qualifies for a RM10 voucher. Amount payable in RM?",
+      "steps": [
+        "85 − 10 = RM75."
+      ],
+      "answer": "75"
+    },
+    {
+      "question": "An invoice lists 4 books at RM18 each and RM8 delivery. Amount due in RM?",
+      "steps": [
+        "4 × 18 + 8 = RM80."
+      ],
+      "answer": "80"
+    },
+    {
+      "question": "A RM2,000 investment declares a hypothetical 4% dividend on that amount. Dividend in RM?",
+      "steps": [
+        "2,000 × 4/100 = RM80."
+      ],
+      "answer": "80"
+    },
+    {
+      "question": "A taxable service costs RM125 before a hypothetical 8% service tax. Tax amount in RM?",
+      "steps": [
+        "125 × 8/100 = RM10."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "A family receives RM3,000, spends RM2,400 and sets aside RM200 for emergencies. Remaining savings in RM?",
+      "steps": [
+        "3,000 − 2,400 − 200 = RM400."
+      ],
+      "answer": "400"
     }
   ],
   "exercises": [
@@ -74,9 +149,135 @@
       "question": "Simple interest on RM1200 at 6% for 6 months, RM?",
       "answer": 36,
       "solution": "1200 × 0.06 × 0.5."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "An item costs RM75 and sells for RM90. Profit in RM?",
+      "answer": 15,
+      "solution": "90 − 75 = RM15."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "An item costs RM120 and sells for RM95. Loss in RM?",
+      "answer": 25,
+      "solution": "120 − 95 = RM25."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Cost RM240; profit RM35. Selling price in RM?",
+      "answer": 275,
+      "solution": "240 + 35 = RM275."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Selling price RM180; loss RM20. Cost price in RM?",
+      "answer": 200,
+      "solution": "180 + 20 = RM200."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Selling price RM150; profit RM30. Cost price in RM?",
+      "answer": 120,
+      "solution": "150 − 30 = RM120."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Cost RM200; loss RM25. Selling price in RM?",
+      "answer": 175,
+      "solution": "200 − 25 = RM175."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A RM250 bag has a 12% discount. Discount amount in RM?",
+      "answer": 30,
+      "solution": "250 × 12/100 = RM30."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A RM500 purchase qualifies for a 6% rebate paid later. Rebate amount in RM?",
+      "answer": 30,
+      "solution": "500 × 6/100 = RM30."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A RM500 purchase receives a RM30 rebate. Effective cost in RM?",
+      "answer": 470,
+      "solution": "500 − 30 = RM470."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A RM85 purchase qualifies for a RM10 voucher. Amount payable in RM?",
+      "answer": 75,
+      "solution": "85 − 10 = RM75."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which document confirms payment: invoice or receipt?",
+      "answer": "receipt",
+      "solution": "A receipt confirms that payment was made."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which document requests payment for electricity: bill or receipt?",
+      "answer": "bill",
+      "solution": "A bill states an amount due."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "An invoice lists 4 books at RM18 each and RM8 delivery. Amount due in RM?",
+      "answer": 80,
+      "solution": "4 × 18 + 8 = RM80."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "A receipt records RM72 paid for goods; customer handed over RM100. Change in RM?",
+      "answer": 28,
+      "solution": "100 − 72 = RM28."
+    },
+    {
+      "id": "q21",
+      "type": "numeric",
+      "question": "A RM2,000 investment declares a hypothetical 4% dividend on that amount. Dividend in RM?",
+      "answer": 80,
+      "solution": "2,000 × 4/100 = RM80."
+    },
+    {
+      "id": "q22",
+      "type": "numeric",
+      "question": "A taxable service costs RM125 before a hypothetical 8% service tax. Tax amount in RM?",
+      "answer": 10,
+      "solution": "125 × 8/100 = RM10."
+    },
+    {
+      "id": "q23",
+      "type": "numeric",
+      "question": "A family receives RM3,000, spends RM2,400 and sets aside RM200 for emergencies. Remaining savings in RM?",
+      "answer": 400,
+      "solution": "3,000 − 2,400 − 200 = RM400."
+    },
+    {
+      "id": "q24",
+      "type": "numeric",
+      "question": "A RM240 item has 10% discount and a RM15 voucher applied after the discount. Final price in RM?",
+      "answer": 201,
+      "solution": "240 − 24 − 15 = RM201."
     }
   ],
-  "summary": "Simple interest is calculated only on the original principal. Express the annual interest rate as a decimal and the duration in years. Taxes and discounts are calculated from the specified price base; determine whether they are added or subtracted.",
+  "summary": "Simple interest is calculated only on the original principal. Express the annual interest rate as a decimal and the duration in years. Taxes and discounts are calculated from the specified price base; determine whether they are added or subtracted. Cost price is the amount paid to acquire an item; selling price is the amount received from selling it. Profit = selling price − cost price when positive; loss = cost price − selling price when positive. A discount reduces the listed price; a rebate returns or deducts part of a payment under stated conditions; a voucher gives a specified reduction subject to its terms. A bill requests payment for goods or services, an invoice records an amount payable for a transaction, and a receipt confirms payment. A dividend is a distribution to shareholders. Service tax is calculated on the stated taxable amount using the rate given in the question; all rates here are hypothetical. For financial planning, compare income, spending, savings and possible risks before deciding.",
   "relatedTopics": [
     "secondary-1-direct-inverse-proportion",
     "secondary-2-average-speed"
