@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Learn kilometres, metres and centimetres through explanations and practice.",
-  "definition": "Length measures distance. Use kilometres for longer distances, metres for everyday lengths, centimetres and millimetres for smaller lengths. Convert all measurements to the same unit before calculating.",
+  "definition": "Length measures distance. Use kilometres for longer distances, metres for everyday lengths, centimetres and millimetres for smaller lengths. Convert all measurements to the same unit before calculating. Convert smaller units back to larger units using division and a remainder. Add up to three lengths, subtract up to two lengths from one, and multiply or divide lengths by whole numbers of up to two digits. Convert to a common unit before calculating, then regroup when needed.",
   "visuals": [],
   "formulas": [
     {
@@ -35,6 +35,41 @@
         "7 × 10 + 4."
       ],
       "answer": "74"
+    },
+    {
+      "question": "Convert 4,275 m to km and m.",
+      "steps": [
+        "4,275 ÷ 1,000 = 4 remainder 275."
+      ],
+      "answer": "4 km 275 m"
+    },
+    {
+      "question": "2 km 350 m + 1 km 275 m + 450 m. Total m?",
+      "steps": [
+        "2,350 + 1,275 + 450 = 4,075 m."
+      ],
+      "answer": "4075"
+    },
+    {
+      "question": "5 km − 1 km 250 m − 800 m. Remaining m?",
+      "steps": [
+        "5,000 − 1,250 − 800 = 2,950 m."
+      ],
+      "answer": "2950"
+    },
+    {
+      "question": "2 m 35 cm × 12. Total cm?",
+      "steps": [
+        "235 × 12 = 2,820 cm."
+      ],
+      "answer": "2820"
+    },
+    {
+      "question": "7 km 200 m ÷ 8. Metres per part?",
+      "steps": [
+        "7,200 ÷ 8 = 900 m."
+      ],
+      "answer": "900"
     }
   ],
   "exercises": [
@@ -79,9 +114,65 @@
       "question": "450 m + 750 m in metres?",
       "answer": 1200,
       "solution": "450 + 750."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Convert 4,275 m to km and m.",
+      "answer": "4 km 275 m",
+      "solution": "4,275 ÷ 1,000 = 4 remainder 275."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Convert 86 mm to cm and mm.",
+      "answer": "8 cm 6 mm",
+      "solution": "86 ÷ 10 = 8 remainder 6."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "2 km 350 m + 1 km 275 m + 450 m. Total m?",
+      "answer": 4075,
+      "solution": "2,350 + 1,275 + 450 = 4,075 m."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "5 km − 1 km 250 m − 800 m. Remaining m?",
+      "answer": 2950,
+      "solution": "5,000 − 1,250 − 800 = 2,950 m."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "2 m 35 cm × 12. Total cm?",
+      "answer": 2820,
+      "solution": "235 × 12 = 2,820 cm."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "7 km 200 m ÷ 8. Metres per part?",
+      "answer": 900,
+      "solution": "7,200 ÷ 8 = 900 m."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A runner completes 3 laps of 1 km 250 m each. Total m?",
+      "answer": 3750,
+      "solution": "1,250 × 3 = 3,750 m."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "A 96 cm ribbon is cut into 12 equal pieces. Length in mm of each?",
+      "answer": 80,
+      "solution": "96 ÷ 12 = 8 cm; 8 × 10 = 80 mm."
     }
   ],
-  "summary": "Length measures distance. Use kilometres for longer distances, metres for everyday lengths, centimetres and millimetres for smaller lengths. Convert all measurements to the same unit before calculating.",
+  "summary": "Length measures distance. Use kilometres for longer distances, metres for everyday lengths, centimetres and millimetres for smaller lengths. Convert all measurements to the same unit before calculating. Convert smaller units back to larger units using division and a remainder. Add up to three lengths, subtract up to two lengths from one, and multiply or divide lengths by whole numbers of up to two digits. Convert to a common unit before calculating, then regroup when needed.",
   "relatedTopics": [
     "primary-3-calendar",
     "primary-3-mass-capacity"
