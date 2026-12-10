@@ -1,160 +1,171 @@
 {
   "id": "primary-5-fraction-operations",
-  "title": "Mixed Operations with Fractions",
+  "title": "Decimal Rounding and Operations",
   "level": "primary-5",
   "category": "Arithmetic",
-  "introduction": "Build on earlier mathematics by studying mixed operations with fractions.",
-  "definition": "Apply brackets first, multiplication and division next from left to right, then addition and subtraction from left to right. Use equivalent fractions and simplify whenever helpful.",
-  "visuals": [
-    {
-      "label": "1/2",
-      "description": "1 of 2 equal parts shaded.",
-      "alt": "1/2 — 1 of 2 equal parts shaded.",
-      "elements": [
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 10,
-            "y": 28,
-            "width": 70,
-            "height": 44
-          }
-        },
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 80,
-            "y": 28,
-            "width": 70,
-            "height": 44
-          }
-        }
-      ]
-    },
-    {
-      "label": "3/4",
-      "description": "3 of 4 equal parts shaded.",
-      "alt": "3/4 — 3 of 4 equal parts shaded.",
-      "elements": [
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 10,
-            "y": 28,
-            "width": 35,
-            "height": 44
-          }
-        },
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 45,
-            "y": 28,
-            "width": 35,
-            "height": 44
-          }
-        },
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 80,
-            "y": 28,
-            "width": 35,
-            "height": 44
-          }
-        },
-        {
-          "tag": "rect",
-          "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x": 115,
-            "y": 28,
-            "width": 35,
-            "height": 44
-          }
-        }
-      ]
-    }
-  ],
+  "introduction": "Decimal Rounding and Operations through worked examples and everyday applications.",
+  "definition": "Round a decimal to the nearest whole number or to one, two or three decimal places by inspecting the next digit: 5 or more rounds up. For combined addition and subtraction, align decimal points, pad with zeros and calculate from left to right, using values with up to three decimal places. To multiply by a whole number up to two digits, multiply as integers and restore the decimal places. Multiplication by 100 or 1,000 moves digits two or three places higher. Divide by whole numbers up to two digits, 100 or 1,000, with exact quotients of at most three decimal places. Estimate and check answers using inverse operations.",
+  "visuals": [],
   "formulas": [],
   "examples": [
     {
-      "question": "Calculate 1/2 + 3/4 × 2/3.",
+      "question": "Round 6.748 to two decimal places.",
       "steps": [
-        "3/4 × 2/3 = 1/2; add 1/2."
+        "The thousandths digit is 8, so round the hundredths up."
       ],
-      "answer": "1"
+      "answer": "6.75"
     },
     {
-      "question": "Calculate (2/3 − 1/6) ÷ 1/4.",
+      "question": "Round 3.4567 to three decimal places.",
       "steps": [
-        "2/3 − 1/6 = 1/2; 1/2 × 4."
+        "The next digit is 7."
       ],
-      "answer": "2"
+      "answer": "3.457"
+    },
+    {
+      "question": "Round 9.95 to one decimal place.",
+      "steps": [
+        "The hundredths digit is 5; 9.9 rounds up to 10.0."
+      ],
+      "answer": "10"
+    },
+    {
+      "question": "4.125 + 2.35 − 1.075",
+      "steps": [
+        "4.125 + 2.350 = 6.475; − 1.075 = 5.400."
+      ],
+      "answer": "5.4"
+    },
+    {
+      "question": "1.375 × 24",
+      "steps": [
+        "1.375 × 20 + 1.375 × 4 = 27.5 + 5.5 = 33."
+      ],
+      "answer": "33"
+    },
+    {
+      "question": "0.472 × 100",
+      "steps": [
+        "Move digits two places higher."
+      ],
+      "answer": "47.2"
+    },
+    {
+      "question": "7.875 ÷ 15",
+      "steps": [
+        "7,875 thousandths ÷ 15 = 525 thousandths."
+      ],
+      "answer": "0.525"
+    },
+    {
+      "question": "375 ÷ 1000",
+      "steps": [
+        "Move digits three places lower."
+      ],
+      "answer": "0.375"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "numeric",
-      "question": "1/2 + 1/4 × 2",
-      "answer": 1,
-      "solution": "1/4 × 2 = 1/2."
+      "question": "Round 6.748 to two decimal places.",
+      "answer": 6.75,
+      "solution": "The thousandths digit is 8, so round the hundredths up."
     },
     {
       "id": "q2",
       "type": "numeric",
-      "question": "(3/4 − 1/4) × 6",
-      "answer": 3,
-      "solution": "1/2 × 6."
+      "question": "Round 3.4567 to three decimal places.",
+      "answer": 3.457,
+      "solution": "The next digit is 7."
     },
     {
       "id": "q3",
-      "type": "text",
-      "question": "2/3 + 1/6, lowest terms.",
-      "answer": "5/6",
-      "solution": "4/6 + 1/6."
+      "type": "numeric",
+      "question": "Round 9.95 to one decimal place.",
+      "answer": 10,
+      "solution": "The hundredths digit is 5; 9.9 rounds up to 10.0."
     },
     {
       "id": "q4",
       "type": "numeric",
-      "question": "3/5 ÷ 1/5 − 1",
-      "answer": 2,
-      "solution": "3 − 1."
+      "question": "4.125 + 2.35 − 1.075",
+      "answer": 5.4,
+      "solution": "4.125 + 2.350 = 6.475; − 1.075 = 5.400."
     },
     {
       "id": "q5",
-      "type": "text",
-      "question": "1 − 2/3 × 3/4, lowest terms.",
-      "answer": "1/2",
-      "solution": "1 − 1/2."
+      "type": "numeric",
+      "question": "8.6 − 3.275 + 0.425",
+      "answer": 5.75,
+      "solution": "8.600 − 3.275 = 5.325; + 0.425 = 5.750."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "(1/2 + 1/4) ÷ 1/4",
-      "answer": 3,
-      "solution": "3/4 × 4."
+      "question": "1.375 × 24",
+      "answer": 33,
+      "solution": "1.375 × 20 + 1.375 × 4 = 27.5 + 5.5 = 33."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "0.472 × 100",
+      "answer": 47.2,
+      "solution": "Move digits two places higher."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "0.083 × 1000",
+      "answer": 83,
+      "solution": "Move digits three places higher."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "7.875 ÷ 15",
+      "answer": 0.525,
+      "solution": "7,875 thousandths ÷ 15 = 525 thousandths."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "62.5 ÷ 100",
+      "answer": 0.625,
+      "solution": "Move digits two places lower."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "375 ÷ 1000",
+      "answer": 0.375,
+      "solution": "Move digits three places lower."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "A jug contains 4.5 L. Add 1.275 L and use 2.125 L. Remaining L?",
+      "answer": 3.65,
+      "solution": "4.500 + 1.275 − 2.125 = 3.650."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "A ribbon 8.4 m is cut into 24 equal pieces. Length in m?",
+      "answer": 0.35,
+      "solution": "8.4 ÷ 24 = 0.35 m."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Each of 18 bags weighs 0.625 kg. Total kg?",
+      "answer": 11.25,
+      "solution": "0.625 × 18 = 11.25 kg."
     }
   ],
-  "summary": "Apply brackets first, multiplication and division next from left to right, then addition and subtraction from left to right. Use equivalent fractions and simplify whenever helpful.",
+  "summary": "Round a decimal to the nearest whole number or to one, two or three decimal places by inspecting the next digit: 5 or more rounds up. For combined addition and subtraction, align decimal points, pad with zeros and calculate from left to right, using values with up to three decimal places. To multiply by a whole number up to two digits, multiply as integers and restore the decimal places. Multiplication by 100 or 1,000 moves digits two or three places higher. Divide by whole numbers up to two digits, 100 or 1,000, with exact quotients of at most three decimal places. Estimate and check answers using inverse operations.",
   "relatedTopics": [
     "primary-6-fraction-division",
     "primary-6-decimal-multiplication"
