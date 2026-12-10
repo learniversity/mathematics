@@ -4,8 +4,407 @@
   "level": "primary-6",
   "category": "Geometry",
   "introduction": "Explore constructing angles and regular polygons using everyday examples.",
-  "definition": "A protractor measures angles up to 180 degrees. Place the centre at the vertex and align zero with the starting ray, mark the required angle and draw the second ray. Draw regular polygons on appropriate grids and measure their interior angles.",
-  "visuals": [],
+  "definition": "A protractor measures angles up to 180 degrees. Place the centre at the vertex and align zero with the starting ray, mark the required angle and draw the second ray. Draw regular polygons on appropriate grids and measure their interior angles. Draw a baseline with a ruler, place the protractor centre on the vertex and align its zero mark with the baseline. Choose the scale that starts at that zero. Mark the required angle between 0° and 180°, remove the protractor, draw the second ray through the mark, and check the angle. For regular polygons, all sides and all interior angles are equal. Use a square grid for a square or an equilateral triangular grid for a regular triangle or hexagon. For other regular polygons, use a computer polygon tool with the chosen number of sides, or mark equally spaced points around a circle using turns of 360° divided by the number of sides and join adjacent points with a ruler. Measure the interior angle at each vertex with a protractor; small drawing differences may occur. Do not confuse the turn at the centre with the interior angle at a vertex.",
+  "visuals": [
+    {
+      "label": "Constructing 45°",
+      "description": "Align the baseline with zero, mark the required angle and draw the second ray.",
+      "alt": "Two rays forming an angle of 45 degrees.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 145,
+            "y2": 72,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 113.94112549695429,
+            "y2": 38.05887450304572,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 100 72 A 20 20 0 0 0 94.14213562373095 57.85786437626905",
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 111.41190410538374,
+            "y": 55.98876329958695,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "45°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 86,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        }
+      ]
+    },
+    {
+      "label": "Constructing 90°",
+      "description": "Align the baseline with zero, mark the required angle and draw the second ray.",
+      "alt": "Two rays forming an angle of 90 degrees.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 145,
+            "y2": 72,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 80,
+            "y2": 24,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 100 72 A 20 20 0 0 0 80 52",
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 104.04163056034261,
+            "y": 44.95836943965739,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "90°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 86,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        }
+      ]
+    },
+    {
+      "label": "Constructing 120°",
+      "description": "Align the baseline with zero, mark the required angle and draw the second ray.",
+      "alt": "Two rays forming an angle of 120 degrees.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 145,
+            "y2": 72,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 56.000000000000014,
+            "y2": 30.430780618346944,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 100 72 A 20 20 0 0 0 70 54.67949192431122",
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 97,
+            "y": 39.55513627132909,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "120°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 86,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        }
+      ]
+    },
+    {
+      "label": "Constructing 180°",
+      "description": "Align the baseline with zero, mark the required angle and draw the second ray.",
+      "alt": "Two rays forming an angle of 180 degrees.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 145,
+            "y2": 72,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 72,
+            "x2": 32,
+            "y2": 72,
+            "stroke": "currentColor",
+            "stroke-width": 1.5
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 100 72 A 20 20 0 0 0 60 72",
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 35,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "180°"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 86,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "O"
+        }
+      ]
+    },
+    {
+      "label": "Regular triangle",
+      "description": "Draw 3 equal sides and measure each interior angle; expected 60° approximately.",
+      "alt": "Regular polygon with 3 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 111.17691453623979,62.99999999999999 48.823085463760215,63.000000000000014",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "60°"
+        }
+      ]
+    },
+    {
+      "label": "Regular square",
+      "description": "Draw 4 equal sides and measure each interior angle; expected 90° approximately.",
+      "alt": "Regular polygon with 4 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 116,45 80,81 44,45.00000000000001",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "90°"
+        }
+      ]
+    },
+    {
+      "label": "Regular pentagon",
+      "description": "Draw 5 equal sides and measure each interior angle; expected 108° approximately.",
+      "alt": "Regular polygon with 5 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 114.23803458662553,33.875388202501895 101.16026908252903,74.1246117974981 58.83973091747097,74.1246117974981 45.76196541337447,33.875388202501895",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "108°"
+        }
+      ]
+    },
+    {
+      "label": "Regular hexagon",
+      "description": "Draw 6 equal sides and measure each interior angle; expected 120° approximately.",
+      "alt": "Regular polygon with 6 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 111.17691453623979,27 111.17691453623979,62.99999999999999 80,81 48.823085463760215,63.000000000000014 48.82308546376021,26.999999999999996",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "120°"
+        }
+      ]
+    },
+    {
+      "label": "Regular heptagon",
+      "description": "Draw 7 equal sides and measure each interior angle; expected 128.6° approximately.",
+      "alt": "Regular polygon with 7 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 108.14593336884907,22.554367133085595 115.09740483854566,53.010753622427316 95.61981460823209,77.43487924448709 64.38018539176791,77.43487924448709 44.90259516145435,53.01075362242732 51.85406663115092,22.5543671330856",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "128.6°"
+        }
+      ]
+    },
+    {
+      "label": "Regular octagon",
+      "description": "Draw 8 equal sides and measure each interior angle; expected 135° approximately.",
+      "alt": "Regular polygon with 8 sides.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,9 105.45584412271572,19.54415587728429 116,45 105.45584412271572,70.45584412271572 80,81 54.54415587728429,70.45584412271572 44,45.00000000000001 54.54415587728428,19.54415587728429",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "135°"
+        }
+      ]
+    }
+  ],
   "formulas": [],
   "examples": [
     {
@@ -14,6 +413,48 @@
         "Draw a ray, align the protractor, mark 60° and join the vertex to the mark."
       ],
       "answer": "60° angle"
+    },
+    {
+      "question": "Construct a 35° angle with a ruler and protractor. Which scale reading should you mark?",
+      "steps": [
+        "Align zero with the starting ray, mark 35° and join the mark to the vertex."
+      ],
+      "answer": "35"
+    },
+    {
+      "question": "Construct an obtuse angle of 125°. Expected measurement in degrees?",
+      "steps": [
+        "Use the scale starting at the baseline zero; mark 125° and draw the ray."
+      ],
+      "answer": "125"
+    },
+    {
+      "question": "Draw a regular triangle on an equilateral triangular grid. Measure one interior angle in degrees.",
+      "steps": [
+        "Draw three equal sides along grid directions; the expected measurement is 60°."
+      ],
+      "answer": "60"
+    },
+    {
+      "question": "Draw a regular pentagon using a computer polygon tool. Expected interior angle in degrees?",
+      "steps": [
+        "Select five sides, then measure an interior angle: 108°."
+      ],
+      "answer": "108"
+    },
+    {
+      "question": "Draw a regular octagon using software. Expected interior angle in degrees?",
+      "steps": [
+        "Eight equal sides; measure 135° at a vertex."
+      ],
+      "answer": "135"
+    },
+    {
+      "question": "A straight path turns through 75°. Draw the angle and find how many more degrees are needed to make a straight angle.",
+      "steps": [
+        "180 − 75 = 105°."
+      ],
+      "answer": "105"
     }
   ],
   "exercises": [
@@ -22,44 +463,114 @@
       "type": "numeric",
       "question": "Angle of a square corner in degrees?",
       "answer": 90,
-      "solution": "Answer: 90"
+      "solution": "A square has four right angles; each is 90°."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Number of sides in a regular octagon?",
       "answer": 8,
-      "solution": "Answer: 8"
+      "solution": "An octagon has eight sides."
     },
     {
       "id": "q3",
       "type": "text",
       "question": "Is 45° acute or obtuse?",
       "answer": "acute",
-      "solution": "Answer: acute"
+      "solution": "45° is less than 90°."
     },
     {
       "id": "q4",
       "type": "text",
       "question": "Is 135° acute or obtuse?",
       "answer": "obtuse",
-      "solution": "Answer: obtuse"
+      "solution": "135° is between 90° and 180°."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Degrees in a straight angle?",
       "answer": 180,
-      "solution": "Answer: 180"
+      "solution": "A straight angle measures 180°."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Instrument for measuring an angle?",
       "answer": "protractor",
-      "solution": "Answer: protractor"
+      "solution": "A protractor measures angles in degrees."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "Construct a 35° angle with a ruler and protractor. Which scale reading should you mark?",
+      "answer": 35,
+      "solution": "Align zero with the starting ray, mark 35° and join the mark to the vertex."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Construct an obtuse angle of 125°. Expected measurement in degrees?",
+      "answer": 125,
+      "solution": "Use the scale starting at the baseline zero; mark 125° and draw the ray."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "Draw a regular triangle on an equilateral triangular grid. Measure one interior angle in degrees.",
+      "answer": 60,
+      "solution": "Draw three equal sides along grid directions; the expected measurement is 60°."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "Draw a square on a square grid. Measure one interior angle in degrees.",
+      "answer": 90,
+      "solution": "Draw four equal sides along perpendicular grid lines; measure 90°."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Draw a regular pentagon using a computer polygon tool. Expected interior angle in degrees?",
+      "answer": 108,
+      "solution": "Select five sides, then measure an interior angle: 108°."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Draw a regular hexagon on a triangular grid or with software. Expected interior angle in degrees?",
+      "answer": 120,
+      "solution": "Six equal sides; measure 120° at a vertex."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Draw a regular heptagon using software. Measure one interior angle to the nearest degree.",
+      "answer": 129,
+      "solution": "The expected angle is approximately 128.6°, or 129° to the nearest degree."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Draw a regular octagon using software. Expected interior angle in degrees?",
+      "answer": 135,
+      "solution": "Eight equal sides; measure 135° at a vertex."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "A designer draws a regular hexagonal tile. What angle in degrees should each inside corner measure?",
+      "answer": 120,
+      "solution": "All six interior angles of a regular hexagon measure 120°."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "A straight path turns through 75°. Draw the angle and find how many more degrees are needed to make a straight angle.",
+      "answer": 105,
+      "solution": "180 − 75 = 105°."
     }
   ],
-  "summary": "A protractor measures angles up to 180 degrees. Place the centre at the vertex and align zero with the starting ray, mark the required angle and draw the second ray. Draw regular polygons on appropriate grids and measure their interior angles.",
+  "summary": "A protractor measures angles up to 180 degrees. Place the centre at the vertex and align zero with the starting ray, mark the required angle and draw the second ray. Draw regular polygons on appropriate grids and measure their interior angles. Draw a baseline with a ruler, place the protractor centre on the vertex and align its zero mark with the baseline. Choose the scale that starts at that zero. Mark the required angle between 0° and 180°, remove the protractor, draw the second ray through the mark, and check the angle. For regular polygons, all sides and all interior angles are equal. Use a square grid for a square or an equilateral triangular grid for a regular triangle or hexagon. For other regular polygons, use a computer polygon tool with the chosen number of sides, or mark equally spaced points around a circle using turns of 360° divided by the number of sides and join adjacent points with a ruler. Measure the interior angle at each vertex with a protractor; small drawing differences may occur. Do not confuse the turn at the centre with the interior angle at a vertex.",
   "relatedTopics": []
 }
