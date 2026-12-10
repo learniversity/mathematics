@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Arithmetic",
   "introduction": "Use 1 kg = 1000 g and convert to common units.",
-  "definition": "Use 1 kg = 1000 g and convert to common units.",
+  "definition": "Mass: 1 kg = 1,000 g. Multiply by the conversion factor to change a larger unit to a smaller unit; divide to reverse the conversion. For fractions, multiply or divide the numerator by the factor and simplify; for decimals, use place value. Add up to three measurements or subtract up to two from one, first converting to the same unit if needed. For fraction calculations use a common denominator; for decimals align decimal points. Multiply or divide fractional or decimal measurements by whole numbers up to two digits, 100 or 1,000. Convert before or after calculating as appropriate. State the requested unit and check the result against an estimate.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -21,6 +21,76 @@
         "1000 × 3/4 = 750."
       ],
       "answer": "750"
+    },
+    {
+      "question": "Convert 625 g to kg as a fraction in lowest terms.",
+      "steps": [
+        "625/1000 = 5/8 kg."
+      ],
+      "answer": "5/8"
+    },
+    {
+      "question": "2.4 kg + 350 g + 0.125 kg. Answer in g.",
+      "steps": [
+        "2,400 + 350 + 125 = 2,875 g."
+      ],
+      "answer": "2875"
+    },
+    {
+      "question": "3/4 kg + 125 g + 1/2 kg. Answer in g.",
+      "steps": [
+        "750 + 125 + 500 = 1,375 g."
+      ],
+      "answer": "1375"
+    },
+    {
+      "question": "5.5 kg − 750 g − 1.125 kg. Answer in g.",
+      "steps": [
+        "5,500 − 750 − 1,125 = 3,625 g."
+      ],
+      "answer": "3625"
+    },
+    {
+      "question": "2 1/2 kg − 250 g − 3/4 kg. Answer in g.",
+      "steps": [
+        "2,500 − 250 − 750 = 1,500 g."
+      ],
+      "answer": "1500"
+    },
+    {
+      "question": "3/8 kg × 16. Answer in g.",
+      "steps": [
+        "3/8 × 16 = 6 kg; 6 × 1000 = 6,000 g."
+      ],
+      "answer": "6000"
+    },
+    {
+      "question": "0.625 g × 1000. Answer in kg.",
+      "steps": [
+        "0.625 × 1,000 = 625 g = 0.625 kg."
+      ],
+      "answer": "0.625"
+    },
+    {
+      "question": "3/4 kg ÷ 6. Answer in g.",
+      "steps": [
+        "3/4 ÷ 6 = 1/8 kg; 1/8 × 1000 = 125 g."
+      ],
+      "answer": "125"
+    },
+    {
+      "question": "375 kg ÷ 1000. Answer in kg.",
+      "steps": [
+        "375 ÷ 1,000 = 0.375 kg."
+      ],
+      "answer": "0.375"
+    },
+    {
+      "question": "A baker shares 4.5 kg of flour into 12 equal bags. How many grams are in each bag?",
+      "steps": [
+        "4.5 × 1,000 ÷ 12 = 375 g."
+      ],
+      "answer": "375"
     }
   ],
   "exercises": [
@@ -51,8 +121,183 @@
       "question": "Divide 3.6 kg into 6 equal portions in kg.",
       "answer": 0.6,
       "solution": "3.6 ÷ 6 = 0.6. Answer: 0.6"
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "question": "Convert 2.375 kg to g.",
+      "answer": 2375,
+      "solution": "2.375 × 1000 = 2,375 g."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "Convert 625 g to kg as a decimal.",
+      "answer": 0.625,
+      "solution": "625 ÷ 1000 = 0.625 kg."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Convert 625 g to kg as a fraction in lowest terms.",
+      "answer": "5/8",
+      "solution": "625/1000 = 5/8 kg."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "Convert 1 3/8 kg to g.",
+      "answer": 1375,
+      "solution": "11/8 × 1000 = 1,375 g."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "1.25 kg + 0.375 kg + 2.1 kg. Answer in kg.",
+      "answer": 3.725,
+      "solution": "1.250 + 0.375 + 2.100 = 3.725 kg."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "2.4 kg + 350 g + 0.125 kg. Answer in g.",
+      "answer": 2875,
+      "solution": "2,400 + 350 + 125 = 2,875 g."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "1/2 kg + 3/8 kg + 1/4 kg. Answer as a mixed number in kg.",
+      "answer": "1 1/8",
+      "solution": "4/8 + 3/8 + 2/8 = 9/8 = 1 1/8 kg."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "3/4 kg + 125 g + 1/2 kg. Answer in g.",
+      "answer": 1375,
+      "solution": "750 + 125 + 500 = 1,375 g."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "5.875 kg − 1.25 kg − 0.625 kg. Answer in kg.",
+      "answer": 4,
+      "solution": "5.875 − 1.250 − 0.625 = 4 kg."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "5.5 kg − 750 g − 1.125 kg. Answer in g.",
+      "answer": 3625,
+      "solution": "5,500 − 750 − 1,125 = 3,625 g."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "3 kg − 3/4 kg − 1/8 kg. Answer as a mixed number in kg.",
+      "answer": "2 1/8",
+      "solution": "24/8 − 6/8 − 1/8 = 17/8 = 2 1/8 kg."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "2 1/2 kg − 250 g − 3/4 kg. Answer in g.",
+      "answer": 1500,
+      "solution": "2,500 − 250 − 750 = 1,500 g."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "0.375 kg × 24. Answer in kg.",
+      "answer": 9,
+      "solution": "0.375 × 24 = 9 kg."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "3/8 kg × 16. Answer in g.",
+      "answer": 6000,
+      "solution": "3/8 × 16 = 6 kg; 6 × 1000 = 6,000 g."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "0.125 kg × 100. Answer in g.",
+      "answer": 12500,
+      "solution": "0.125 × 100 = 12.5 kg = 12,500 g."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "3/4 g × 1000. Answer in g.",
+      "answer": 750,
+      "solution": "3/4 × 1,000 = 750 g."
+    },
+    {
+      "id": "q21",
+      "type": "numeric",
+      "question": "0.625 g × 1000. Answer in kg.",
+      "answer": 0.625,
+      "solution": "0.625 × 1,000 = 625 g = 0.625 kg."
+    },
+    {
+      "id": "q22",
+      "type": "numeric",
+      "question": "1/4 kg × 100. Answer in kg.",
+      "answer": 25,
+      "solution": "100 ÷ 4 = 25 kg."
+    },
+    {
+      "id": "q23",
+      "type": "numeric",
+      "question": "7.875 kg ÷ 15. Answer in kg.",
+      "answer": 0.525,
+      "solution": "7.875 ÷ 15 = 0.525 kg."
+    },
+    {
+      "id": "q24",
+      "type": "numeric",
+      "question": "3/4 kg ÷ 6. Answer in g.",
+      "answer": 125,
+      "solution": "3/4 ÷ 6 = 1/8 kg; 1/8 × 1000 = 125 g."
+    },
+    {
+      "id": "q25",
+      "type": "numeric",
+      "question": "62.5 kg ÷ 100. Answer in g.",
+      "answer": 625,
+      "solution": "62.5 ÷ 100 = 0.625 kg = 625 g."
+    },
+    {
+      "id": "q26",
+      "type": "numeric",
+      "question": "375 kg ÷ 1000. Answer in kg.",
+      "answer": 0.375,
+      "solution": "375 ÷ 1,000 = 0.375 kg."
+    },
+    {
+      "id": "q27",
+      "type": "numeric",
+      "question": "3/4 kg ÷ 100. Answer in g.",
+      "answer": 7.5,
+      "solution": "3/4 ÷ 100 = 3/400 kg; × 1000 = 7.5 g."
+    },
+    {
+      "id": "q28",
+      "type": "numeric",
+      "question": "1/2 kg ÷ 1000. Answer in g.",
+      "answer": 0.5,
+      "solution": "1/2 ÷ 1,000 = 1/2000 kg; × 1000 = 0.5 g."
+    },
+    {
+      "id": "q29",
+      "type": "numeric",
+      "question": "A baker shares 4.5 kg of flour into 12 equal bags. How many grams are in each bag?",
+      "answer": 375,
+      "solution": "4.5 × 1,000 ÷ 12 = 375 g."
     }
   ],
-  "summary": "Use 1 kg = 1000 g and convert to common units.",
+  "summary": "1 kg = 1,000 g. Convert to matching units before adding or subtracting; use fraction or decimal arithmetic for multiplication and division, then convert to the requested unit.",
   "relatedTopics": []
 }
