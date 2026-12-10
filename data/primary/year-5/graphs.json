@@ -1,54 +1,46 @@
 {
   "id": "primary-5-graphs",
-  "title": "Interpreting Line Graphs and Pie Charts",
+  "title": "Interpreting Pie Charts",
   "level": "primary-5",
   "category": "Statistics",
-  "introduction": "Build on earlier mathematics by studying interpreting line graphs and pie charts.",
-  "definition": "Line graphs show ordered observations, often changes over time. Pie charts divide a whole into sectors proportional to the categories. A full circle represents 100% or 360°. Always read labels, scales and units.",
+  "introduction": "Read and interpret pie charts in everyday situations.",
+  "definition": "A pie chart represents a whole divided into sectors. The entire circle represents 100%. Larger sectors represent larger quantities. Read the title, legend and labels before interpreting the chart. To find a category count, multiply its fraction or percentage by the total. Compare categories by subtracting their counts or percentages. Find a missing percentage by subtracting the known percentages from 100%.",
   "visuals": [
     {
-      "label": "Pie chart",
-      "description": "50%, 25%, 25%.",
-      "alt": "Pie chart — 50%, 25%, 25%.",
+      "label": "Favourite fruits of 40 pupils",
+      "description": "Mango 50%, apple 25%, orange 25%.",
+      "alt": "Pie chart with half mango, one quarter apple and one quarter orange.",
       "elements": [
         {
-          "tag": "circle",
+          "tag": "path",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "cx": 80,
-            "cy": 50,
-            "r": 40
+            "d": "M 55 50 L 55 10 A 40 40 0 0 1 55 90 Z",
+            "fill": "#e8a34e",
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "path",
           "attrs": {
-            "fill": "#888",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "d": "M80 50 L80 10 A40 40 0 0 1 80 90 Z"
+            "d": "M 55 50 L 55 90 A 40 40 0 0 1 15 50 Z",
+            "fill": "#80b77d",
+            "stroke": "currentColor"
           }
         },
         {
-          "tag": "line",
+          "tag": "path",
           "attrs": {
-            "fill": "none",
-            "stroke": "currentColor",
-            "stroke-width": 2,
-            "x1": 40,
-            "y1": 50,
-            "x2": 80,
-            "y2": 50
+            "d": "M 55 50 L 15 50 A 40 40 0 0 1 55 10 Z",
+            "fill": "#90b5e7",
+            "stroke": "currentColor"
           }
         },
         {
           "tag": "text",
           "attrs": {
-            "x": 101,
-            "y": 54,
-            "font-size": 11,
+            "x": 75,
+            "y": 53,
+            "font-size": 10,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
@@ -57,8 +49,8 @@
         {
           "tag": "text",
           "attrs": {
-            "x": 60,
-            "y": 34,
+            "x": 35,
+            "y": 69,
             "font-size": 10,
             "text-anchor": "middle",
             "fill": "currentColor"
@@ -68,25 +60,87 @@
         {
           "tag": "text",
           "attrs": {
-            "x": 60,
-            "y": 73,
+            "x": 35,
+            "y": 35,
             "font-size": 10,
             "text-anchor": "middle",
             "fill": "currentColor"
           },
           "text": "25%"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 125,
+            "y": 27,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Mango"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 125,
+            "y": 49,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Apple"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 125,
+            "y": 71,
+            "font-size": 10,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Orange"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 99,
+            "y": 19,
+            "width": 8,
+            "height": 8,
+            "fill": "#e8a34e",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 99,
+            "y": 41,
+            "width": 8,
+            "height": 8,
+            "fill": "#80b77d",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 99,
+            "y": 63,
+            "width": 8,
+            "height": 8,
+            "fill": "#90b5e7",
+            "stroke": "currentColor"
+          }
         }
       ]
     }
   ],
   "formulas": [
     {
-      "expression": "Sector angle = fraction × 360°",
-      "description": "Pie chart."
-    },
-    {
-      "expression": "Category count = fraction × total",
-      "description": "Read category frequency."
+      "expression": "Category count = percentage ÷ 100 × total",
+      "description": "Use the stated total."
     }
   ],
   "examples": [
@@ -98,28 +152,28 @@
       "answer": "20 pupils"
     },
     {
-      "question": "A line graph rises from 15 to 27 units.",
+      "question": "Using the favourite fruits chart, which fruit is most popular?",
       "steps": [
-        "27 − 15."
+        "Mango has the largest sector, 50%."
       ],
-      "answer": "12 units"
+      "answer": "mango"
+    },
+    {
+      "question": "How many pupils chose apple and orange altogether?",
+      "steps": [
+        "(25 + 25)/100 × 40 = 20 pupils."
+      ],
+      "answer": "20"
+    },
+    {
+      "question": "A pie chart shows transport: bus 40%, car 35%, walking the remainder. Walking percentage (number only)?",
+      "steps": [
+        "100 − 40 − 35 = 25%."
+      ],
+      "answer": "25"
     }
   ],
   "exercises": [
-    {
-      "id": "q1",
-      "type": "numeric",
-      "question": "Sector for 50% of a circle, in degrees?",
-      "answer": 180,
-      "solution": "360 × 0.5."
-    },
-    {
-      "id": "q2",
-      "type": "numeric",
-      "question": "Sector for 25%, in degrees?",
-      "answer": 90,
-      "solution": "360 ÷ 4."
-    },
     {
       "id": "q3",
       "type": "numeric",
@@ -128,28 +182,63 @@
       "solution": "120 × 0.3."
     },
     {
+      "id": "q1",
+      "type": "text",
+      "question": "Using the favourite fruits chart, which fruit is most popular?",
+      "answer": "mango",
+      "solution": "Mango has the largest sector, 50%."
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "question": "How many of the 40 pupils chose mango?",
+      "answer": 20,
+      "solution": "50/100 × 40 = 20 pupils."
+    },
+    {
       "id": "q4",
       "type": "numeric",
-      "question": "A 72° sector represents what percent? Number only.",
+      "question": "How many pupils chose apple and orange altogether?",
       "answer": 20,
-      "solution": "72 ÷ 360 × 100."
+      "solution": "(25 + 25)/100 × 40 = 20 pupils."
     },
     {
       "id": "q5",
       "type": "numeric",
-      "question": "Sales rise from 45 to 68. Increase?",
-      "answer": 23,
-      "solution": "68 − 45."
+      "question": "How many more pupils chose mango than apple?",
+      "answer": 10,
+      "solution": "20 − 10 = 10 pupils."
     },
     {
       "id": "q6",
       "type": "numeric",
-      "question": "Values Mon 12, Tue 20, Wed 16. Average?",
-      "answer": 16,
-      "solution": "48 ÷ 3."
+      "question": "A pie chart shows transport: bus 40%, car 35%, walking the remainder. Walking percentage (number only)?",
+      "answer": 25,
+      "solution": "100 − 40 − 35 = 25%."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A survey of 200 pupils shows 35% prefer reading. How many?",
+      "answer": 70,
+      "solution": "35/100 × 200 = 70 pupils."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A pie chart of 120 books shows 1/3 are fiction. How many fiction books?",
+      "answer": 40,
+      "solution": "120 ÷ 3 = 40 books."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A pie chart shows 60% of 80 pupils chose football, 25% chose badminton. How many chose neither?",
+      "answer": 12,
+      "solution": "100 − 60 − 25 = 15%; 15/100 × 80 = 12."
     }
   ],
-  "summary": "Line graphs show ordered observations, often changes over time. Pie charts divide a whole into sectors proportional to the categories. A full circle represents 100% or 360°. Always read labels, scales and units.",
+  "summary": "A pie chart represents a whole divided into sectors. The entire circle represents 100%. Larger sectors represent larger quantities. Read the title, legend and labels before interpreting the chart. To find a category count, multiply its fraction or percentage by the total. Compare categories by subtracting their counts or percentages. Find a missing percentage by subtracting the known percentages from 100%.",
   "relatedTopics": [
     "primary-5-statistics",
     "secondary-2-probability-complements"
