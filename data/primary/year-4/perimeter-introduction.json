@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Learn introduction to perimeter through explanations and practice.",
-  "definition": "Perimeter is the total distance around the boundary of a closed flat shape. For a polygon, add the lengths of all sides using the same unit.",
+  "definition": "Perimeter is the total distance around the boundary of a closed flat shape. For a polygon, add the lengths of all sides using the same unit. The same method applies to polygons with three through eight sides, including irregular polygons. If all sides are equal, multiply the number of sides by the common side length. Otherwise add each side separately.",
   "visuals": [
     {
       "label": "Rectangle",
@@ -99,6 +99,20 @@
         "Four equal sides: 4 × 4 = 16."
       ],
       "answer": "16 cm"
+    },
+    {
+      "question": "A pentagon has sides 3, 4, 5, 4 and 6 cm. Perimeter in cm?",
+      "steps": [
+        "3 + 4 + 5 + 4 + 6 = 22 cm."
+      ],
+      "answer": "22"
+    },
+    {
+      "question": "A regular hexagon has sides of 7 cm. Perimeter in cm?",
+      "steps": [
+        "6 × 7 = 42 cm."
+      ],
+      "answer": "42"
     }
   ],
   "exercises": [
@@ -136,9 +150,44 @@
       "question": "A rectangle has sides 8 cm and 4 cm. Perimeter in cm?",
       "answer": 24,
       "solution": "2 × (8 + 4) = 24."
+    },
+    {
+      "id": "q6",
+      "type": "numeric",
+      "question": "A pentagon has sides 3, 4, 5, 4 and 6 cm. Perimeter in cm?",
+      "answer": 22,
+      "solution": "3 + 4 + 5 + 4 + 6 = 22 cm."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A regular hexagon has sides of 7 cm. Perimeter in cm?",
+      "answer": 42,
+      "solution": "6 × 7 = 42 cm."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A regular heptagon has sides of 4 cm. Perimeter in cm?",
+      "answer": 28,
+      "solution": "7 × 4 = 28 cm."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "An octagon has sides 2, 3, 4, 3, 2, 3, 4 and 3 cm. Perimeter in cm?",
+      "answer": 24,
+      "solution": "2 + 3 + 4 + 3 + 2 + 3 + 4 + 3 = 24 cm."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A garden has eight equal sides of 9 m. How much fencing in metres is needed to surround it?",
+      "answer": 72,
+      "solution": "8 × 9 = 72 m."
     }
   ],
-  "summary": "Perimeter is the total distance around the boundary of a closed flat shape. For a polygon, add the lengths of all sides using the same unit.",
+  "summary": "Perimeter is the total distance around the boundary of a closed flat shape. For a polygon, add the lengths of all sides using the same unit. The same method applies to polygons with three through eight sides, including irregular polygons. If all sides are equal, multiply the number of sides by the common side length. Otherwise add each side separately.",
   "relatedTopics": [
     "primary-2-symmetry",
     "primary-2-data-handling"
