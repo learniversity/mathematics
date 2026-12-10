@@ -4,8 +4,290 @@
   "level": "primary-5",
   "category": "Geometry",
   "introduction": "Explore regular polygons, diagonals and symmetry using everyday examples.",
-  "definition": "A regular polygon has equal sides and equal interior angles. A diagonal joins non-adjacent vertices. Identify regular polygons up to eight sides, their corners and lines of symmetry; use a protractor to measure angles.",
-  "visuals": [],
+  "definition": "A regular polygon has equal sides and equal interior angles. A diagonal joins non-adjacent vertices. Identify regular polygons up to eight sides, their corners and lines of symmetry; use a protractor to measure angles. The interior angle is the angle inside a polygon at a vertex. To measure it, put the centre mark of a protractor on the vertex, align its zero line with one side and read the scale starting at that zero where the other side crosses. All interior angles of a regular polygon are equal. A diagonal is not a side or necessarily a symmetry axis. Regular polygons from three to eight sides have the same number of vertices, sides and symmetry axes; their total diagonals are respectively 0, 2, 5, 9, 14 and 20. Count each diagonal only once.",
+  "visuals": [
+    {
+      "label": "Equilateral triangle",
+      "description": "3 equal sides; 3 symmetry axes. Interior angle 60°.",
+      "alt": "Equilateral triangle with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 112.91,68 47.09,68",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 89.2148 26.96 Q 80 30 70.7852 26.96",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "60°"
+        }
+      ]
+    },
+    {
+      "label": "Square",
+      "description": "4 equal sides; 4 symmetry axes. Interior angle 90°.",
+      "alt": "Square with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 118,49 80,87 42,49",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 90.64 21.64 Q 80 30 69.36 21.64",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "90°"
+        }
+      ]
+    },
+    {
+      "label": "Regular pentagon",
+      "description": "5 equal sides; 5 symmetry axes. Interior angle 108°.",
+      "alt": "Regular pentagon with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 116.14,37.26 102.34,79.74 57.66,79.74 43.86,37.26",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 90.1192 18.352800000000002 Q 80 30 69.8808 18.352800000000002",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "108°"
+        }
+      ]
+    },
+    {
+      "label": "Regular hexagon",
+      "description": "6 equal sides; 6 symmetry axes. Interior angle 120°.",
+      "alt": "Regular hexagon with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 112.91,30 112.91,68 80,87 47.09,68 47.09,30",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 89.2148 16.32 Q 80 30 70.7852 16.32",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "120°"
+        }
+      ]
+    },
+    {
+      "label": "Regular heptagon",
+      "description": "7 equal sides; 7 symmetry axes. Interior angle approximately 128.6°.",
+      "alt": "Regular heptagon with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 109.71,25.31 117.05,57.46 96.49,83.24 63.51,83.24 42.95,57.46 50.29,25.31",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 88.3188 15.0068 Q 80 30 71.6812 15.0068",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "≈128.6°"
+        }
+      ]
+    },
+    {
+      "label": "Regular octagon",
+      "description": "8 equal sides; 8 symmetry axes. Interior angle 135°.",
+      "alt": "Regular octagon with one interior angle marked.",
+      "elements": [
+        {
+          "tag": "polygon",
+          "attrs": {
+            "points": "80,11 106.87,22.13 118,49 106.87,75.87 80,87 53.13,75.87 42,49 53.13,22.13",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M 87.5236 14.1164 Q 80 30 72.4764 14.1164",
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 1.4
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 46,
+            "text-anchor": "middle",
+            "font-size": 11,
+            "fill": "currentColor"
+          },
+          "text": "135°"
+        }
+      ]
+    },
+    {
+      "label": "Diagonals and symmetry",
+      "description": "A square has two diagonals. Its horizontal and vertical midpoint lines are also symmetry axes.",
+      "alt": "Square with two diagonal lines and dashed horizontal and vertical symmetry lines.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 15,
+            "width": 70,
+            "height": 70,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 45,
+            "y1": 15,
+            "x2": 115,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-width": 1.3
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 115,
+            "y1": 15,
+            "x2": 45,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-width": 1.3
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 80,
+            "y1": 15,
+            "x2": 80,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-width": 1.3,
+            "stroke-dasharray": "4 3"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 45,
+            "y1": 50,
+            "x2": 115,
+            "y2": 50,
+            "stroke": "currentColor",
+            "stroke-width": 1.3,
+            "stroke-dasharray": "4 3"
+          }
+        }
+      ]
+    }
+  ],
   "formulas": [],
   "examples": [
     {
@@ -14,6 +296,34 @@
         "Six sides form a hexagon."
       ],
       "answer": "regular hexagon"
+    },
+    {
+      "question": "How many diagonals does a regular pentagon have?",
+      "steps": [
+        "Join every pair of non-adjacent vertices once: five diagonals."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "Which part of a protractor must be placed on the vertex: centre or outer edge?",
+      "steps": [
+        "Place the centre mark exactly on the vertex."
+      ],
+      "answer": "centre"
+    },
+    {
+      "question": "On a drawn equilateral triangle, measure an interior angle using a protractor. Expected reading in degrees?",
+      "steps": [
+        "Align the zero line with one side and read the other side at 60°."
+      ],
+      "answer": "60"
+    },
+    {
+      "question": "Measure an interior angle of a regular heptagon to the nearest degree. Expected reading?",
+      "steps": [
+        "The angle is approximately 128.6°, which rounds to 129°."
+      ],
+      "answer": "129"
     }
   ],
   "exercises": [
@@ -22,44 +332,107 @@
       "type": "numeric",
       "question": "Number of sides of an octagon?",
       "answer": 8,
-      "solution": "Answer: 8"
+      "solution": "An octagon has eight sides."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Number of vertices of a regular pentagon?",
       "answer": 5,
-      "solution": "Answer: 5"
+      "solution": "A pentagon has five vertices."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Lines of symmetry of a square?",
       "answer": 4,
-      "solution": "Answer: 4"
+      "solution": "A square has two diagonal and two midpoint symmetry axes."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "Diagonals of a square?",
       "answer": 2,
-      "solution": "Answer: 2"
+      "solution": "The two pairs of opposite vertices give two diagonals."
     },
     {
       "id": "q5",
       "type": "text",
       "question": "Name a regular polygon with 3 sides.",
       "answer": "equilateral triangle",
-      "solution": "Answer: equilateral triangle"
+      "solution": "Three equal sides and three equal angles form an equilateral triangle."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "Number of lines of symmetry of a regular hexagon?",
       "answer": 6,
-      "solution": "Answer: 6"
+      "solution": "A regular hexagon has six symmetry axes."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "How many symmetry axes does a regular heptagon have?",
+      "answer": 7,
+      "solution": "A regular seven-sided polygon has seven symmetry axes."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "How many diagonals does a regular pentagon have?",
+      "answer": 5,
+      "solution": "Join every pair of non-adjacent vertices once: five diagonals."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "How many diagonals does a regular octagon have?",
+      "answer": 20,
+      "solution": "Each of 8 vertices joins 5 non-adjacent vertices; each diagonal is counted twice, so 8 × 5 ÷ 2 = 20."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which part of a protractor must be placed on the vertex: centre or outer edge?",
+      "answer": "centre",
+      "solution": "Place the centre mark exactly on the vertex."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "On a drawn equilateral triangle, measure an interior angle using a protractor. Expected reading in degrees?",
+      "answer": 60,
+      "solution": "Align the zero line with one side and read the other side at 60°."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "Measure an interior angle of a regular pentagon on a drawing. Expected reading in degrees?",
+      "answer": 108,
+      "solution": "A correctly drawn regular pentagon has equal interior angles of 108°."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "Measure an interior angle of a regular hexagon. Expected reading in degrees?",
+      "answer": 120,
+      "solution": "The interior angle measures 120°."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "Measure an interior angle of a regular heptagon to the nearest degree. Expected reading?",
+      "answer": 129,
+      "solution": "The angle is approximately 128.6°, which rounds to 129°."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "Measure an interior angle of a regular octagon. Expected reading in degrees?",
+      "answer": 135,
+      "solution": "The interior angle measures 135°."
     }
   ],
-  "summary": "A regular polygon has equal sides and equal interior angles. A diagonal joins non-adjacent vertices. Identify regular polygons up to eight sides, their corners and lines of symmetry; use a protractor to measure angles.",
+  "summary": "A regular polygon has equal sides and equal interior angles. A diagonal joins non-adjacent vertices. Identify regular polygons up to eight sides, their corners and lines of symmetry; use a protractor to measure angles. The interior angle is the angle inside a polygon at a vertex. To measure it, put the centre mark of a protractor on the vertex, align its zero line with one side and read the scale starting at that zero where the other side crosses. All interior angles of a regular polygon are equal. A diagonal is not a side or necessarily a symmetry axis. Regular polygons from three to eight sides have the same number of vertices, sides and symmetry axes; their total diagonals are respectively 0, 2, 5, 9, 14 and 20. Count each diagonal only once.",
   "relatedTopics": []
 }
