@@ -4,9 +4,418 @@
   "level": "primary-6",
   "category": "Geometry",
   "introduction": "Explore scaled distances on a coordinate grid using everyday examples.",
-  "definition": "A first-quadrant coordinate grid can represent real distances using a scale. Find the horizontal and vertical coordinate differences separately, then multiply by the distance represented by one grid unit.",
-  "visuals": [],
-  "formulas": [],
+  "definition": "A first-quadrant coordinate grid can represent real distances using a scale. Find the horizontal and vertical coordinate differences separately, then multiply by the distance represented by one grid unit. Use the scale stated on the grid: it may be written as 1 cm represents 1 km, a ratio such as 1:100,000 (in the same units), or a graduated scale bar. A difference of zero means no distance in that direction. Count intervals, not grid lines, and convert to the requested unit. Horizontal and vertical distances are separate, not the diagonal distance.",
+  "visuals": [
+    {
+      "label": "Scaled coordinate grid",
+      "description": "A (2,1) and B (6,4). At 2 km per unit, horizontal distance is 8 km and vertical distance is 6 km.",
+      "alt": "First-quadrant grid with horizontal and vertical dashed segments linking A and B.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 10,
+            "x2": 25,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 25,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 40,
+            "y1": 10,
+            "x2": 40,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 40,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 55,
+            "y1": 10,
+            "x2": 55,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 55,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 70,
+            "y1": 10,
+            "x2": 70,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 70,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 85,
+            "y1": 10,
+            "x2": 85,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 85,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 100,
+            "y1": 10,
+            "x2": 100,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 100,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 115,
+            "y1": 10,
+            "x2": 115,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 115,
+            "y": 96,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "6"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 85,
+            "x2": 115,
+            "y2": 85,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 88,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "0"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 70,
+            "x2": 115,
+            "y2": 70,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 73,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "1"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 55,
+            "x2": 115,
+            "y2": 55,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 58,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "2"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 40,
+            "x2": 115,
+            "y2": 40,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 43,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 25,
+            "x2": 115,
+            "y2": 25,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 28,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 10,
+            "x2": 115,
+            "y2": 10,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.25
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 16,
+            "y": 13,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "5"
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 85,
+            "x2": 115,
+            "y2": 85,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 25,
+            "y1": 85,
+            "x2": 25,
+            "y2": 10,
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 55,
+            "y1": 70,
+            "x2": 115,
+            "y2": 70,
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 115,
+            "y1": 70,
+            "x2": 115,
+            "y2": 25,
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "stroke-dasharray": "3 2"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 55,
+            "cy": 70,
+            "r": 3,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 115,
+            "cy": 25,
+            "r": 3,
+            "fill": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 55,
+            "y": 62,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "A"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 128,
+            "y": 25,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "B"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 85,
+            "y": 65,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "4 units"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 136,
+            "y": 48,
+            "font-size": 9,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "3 units"
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "expression": "Horizontal distance = |x₂ − x₁| × distance per grid unit",
+      "description": "Use the horizontal coordinate difference."
+    },
+    {
+      "expression": "Vertical distance = |y₂ − y₁| × distance per grid unit",
+      "description": "Use the vertical coordinate difference."
+    }
+  ],
   "examples": [
     {
       "question": "A=(2,1), B=(6,4), each unit represents 2 km.",
@@ -14,6 +423,27 @@
         "Horizontal=4×2; vertical=3×2."
       ],
       "answer": "8 km horizontal, 6 km vertical"
+    },
+    {
+      "question": "A=(6,4), B=(2,1). Each grid unit represents 2 km. Horizontal distance in km?",
+      "steps": [
+        "(6 − 2) × 2 = 8 km."
+      ],
+      "answer": "8"
+    },
+    {
+      "question": "A school is at (1,2) and a clinic at (5,5). Each grid interval is 1 cm on a map at scale 1:100,000. Horizontal distance in km?",
+      "steps": [
+        "Each interval is 100,000 cm = 1 km. (5 − 1) × 1 = 4 km."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "On a grid, a scale bar shows two intervals represent 5 km. A=(1,1), B=(5,3). Horizontal distance in km?",
+      "steps": [
+        "5 ÷ 2 = 2.5 km per interval; 4 × 2.5 = 10 km."
+      ],
+      "answer": "10"
     }
   ],
   "exercises": [
@@ -22,44 +452,93 @@
       "type": "numeric",
       "question": "A=(1,2), B=(5,2), 1 unit=3 km. Horizontal km?",
       "answer": 12,
-      "solution": "Answer: 12"
+      "solution": "(5 − 1) × 3 = 12 km."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "A=(4,1), B=(4,6), 1 unit=2 km. Vertical km?",
       "answer": 10,
-      "solution": "Answer: 10"
+      "solution": "(6 − 1) × 2 = 10 km."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "A=(2,3), B=(7,5), 1 unit=4 km. Horizontal km?",
       "answer": 20,
-      "solution": "Answer: 20"
+      "solution": "(7 − 2) × 4 = 20 km."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "A=(2,3), B=(7,5), 1 unit=4 km. Vertical km?",
       "answer": 8,
-      "solution": "Answer: 8"
+      "solution": "(5 − 3) × 4 = 8 km."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Map distance 3 cm, 1 cm=5 km. Actual km?",
       "answer": 15,
-      "solution": "Answer: 15"
+      "solution": "3 × 5 = 15 km."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "Actual 24 km, 1 cm=6 km. Map cm?",
       "answer": 4,
-      "solution": "Answer: 4"
+      "solution": "24 ÷ 6 = 4 cm."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A=(6,4), B=(2,1). Each grid unit represents 2 km. Horizontal distance in km?",
+      "answer": 8,
+      "solution": "(6 − 2) × 2 = 8 km."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A=(6,4), B=(2,1). Each grid unit represents 2 km. Vertical distance in km?",
+      "answer": 6,
+      "solution": "(4 − 1) × 2 = 6 km."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A=(3,2), B=(3,7). Each unit represents 500 m. Horizontal distance in m?",
+      "answer": 0,
+      "solution": "(3 − 3) × 500 = 0 m."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A school is at (1,2) and a clinic at (5,5). Each grid interval is 1 cm on a map at scale 1:100,000. Horizontal distance in km?",
+      "answer": 4,
+      "solution": "Each interval is 100,000 cm = 1 km. (5 − 1) × 1 = 4 km."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "Using that map, vertical distance from the school (1,2) to clinic (5,5) in km?",
+      "answer": 3,
+      "solution": "(5 − 2) × 1 = 3 km."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "On a grid, a scale bar shows two intervals represent 5 km. A=(1,1), B=(5,3). Horizontal distance in km?",
+      "answer": 10,
+      "solution": "5 ÷ 2 = 2.5 km per interval; 4 × 2.5 = 10 km."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "For the same scale of two intervals per 5 km, find vertical distance between (1,1) and (5,3) in km.",
+      "answer": 5,
+      "solution": "2 × 2.5 = 5 km."
     }
   ],
-  "summary": "A first-quadrant coordinate grid can represent real distances using a scale. Find the horizontal and vertical coordinate differences separately, then multiply by the distance represented by one grid unit.",
+  "summary": "A first-quadrant coordinate grid can represent real distances using a scale. Find the horizontal and vertical coordinate differences separately, then multiply by the distance represented by one grid unit. Use the scale stated on the grid: it may be written as 1 cm represents 1 km, a ratio such as 1:100,000 (in the same units), or a graduated scale bar. A difference of zero means no distance in that direction. Count intervals, not grid lines, and convert to the requested unit. Horizontal and vertical distances are separate, not the diagonal distance.",
   "relatedTopics": []
 }
