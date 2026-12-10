@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Measurement",
   "introduction": "Explore days, weeks, years and longer time units using everyday examples.",
-  "definition": "A day has 24 hours, a week has seven days and a year has twelve months. A decade contains 10 years, a century 100 and a millennium 1,000. Months differ in length; do not assume each is four weeks.",
+  "definition": "A day has 24 hours, a week has seven days and a year has twelve months. A decade contains 10 years, a century 100 and a millennium 1,000. Months differ in length; do not assume each is four weeks. Convert both ways: multiply when changing a larger unit into smaller units; divide and use the remainder when changing smaller units into larger units. For addition, subtraction, multiplication or division, convert mixed units to the smaller unit first, calculate, then regroup. Use 24 hours per day, 7 days per week, 12 months per year, 10 years per decade and 100 years per century. For calendar months do not convert months to days using a fixed factor.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,83 @@
         "3 × 10 + 5."
       ],
       "answer": "35"
+    },
+    {
+      "question": "Convert 50 hours to days and hours.",
+      "steps": [
+        "50 ÷ 24 = 2 remainder 2."
+      ],
+      "answer": "2 d 2 h"
+    },
+    {
+      "question": "Convert 135 years to centuries, decades and years.",
+      "steps": [
+        "135 = 100 + 30 + 5."
+      ],
+      "answer": "1 century 3 decades 5 years"
+    },
+    {
+      "question": "2 days 18 hours + 1 day 9 hours + 7 hours. Total hours?",
+      "steps": [
+        "66 + 33 + 7 = 106 hours."
+      ],
+      "answer": "106"
+    },
+    {
+      "question": "6 weeks − 1 week 3 days − 5 days. Remaining days?",
+      "steps": [
+        "42 − 10 − 5 = 27 days."
+      ],
+      "answer": "27"
+    },
+    {
+      "question": "5 years − 1 year 8 months − 7 months. Remaining months?",
+      "steps": [
+        "60 − 20 − 7 = 33 months."
+      ],
+      "answer": "33"
+    },
+    {
+      "question": "3 centuries − 2 decades 5 years − 1 century. Remaining years?",
+      "steps": [
+        "300 − 25 − 100 = 175 years."
+      ],
+      "answer": "175"
+    },
+    {
+      "question": "1 day 6 hours × 12. Total hours?",
+      "steps": [
+        "30 × 12 = 360 hours."
+      ],
+      "answer": "360"
+    },
+    {
+      "question": "12 weeks ÷ 14. Days per share?",
+      "steps": [
+        "84 ÷ 14 = 6 days."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "5 years ÷ 12. Months per share?",
+      "steps": [
+        "60 ÷ 12 = 5 months."
+      ],
+      "answer": "5"
+    },
+    {
+      "question": "9 decades ÷ 15. Years per share?",
+      "steps": [
+        "90 ÷ 15 = 6 years."
+      ],
+      "answer": "6"
+    },
+    {
+      "question": "3 centuries ÷ 25. Years per share?",
+      "steps": [
+        "300 ÷ 25 = 12 years."
+      ],
+      "answer": "12"
     }
   ],
   "exercises": [
@@ -22,44 +99,205 @@
       "type": "numeric",
       "question": "3 days in hours?",
       "answer": 72,
-      "solution": "Answer: 72"
+      "solution": "3 × 24 = 72 hours."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "4 weeks in days?",
       "answer": 28,
-      "solution": "Answer: 28"
+      "solution": "4 × 7 = 28 days."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "2 years in months?",
       "answer": 24,
-      "solution": "Answer: 24"
+      "solution": "2 × 12 = 24 months."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "5 decades in years?",
       "answer": 50,
-      "solution": "Answer: 50"
+      "solution": "5 × 10 = 50 years."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "3 centuries in years?",
       "answer": 300,
-      "solution": "Answer: 300"
+      "solution": "3 × 100 = 300 years."
     },
     {
       "id": "q6",
       "type": "numeric",
       "question": "1 millennium in centuries?",
       "answer": 10,
-      "solution": "Answer: 10"
+      "solution": "1,000 ÷ 100 = 10 centuries."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Convert 50 hours to days and hours.",
+      "answer": "2 d 2 h",
+      "solution": "50 ÷ 24 = 2 remainder 2."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Convert 23 days to weeks and days.",
+      "answer": "3 wk 2 d",
+      "solution": "23 ÷ 7 = 3 remainder 2."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Convert 29 months to years and months.",
+      "answer": "2 yr 5 mo",
+      "solution": "29 ÷ 12 = 2 remainder 5."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Convert 135 years to centuries, decades and years.",
+      "answer": "1 century 3 decades 5 years",
+      "solution": "135 = 100 + 30 + 5."
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "question": "2 days 18 hours + 1 day 9 hours + 7 hours. Total hours?",
+      "answer": 106,
+      "solution": "66 + 33 + 7 = 106 hours."
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "question": "5 days 4 hours − 1 day 9 hours − 10 hours. Remaining hours?",
+      "answer": 81,
+      "solution": "124 − 33 − 10 = 81 hours."
+    },
+    {
+      "id": "q13",
+      "type": "numeric",
+      "question": "2 weeks 5 days + 1 week 4 days + 3 days. Total days?",
+      "answer": 33,
+      "solution": "19 + 11 + 3 = 33 days."
+    },
+    {
+      "id": "q14",
+      "type": "numeric",
+      "question": "6 weeks − 1 week 3 days − 5 days. Remaining days?",
+      "answer": 27,
+      "solution": "42 − 10 − 5 = 27 days."
+    },
+    {
+      "id": "q15",
+      "type": "numeric",
+      "question": "2 years 8 months + 1 year 7 months + 5 months. Total months?",
+      "answer": 56,
+      "solution": "32 + 19 + 5 = 56 months."
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "question": "5 years − 1 year 8 months − 7 months. Remaining months?",
+      "answer": 33,
+      "solution": "60 − 20 − 7 = 33 months."
+    },
+    {
+      "id": "q17",
+      "type": "numeric",
+      "question": "1 century 2 decades + 3 decades 5 years + 8 years. Total years?",
+      "answer": 163,
+      "solution": "120 + 35 + 8 = 163 years."
+    },
+    {
+      "id": "q18",
+      "type": "numeric",
+      "question": "3 centuries − 2 decades 5 years − 1 century. Remaining years?",
+      "answer": 175,
+      "solution": "300 − 25 − 100 = 175 years."
+    },
+    {
+      "id": "q19",
+      "type": "numeric",
+      "question": "1 day 6 hours × 12. Total hours?",
+      "answer": 360,
+      "solution": "30 × 12 = 360 hours."
+    },
+    {
+      "id": "q20",
+      "type": "numeric",
+      "question": "6 days ÷ 8. Hours per share?",
+      "answer": 18,
+      "solution": "6 × 24 ÷ 8 = 18 hours."
+    },
+    {
+      "id": "q21",
+      "type": "numeric",
+      "question": "1 week 2 days × 12. Total days?",
+      "answer": 108,
+      "solution": "9 × 12 = 108 days."
+    },
+    {
+      "id": "q22",
+      "type": "numeric",
+      "question": "12 weeks ÷ 14. Days per share?",
+      "answer": 6,
+      "solution": "84 ÷ 14 = 6 days."
+    },
+    {
+      "id": "q23",
+      "type": "numeric",
+      "question": "1 year 3 months × 8. Total months?",
+      "answer": 120,
+      "solution": "15 × 8 = 120 months."
+    },
+    {
+      "id": "q24",
+      "type": "numeric",
+      "question": "5 years ÷ 12. Months per share?",
+      "answer": 5,
+      "solution": "60 ÷ 12 = 5 months."
+    },
+    {
+      "id": "q25",
+      "type": "numeric",
+      "question": "2 decades 5 years × 4. Total years?",
+      "answer": 100,
+      "solution": "25 × 4 = 100 years."
+    },
+    {
+      "id": "q26",
+      "type": "numeric",
+      "question": "9 decades ÷ 15. Years per share?",
+      "answer": 6,
+      "solution": "90 ÷ 15 = 6 years."
+    },
+    {
+      "id": "q27",
+      "type": "numeric",
+      "question": "1 century 20 years × 12. Total years?",
+      "answer": 1440,
+      "solution": "120 × 12 = 1,440 years."
+    },
+    {
+      "id": "q28",
+      "type": "numeric",
+      "question": "3 centuries ÷ 25. Years per share?",
+      "answer": 12,
+      "solution": "300 ÷ 25 = 12 years."
+    },
+    {
+      "id": "q29",
+      "type": "numeric",
+      "question": "A training course lasts 2 weeks 3 days. Three consecutive courses take how many days?",
+      "answer": 51,
+      "solution": "(2 × 7 + 3) × 3 = 51 days."
     }
   ],
-  "summary": "A day has 24 hours, a week has seven days and a year has twelve months. A decade contains 10 years, a century 100 and a millennium 1,000. Months differ in length; do not assume each is four weeks.",
+  "summary": "A day has 24 hours, a week has seven days and a year has twelve months. A decade contains 10 years, a century 100 and a millennium 1,000. Months differ in length; do not assume each is four weeks. Convert mixed units before calculating, then regroup the result.",
   "relatedTopics": []
 }
