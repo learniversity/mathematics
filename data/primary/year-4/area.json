@@ -4,7 +4,7 @@
   "level": "primary-4",
   "category": "Geometry",
   "introduction": "Build Primary 4 mathematical understanding through area of triangles and composite shapes.",
-  "definition": "A triangle has half the area of a parallelogram with the same base and perpendicular height. A composite shape can be split into non-overlapping familiar shapes or obtained by subtracting a cut-out from a larger shape.",
+  "definition": "A triangle has half the area of a parallelogram with the same base and perpendicular height. A composite shape can be split into non-overlapping familiar shapes or obtained by subtracting a cut-out from a larger shape. Count complete unit squares and combine half squares on a grid. A right triangle is half of a rectangle with the same base and perpendicular height. For an isosceles or equilateral triangle, draw the perpendicular height from the top vertex to the base; the same formula applies. The sloping side is not the perpendicular height.",
   "visuals": [
     {
       "label": "Triangle",
@@ -135,6 +135,20 @@
         "48 − 6."
       ],
       "answer": "42 cm²"
+    },
+    {
+      "question": "A right triangle covers exactly half of a 6 by 4 unit-square rectangle. Area in square units?",
+      "steps": [
+        "6 × 4 ÷ 2 = 12 square units."
+      ],
+      "answer": "12"
+    },
+    {
+      "question": "An isosceles triangle has base 10 cm and perpendicular height 12 cm. Area in cm²?",
+      "steps": [
+        "10 × 12 ÷ 2 = 60 cm²."
+      ],
+      "answer": "60"
     }
   ],
   "exercises": [
@@ -179,9 +193,37 @@
       "question": "Square side 12 cm with 4 × 3 cm cut-out. Area cm²?",
       "answer": 132,
       "solution": "144 − 12."
+    },
+    {
+      "id": "q7",
+      "type": "numeric",
+      "question": "A right triangle covers exactly half of a 6 by 4 unit-square rectangle. Area in square units?",
+      "answer": 12,
+      "solution": "6 × 4 ÷ 2 = 12 square units."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "An isosceles triangle has base 10 cm and perpendicular height 12 cm. Area in cm²?",
+      "answer": 60,
+      "solution": "10 × 12 ÷ 2 = 60 cm²."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "An equilateral triangle has base 8 cm and measured perpendicular height approximately 6.9 cm. Approximate area in cm²?",
+      "answer": 27.6,
+      "solution": "8 × 6.9 ÷ 2 = 27.6 cm²."
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "question": "A grid drawing of a triangle covers 9 full squares and 6 half squares. Area in square units?",
+      "answer": 12,
+      "solution": "9 + 6 ÷ 2 = 12 square units."
     }
   ],
-  "summary": "A triangle has half the area of a parallelogram with the same base and perpendicular height. A composite shape can be split into non-overlapping familiar shapes or obtained by subtracting a cut-out from a larger shape.",
+  "summary": "A triangle has half the area of a parallelogram with the same base and perpendicular height. A composite shape can be split into non-overlapping familiar shapes or obtained by subtracting a cut-out from a larger shape. Count complete unit squares and combine half squares on a grid. A right triangle is half of a rectangle with the same base and perpendicular height. For an isosceles or equilateral triangle, draw the perpendicular height from the top vertex to the base; the same formula applies. The sloping side is not the perpendicular height.",
   "relatedTopics": [
     "primary-4-quadrilaterals",
     "primary-4-perimeter"
