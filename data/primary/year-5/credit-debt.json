@@ -4,7 +4,7 @@
   "level": "primary-5",
   "category": "Measurement",
   "introduction": "Explore credit and debt management using everyday examples.",
-  "definition": "Credit permits payment later and creates an obligation to repay. Debt is money owed. Compare the total instalments and any fees with the cash price, and plan repayments within a budget.",
+  "definition": "Credit permits payment later and creates an obligation to repay. Debt is money owed. Compare the total instalments and any fees with the cash price, and plan repayments within a budget. Credit cards use borrowed funds rather than drawing directly from savings. Interest is a charge for borrowing; credit purchases may cost more than cash purchases, depending on interest and fees.",
   "visuals": [],
   "formulas": [],
   "examples": [
@@ -14,6 +14,20 @@
         "6 × 55 = 330; extra cost 330 − 300."
       ],
       "answer": "RM30 extra"
+    },
+    {
+      "question": "Why does paying with a credit card create debt? Choose: borrowed money or own savings.",
+      "steps": [
+        "The card issuer pays on the buyer's behalf, and the buyer must repay the amount."
+      ],
+      "answer": "borrowed money"
+    },
+    {
+      "question": "A bicycle costs RM420 in cash or RM50 upfront plus 8 instalments of RM50. Extra cost of credit in RM?",
+      "steps": [
+        "RM50 + 8 × RM50 = RM450; RM450 − RM420 = RM30."
+      ],
+      "answer": "30"
     }
   ],
   "exercises": [
@@ -22,44 +36,65 @@
       "type": "numeric",
       "question": "8 payments of RM40. Total RM?",
       "answer": 320,
-      "solution": "Answer: 320"
+      "solution": "8 × RM40 = RM320."
     },
     {
       "id": "q2",
       "type": "numeric",
       "question": "Cash RM200, credit total RM230. Extra RM?",
       "answer": 30,
-      "solution": "Answer: 30"
+      "solution": "RM230 − RM200 = RM30."
     },
     {
       "id": "q3",
       "type": "numeric",
       "question": "Debt RM150, repay RM60. Remaining?",
       "answer": 90,
-      "solution": "Answer: 90"
+      "solution": "RM150 − RM60 = RM90."
     },
     {
       "id": "q4",
       "type": "numeric",
       "question": "12 payments of RM25. Total?",
       "answer": 300,
-      "solution": "Answer: 300"
+      "solution": "12 × RM25 = RM300."
     },
     {
       "id": "q5",
       "type": "numeric",
       "question": "Budget RM100, repayment RM35. Remaining?",
       "answer": 65,
-      "solution": "Answer: 65"
+      "solution": "RM100 − RM35 = RM65."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Does unpaid credit create debt? yes/no",
       "answer": "yes",
-      "solution": "Answer: yes"
+      "solution": "Yes. Credit must be repaid."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Why does paying with a credit card create debt? Choose: borrowed money or own savings.",
+      "answer": "borrowed money",
+      "solution": "The card issuer pays on the buyer's behalf, and the buyer must repay the amount."
+    },
+    {
+      "id": "q8",
+      "type": "numeric",
+      "question": "A bicycle costs RM420 in cash or RM50 upfront plus 8 instalments of RM50. Extra cost of credit in RM?",
+      "answer": 30,
+      "solution": "RM50 + 8 × RM50 = RM450; RM450 − RM420 = RM30."
+    },
+    {
+      "id": "q9",
+      "type": "numeric",
+      "question": "A loan of RM200 requires RM12 interest. Total repayment in RM?",
+      "answer": 212,
+      "solution": "RM200 + RM12 = RM212. Interest is the cost of borrowing."
     }
   ],
-  "summary": "Credit permits payment later and creates an obligation to repay. Debt is money owed. Compare the total instalments and any fees with the cash price, and plan repayments within a budget.",
+  "summary": "Credit permits payment later and creates an obligation to repay. Debt is money owed. Compare the total instalments and any fees with the cash price, and plan repayments within a budget. Credit cards use borrowed funds rather than drawing directly from savings. Interest is a charge for borrowing; credit purchases may cost more than cash purchases, depending on interest and fees.",
   "relatedTopics": []
 }
